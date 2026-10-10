@@ -373,3 +373,42 @@ test.describe("world background", () => {
 		expect(await page.evaluate(() => __planner.worldBackground && __planner.worldBackground.gridW)).toBeGreaterThan(0);
 	});
 });
+
+test("guard coverage circles each guard building's patrol range and marks what it misses", async ({ page, planner }) => {
+	await planner.goto();
+	await page.evaluate(() => {
+		__planner.placeBuilding(20, 20, { id: "military_guardtower" });
+		__planner.placeBuilding(60, 20, { id: "horticulture_farmer" });
+		__planner.placeBuilding(320, 20, { id: "fundamentals_residence" });
+	});
+	const layer = page.locator(".guard-coverage");
+	await expect(layer).toBeHidden();
+	// The Plan Check flags it whether or not the overlay is on.
+	const check = page.locator("[data-plan-check]");
+	await expect(check).toContainText("1 building outside guard patrol range");
+
+	await page.locator("[data-guard-coverage-toggle]").check();
+	await expect(layer.locator(".guard-coverage__circle")).toHaveCount(1);
+	const cell = await page.evaluate(() => __planner.cellSize);
+	await expect(layer.locator(".guard-coverage__circle")).toHaveCSS("width", `${400 * cell}px`); // level 5: 200 blocks
+	const unguarded = page.locator(".placed-square.is-unguarded");
+	await expect(unguarded).toHaveCount(1);
+
+	// A lower level shrinks the circle and leaves more unpatrolled.
+	await page.locator("[data-patrol-level]").selectOption("1");
+	await expect(layer.locator(".guard-coverage__circle")).toHaveCSS("width", `${160 * cell}px`);
+	await expect(check).toContainText("At level 1, guards patrol up to 80 blocks");
+
+	// Both settings survive a reload (once the plan itself is autosaved).
+	await expect
+		.poll(() => page.evaluate(() => JSON.parse(localStorage.getItem("minecolonies.autosave.v1"))?.buildings?.length))
+		.toBe(3);
+	await planner.reload();
+	await expect(page.locator("[data-guard-coverage-toggle]")).toBeChecked();
+	await expect(page.locator("[data-patrol-level]")).toHaveValue("1");
+	await expect(layer.locator(".guard-coverage__circle")).toHaveCount(1);
+
+	await page.locator("[data-guard-coverage-toggle]").uncheck();
+	await expect(layer).toBeHidden();
+	await expect(page.locator(".placed-square.is-unguarded")).toHaveCount(0);
+});

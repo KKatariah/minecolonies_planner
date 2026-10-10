@@ -271,3 +271,57 @@ export function computePopulation(buildings) {
 	}
 	return { maxColonists, items };
 }
+
+// How far a guard patrols from its building: 50 + 30 × building level
+// blocks, straight line (AbstractBuildingGuards.getPatrolDistance). Guards
+// patrol to random colony buildings, skipping any farther than this.
+export const patrolRange = (level) => 50 + 30 * level;
+
+// buildings: [{ label, category, x, y, w, h, huts?, rotation? }]; level: the
+// guard buildings' level, 1-5 (the planner doesn't know real levels). Returns
+// { range, posts: [{ building, center: { x, y } }], uncovered: [building],
+// patrolled: number of buildings checked }. Guard Towers and Barracks are
+// posts (a Barracks' towers are counted at its own hut block); every other
+// hut is covered if some post's circle reaches its hut block. This affects
+// defence only - the happiness Security factor is just the guard count.
+export function computeGuardCoverage(buildings, level) {
+	const range = patrolRange(level);
+	const posts = buildings
+		.filter((building) => matchesKeywords(building, GUARD_KEYWORDS))
+		.map((building) => ({ building, center: getHutPoints(building)[0] }));
+	const isPost = new Set(posts.map((post) => post.building));
+	const patrolled = buildings.filter(
+		(building) => WORKPLACE_CATEGORIES.has(building.category) && !isPost.has(building),
+	);
+	const reached = (point) => posts.some(({ center }) => Math.hypot(center.x - point.x, center.y - point.y) <= range);
+	const uncovered = posts.length ? patrolled.filter((building) => !getHutPoints(building).some(reached)) : [];
+	return { range, posts, uncovered, patrolled: patrolled.length };
+}
+
+// The Plan Check's patrol line: empty with no guard buildings (the guard
+// ratio already says so) or nothing to patrol.
+export function computeGuardCoverageChecks(buildings, level) {
+	const { range, posts, uncovered, patrolled } = computeGuardCoverage(buildings, level);
+	if (!posts.length || !patrolled) return [];
+	if (!uncovered.length) {
+		return [
+			{
+				status: "ok",
+				title: `All ${plural(patrolled, "building")} within guard patrol range`,
+				detail: `At level ${level}, guards patrol up to ${range} blocks from their tower.`,
+			},
+		];
+	}
+	const names = uncovered.slice(0, 3).map((building) => building.label);
+	const more = uncovered.length - names.length;
+	return [
+		{
+			status: "warn",
+			title: `${plural(uncovered.length, "building")} outside guard patrol range`,
+			detail: `At level ${level}, guards patrol up to ${range} blocks from their tower, so ${names.join(", ")}${
+				more ? ` and ${more} more` : ""
+			} won't be patrolled. "Show guard coverage" marks them on the map.`,
+			fix: "Guard Tower",
+		},
+	];
+}

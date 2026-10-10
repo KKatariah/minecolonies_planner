@@ -3,9 +3,17 @@
 // the setting's name) for the modules that redraw because of it.
 
 import { isEditableTarget } from "../lib/dom.js";
-import { persistedToggle } from "../lib/storage.js";
+import { persistedToggle, readStored, writeStored } from "../lib/storage.js";
 import { emit } from "./events.js";
-import { doorToggleCheckbox, grid, gridLinesToggleCheckbox, namesToggleCheckbox, rooftopToggleCheckbox } from "./layout.js";
+import {
+	doorToggleCheckbox,
+	grid,
+	gridLinesToggleCheckbox,
+	guardCoverageToggleCheckbox,
+	namesToggleCheckbox,
+	patrolLevelSelect,
+	rooftopToggleCheckbox,
+} from "./layout.js";
 
 export const settings = {};
 
@@ -50,7 +58,37 @@ export function initDisplaySettings() {
 		},
 	});
 
+	// Guard patrol circles and unpatrolled buildings (guard-coverage.js).
+	settings.guardCoverage = persistedToggle({
+		key: "minecolonies.guardCoverage.v1",
+		defaultValue: false,
+		checkbox: guardCoverageToggleCheckbox,
+		applyInitial: false,
+		onChange: () => emit("display-changed", "guardCoverage"),
+	});
+
+	// The guard building level patrol ranges are drawn and checked at (1-5).
+	settings.patrolLevel = persistedLevel({
+		key: "minecolonies.patrolLevel.v1",
+		defaultValue: 5,
+		select: patrolLevelSelect,
+		onChange: () => emit("display-changed", "patrolLevel"),
+	});
+
 	initLeftCtrlToggle();
+}
+
+// A remembered 1-5 level, mirrored by a <select>.
+function persistedLevel({ key, defaultValue, select, onChange }) {
+	const stored = Number(readStored(key));
+	let value = Number.isInteger(stored) && stored >= 1 && stored <= 5 ? stored : defaultValue;
+	select.value = String(value);
+	select.addEventListener("change", () => {
+		value = Number(select.value);
+		writeStored(key, String(value));
+		onChange();
+	});
+	return { get: () => value };
 }
 
 // Tapping Left Ctrl toggles the name-tag overlay - only a clean tap (pressed

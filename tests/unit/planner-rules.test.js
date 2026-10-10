@@ -3,7 +3,15 @@
 const test = require("node:test");
 const assert = require("node:assert/strict");
 
-const { computeCommuteChecks, computePlanChecks, computePopulation, getHutPoints } = require("../../planner/plan-check-rules.js");
+const {
+	computeCommuteChecks,
+	computeGuardCoverage,
+	computeGuardCoverageChecks,
+	computePlanChecks,
+	computePopulation,
+	getHutPoints,
+	patrolRange,
+} = require("../../planner/plan-check-rules.js");
 const { formatMaterialName, getMaterialBaseId, getMaterialShapeClass } = require("../../planner/materials.js");
 const events = require("../../planner/events.js");
 
@@ -125,6 +133,44 @@ test("commute check measures hut to hut, and counts a multi-hut plot's farthest 
 	assert.deepEqual(computeCommuteChecks([home, plot]).map((item) => item.status), ["ok"]);
 	plot.x = 100;
 	assert.deepEqual(computeCommuteChecks([home, plot]).map((item) => item.title), ["University Full is 201 blocks from housing"]);
+});
+
+test("guard coverage: patrol range by level, and which huts a guard reaches", () => {
+	assert.deepEqual([1, 2, 3, 4, 5].map(patrolRange), [80, 110, 140, 170, 200]);
+	// No hut data, so distances are footprint center to center.
+	const at = (label, category, x) => ({ label, category, x, y: 0, w: 10, h: 10 });
+	const tower = at("Guard Tower", "military", 0);
+	const near = at("Farmer", "farming", 80);
+	const far = at("Baker", "craftsmanship", 150);
+	const well = at("Small Well", "decoration", 900);
+
+	const level1 = computeGuardCoverage([tower, near, far, well], 1);
+	assert.equal(level1.range, 80);
+	assert.deepEqual(level1.posts.map((post) => post.center), [{ x: 5, y: 5 }]);
+	assert.deepEqual(level1.uncovered.map((b) => b.label), ["Baker"], "exactly 80 away is reached; decorations aren't patrolled");
+	assert.equal(level1.patrolled, 2);
+
+	assert.deepEqual(computeGuardCoverage([tower, near, far], 5).uncovered, [], "level 5 reaches 200");
+	// A Barracks is a post too: 70 from the Baker, 170 from the Farmer.
+	assert.deepEqual(computeGuardCoverage([at("Barracks", "military", 220), near, far], 1).uncovered.map((b) => b.label), [
+		"Farmer",
+	]);
+	assert.deepEqual(computeGuardCoverage([near, far], 5).uncovered, [], "nothing is flagged without any guard building");
+});
+
+test("guard coverage check: a warning naming what's unpatrolled, or an all-clear", () => {
+	const at = (label, x) => ({ label, category: "farming", x, y: 0, w: 10, h: 10 });
+	const tower = { label: "Guard Tower", category: "military", x: 0, y: 0, w: 10, h: 10 };
+	assert.deepEqual(computeGuardCoverageChecks([at("Farmer", 0)], 5), [], "silent without guards");
+
+	const ok = computeGuardCoverageChecks([tower, at("Farmer", 50)], 1);
+	assert.deepEqual(ok.map((item) => [item.status, item.title]), [["ok", "All 1 building within guard patrol range"]]);
+
+	const far = ["Farmer", "Baker", "Florist", "Fisherman"].map((label, i) => at(label, 300 + i * 20));
+	const [warn] = computeGuardCoverageChecks([tower, ...far], 1);
+	assert.equal(warn.title, "4 buildings outside guard patrol range");
+	assert.match(warn.detail, /Farmer, Baker, Florist and 1 more won't be patrolled/);
+	assert.equal(warn.fix, "Guard Tower");
 });
 
 test("material names: plain ids, overrides, and Domum Ornamentum ingredient lists", () => {

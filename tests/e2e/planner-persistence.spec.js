@@ -374,6 +374,50 @@ test.describe("My Plans (named saves)", () => {
 });
 
 test.describe("preferences", () => {
+	test("the open tray tab and sub-tab persist across reloads", async ({ page, planner }) => {
+		await planner.openTab("farming");
+		await page.locator('.subtab[data-subtab-id="husbandry"]').click();
+		await planner.reload();
+		await expect(page.locator('.tab[data-tab-id="farming"]')).toHaveClass(/is-active/);
+		await expect(page.locator('.subtab[data-subtab-id="husbandry"]')).toHaveClass(/is-active/);
+
+		await planner.openTab("military");
+		await planner.reload();
+		await expect(page.locator('.tab[data-tab-id="military"]')).toHaveClass(/is-active/);
+		await expect(page.locator(".shape-option").first()).toBeVisible();
+	});
+
+	test("a sub-tab only another style has survives the reload and style switches", async ({ page, planner }) => {
+		// Caledonia (the startup default) has no "Misc" decorations; the
+		// autosaved plan switches to Medieval Spruce after it loads.
+		await planner.selectStyle("Medieval Spruce");
+		await planner.openTab("decoration");
+		await page.locator('.subtab[data-subtab-id="misc"]').click();
+		// Placed directly: placing from the tray would open its own tab.
+		await page.evaluate(() => __planner.placeBuilding(10, 10, { id: "fundamentals_townhall" }));
+		await expect.poll(() => page.evaluate(() => JSON.parse(localStorage.getItem("minecolonies.autosave.v1"))?.styleFile)).toBe(
+			"styles/medievalspruce.json",
+		);
+
+		await planner.reload();
+		await expect(page.locator('.tab[data-tab-id="decoration"]')).toHaveClass(/is-active/);
+		await expect(page.locator('.subtab[data-subtab-id="misc"]')).toHaveClass(/is-active/);
+
+		// Away to a style without it and back again.
+		await planner.selectStyle("Caledonia");
+		await expect(page.locator('.subtab[data-subtab-id="all"]')).toHaveClass(/is-active/);
+		await planner.selectStyle("Medieval Spruce");
+		await expect(page.locator('.subtab[data-subtab-id="misc"]')).toHaveClass(/is-active/);
+	});
+
+	test("reopening on Roads & Rivers arms the road tool again", async ({ page, planner }) => {
+		await planner.openTab("roads");
+		await planner.reload();
+		await expect(page.locator('.tab[data-tab-id="roads"]')).toHaveClass(/is-active/);
+		await expect(page.locator(".shape-tray .path-controls")).toBeVisible();
+		expect(await page.evaluate(() => __planner.pathToolActive)).toBe(true);
+	});
+
 	test("display toggles persist across reloads", async ({ page, planner }) => {
 		const boxes = {
 			rooftop: page.locator("[data-rooftop-toggle]"),

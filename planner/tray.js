@@ -3,6 +3,7 @@
 // it (see grid-pointer.js) - and R rotates it before placing.
 
 import { escapeHtml } from "../lib/dom.js";
+import { readStored, writeStored } from "../lib/storage.js";
 import {
 	SUBCATEGORIES,
 	TABS,
@@ -19,6 +20,33 @@ import { pathToolActive, renderPathControls, setPathToolActive } from "./path-to
 
 export let activeTab = "farming";
 let activeSubcategory = "all";
+
+// The tab and sub-tab the user last picked, remembered across reloads. Kept
+// apart from what's shown: a style without them (say Caledonia, which has no
+// "Misc" decorations) shows a fallback, but the choice comes back with a
+// style that has them - including at startup, where the default style loads
+// before the autosaved plan switches to its own.
+const TAB_STORAGE_KEY = "minecolonies.trayTab.v1";
+let chosenTab = "farming";
+let chosenSubcategory = "all";
+
+function chooseTab(tab, sub) {
+	chosenTab = tab;
+	chosenSubcategory = sub;
+	writeStored(TAB_STORAGE_KEY, JSON.stringify({ tab, sub }));
+}
+
+function restoreChosenTab() {
+	try {
+		const saved = JSON.parse(readStored(TAB_STORAGE_KEY));
+		if (typeof saved?.tab === "string" && TABS.some((tab) => tab.id === saved.tab)) {
+			chosenTab = saved.tab;
+			chosenSubcategory = typeof saved.sub === "string" ? saved.sub : "all";
+		}
+	} catch {
+		// Nothing usable saved.
+	}
+}
 let searchQuery = "";
 // The armed shape's id, and whether it's turned a quarter.
 export let selectedShapeId = null;
@@ -110,6 +138,7 @@ function renderTabs() {
 function setActiveTab(tabId) {
 	activeTab = tabId;
 	activeSubcategory = "all";
+	chooseTab(tabId, "all");
 	armShape(null);
 	setPathToolActive(tabId === "roads");
 	renderTabs();
@@ -144,6 +173,7 @@ function renderSubTabs() {
 
 function setActiveSubcategory(sub) {
 	activeSubcategory = sub;
+	chooseTab(activeTab, sub);
 	armShape(null);
 	renderSubTabs();
 	renderShapeTray();
@@ -210,11 +240,19 @@ export function renderShapeTray() {
 export async function applyStyle(file) {
 	await setActiveStyleFile(file);
 	styleSelect.value = file;
-	// Keep the current tab if the new style has it ("roads" always exists).
+	// The chosen tab if the new style has it ("roads" always exists), and
+	// its chosen sub-tab (renderSubTabs falls back to "all" without it).
 	const categories = new Set(shapes.map(getCategory));
-	if (activeTab !== "roads" && !categories.has(activeTab)) {
+	if (chosenTab === "roads" || categories.has(chosenTab)) {
+		activeTab = chosenTab;
+		activeSubcategory = chosenSubcategory;
+	} else {
 		activeTab = categories.values().next().value || "farming";
+		activeSubcategory = "all";
 	}
+	// The road tool is on exactly while its tab is open (a restored tab can
+	// be Roads & Rivers).
+	setPathToolActive(activeTab === "roads");
 	armShape(null);
 	renderTabs();
 	renderSubTabs();
@@ -223,6 +261,7 @@ export async function applyStyle(file) {
 }
 
 export function initTray() {
+	restoreChosenTab();
 	styleSelect.addEventListener("change", () => applyStyle(styleSelect.value));
 	shapeSearchInput.addEventListener("input", () => {
 		searchQuery = shapeSearchInput.value.trim().toLowerCase();

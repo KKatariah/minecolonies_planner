@@ -101,6 +101,20 @@ export const leftSidebar = create(
 				<input type="checkbox" data-grid-lines-toggle checked />
 				Show grid lines
 			</label>
+			<label class="world-bg-controls__row" data-hint="Circles each Guard Tower and Barracks with how far its guards patrol, and marks the buildings no guard reaches. Patrols only matter for defence - happiness just counts guards.">
+				<input type="checkbox" data-guard-coverage-toggle />
+				Show guard coverage
+			</label>
+			<label class="world-bg-controls__row world-bg-controls__row--field" data-hint="Guards patrol 50 + 30 × level blocks from their building. The planner doesn't know your real levels, so pick the one you're planning for.">
+				Guard level
+				<select class="left-sidebar__select" data-patrol-level>
+					<option value="1">1 (80 blocks)</option>
+					<option value="2">2 (110 blocks)</option>
+					<option value="3">3 (140 blocks)</option>
+					<option value="4">4 (170 blocks)</option>
+					<option value="5">5 (200 blocks)</option>
+				</select>
+			</label>
 		</div>
 		<div class="left-sidebar__section">
 			<h3 class="left-sidebar__section-title">Plan Check</h3>
@@ -154,6 +168,8 @@ export const rooftopToggleCheckbox = query(leftSidebar, "[data-rooftop-toggle]")
 export const doorToggleCheckbox = query(leftSidebar, "[data-door-toggle]");
 export const namesToggleCheckbox = query(leftSidebar, "[data-names-toggle]");
 export const gridLinesToggleCheckbox = query(leftSidebar, "[data-grid-lines-toggle]");
+export const guardCoverageToggleCheckbox = query(leftSidebar, "[data-guard-coverage-toggle]");
+export const patrolLevelSelect = query(leftSidebar, "[data-patrol-level]");
 export const planCheckEl = query(leftSidebar, "[data-plan-check]");
 export const bgFileTriggerButton = query(leftSidebar, "[data-bg-file-trigger]");
 export const bgFolderTriggerButton = query(leftSidebar, "[data-bg-folder-trigger]");

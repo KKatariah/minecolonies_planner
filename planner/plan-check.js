@@ -6,9 +6,15 @@ import { escapeHtml } from "../lib/dom.js";
 import { getIconSvg } from "../lib/icons.js";
 import { placedSquares } from "./buildings.js";
 import { shapes } from "./catalog.js";
+import { settings } from "./display-settings.js";
 import { on } from "./events.js";
 import { planCheckEl } from "./layout.js";
-import { computeCommuteChecks, computePlanChecks, computePopulation } from "./plan-check-rules.js";
+import {
+	computeCommuteChecks,
+	computeGuardCoverageChecks,
+	computePlanChecks,
+	computePopulation,
+} from "./plan-check-rules.js";
 import { showShapeInTray } from "./tray.js";
 
 const STATUS_ICONS = { ok: "✅", warn: "⚠️", info: "🏠" };
@@ -55,7 +61,7 @@ export function runPlanCheck() {
 	planCheckEl.innerHTML =
 		renderGroup("Essentials", essentials) +
 		renderGroup("Population", computePopulation(placedSquares).items) +
-		renderGroup("Guards & food", ratios) +
+		renderGroup("Guards & food", [...ratios, ...computeGuardCoverageChecks(placedSquares, settings.patrolLevel.get())]) +
 		renderGroup("Commute distance", computeCommuteChecks(placedSquares));
 }
 
@@ -66,5 +72,8 @@ export function initPlanCheck() {
 		if (shape) showShapeInTray(shape.id);
 	});
 	on("plan-changed", runPlanCheck);
+	on("display-changed", (setting) => {
+		if (setting === "patrolLevel") runPlanCheck();
+	});
 	runPlanCheck();
 }

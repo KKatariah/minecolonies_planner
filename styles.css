@@ -84,6 +84,8 @@
 	--tooltip-ink-muted: #aaaaaa;
 	--xp-green: #80ff20;
 	--xp-green-shade: #3f8f10;
+	/* Guard patrol circles (§9 blue). */
+	--guard-coverage: #5555ff;
 	/* The placement ghost's fits / doesn't-fit outline (§a green, §c red). */
 	--ghost-fits: #55ff55;
 	--ghost-blocked: #ff5555;
@@ -614,6 +616,7 @@ code {
 /* --- Text field / select: black box, gray border, white on focus ------- */
 :where(
 	.left-sidebar__text-input,
+	.left-sidebar__select,
 	.grid-goto-controls input[type="number"],
 	.number-stepper__input,
 	.shape-search-input,
@@ -633,6 +636,7 @@ code {
 
 :is(
 	.left-sidebar__text-input,
+	.left-sidebar__select,
 	.world-bg-controls__offsets input[type="number"],
 	.grid-goto-controls input[type="number"],
 	.number-stepper__input,
@@ -1198,6 +1202,18 @@ body.preview-collapsed #root {
 /* The 18px box centered on the label's first 16px line. */
 .world-bg-controls__row input[type="checkbox"] {
 	margin-top: -1px;
+}
+
+/* A label with its control on the line below (Guard level's picker). */
+.world-bg-controls__row--field {
+	flex-direction: column;
+	align-items: stretch;
+	gap: 4px;
+}
+
+.left-sidebar__select {
+	padding: 4px;
+	font-size: 12px;
 }
 
 .left-sidebar__plans-list {
@@ -2266,10 +2282,40 @@ body.hide-topdown-overlay .placed-square.has-topdown {
 	--category-border: rgba(128, 135, 162, 0.9);
 }
 
+/* Guard coverage (planner/guard-coverage.js): a building no guard patrol
+   reaches gets a dashed gold (§6) outline. Before .is-selected, so a
+   selected building shows its selection instead. */
+.placed-square.is-unguarded {
+	outline: 2px dashed var(--warn-gold);
+	outline-offset: 1px;
+}
+
 .placed-square.is-selected {
 	outline: 3px solid var(--accent-selected);
 	outline-offset: 1px;
 }
+
+/* Each guard building's patrol circle, under the buildings (same z-index,
+   earlier in the grid) and over painted paths. */
+.guard-coverage {
+	position: absolute;
+	inset: 0;
+	z-index: 2;
+	pointer-events: none;
+}
+
+.guard-coverage[hidden] {
+	display: none;
+}
+
+.guard-coverage__circle {
+	position: absolute;
+	box-sizing: border-box;
+	border: 2px dashed var(--guard-coverage);
+	border-radius: 50%;
+	background: color-mix(in srgb, var(--guard-coverage) 8%, transparent);
+}
+
 
 .placed-square.is-dragging {
 	cursor: grabbing;
