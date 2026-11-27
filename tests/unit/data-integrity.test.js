@@ -313,6 +313,22 @@ test("every url() in styles.css points at a real file", () => {
 	for (const url of urls) assert.ok(exists(url), `styles.css -> ${url} missing`);
 });
 
+// Style names with CJK characters (Cyan Ancient City) draw them from the
+// small fonts/unifont-ui.woff2 rather than the ~900KB full Unifont, which only
+// works if its @font-face unicode-range lists exactly those characters.
+test("the Unifont UI subset covers the CJK characters in style names", () => {
+	const isIdeograph = (cp) => cp >= 0x3400 && cp <= 0x9fff;
+	const labels = require("../../planner/config.js").STYLE_FILES.map((style) => style.label).join("");
+	const needed = [...new Set([...labels].map((ch) => ch.codePointAt(0)).filter(isIdeograph))].sort((a, b) => a - b);
+	const css = fs.readFileSync(path.join(REPO_ROOT, "styles.css"), "utf8");
+	const face = css.match(/@font-face\s*{[^}]*font-family:\s*"Unifont UI"[^}]*}/);
+	assert.ok(face, 'styles.css has no "Unifont UI" @font-face');
+	const range = (face[0].match(/unicode-range:([^;]*);/) || [, ""])[1];
+	const listed = [...range.matchAll(/U\+([0-9A-F]+)/gi)].map((m) => parseInt(m[1], 16)).sort((a, b) => a - b);
+	assert.deepEqual(listed, needed, "rerun scripts/subset_ui_font.py and paste its unicode-range into styles.css");
+	assert.ok(exists("fonts/unifont-ui.woff2"));
+});
+
 test("nav links point at pages that exist", () => {
 	const nav = fs.readFileSync(path.join(REPO_ROOT, "lib/nav.js"), "utf8");
 	const links = [...nav.matchAll(/href="([^"]+\.html)"/g)].map((m) => m[1]);

@@ -49,6 +49,8 @@ test.describe("shape tray", () => {
 
 	test("search matches labels across every category, case-insensitively", async ({ page }) => {
 		await page.locator(".shape-search-input").fill("TOWN HALL");
+		// The search runs after a short typing delay.
+		await expect(page.locator(".shape-option .shape-label", { hasText: "Town Hall" }).first()).toBeVisible();
 		const labels = await page.locator(".shape-option .shape-label").allTextContents();
 		expect(labels).toContain("Town Hall");
 		expect(labels.every((l) => l.toLowerCase().includes("town hall"))).toBe(true);
@@ -58,7 +60,7 @@ test.describe("shape tray", () => {
 
 		await page.locator(".shape-search-input").fill("");
 		await expect(page.locator(".tab.is-active")).toHaveText("Farming");
-		expect(await page.locator(".shape-option").count()).toBeGreaterThan(0);
+		await expect(page.locator(".shape-option").first()).toBeVisible();
 	});
 
 	test("picking a search result from the Roads tab disarms the road tool", async ({ page, planner }) => {
@@ -178,6 +180,17 @@ test.describe("placing buildings", () => {
 		await planner.place("fundamentals_townhall", 10, 10);
 		await expect(check.locator(".plan-check__item--ok")).toContainText(["Town Hall"]);
 		await expect(check.locator(".plan-check__item--warn")).toHaveCount(4);
+		// Each item's explanation is a tooltip on its info icon, not printed text.
+		const townHall = check.locator(".plan-check__item--ok", { hasText: "Town Hall" });
+		const tooltip = page.locator(".sidebar-tooltip");
+		expect((await townHall.locator(".plan-check__detail").boundingBox()).width).toBeLessThanOrEqual(1);
+		await townHall.locator(".plan-check__info").hover();
+		await expect(tooltip).toHaveText("Founds the colony and claims the surrounding chunks.");
+		await page.mouse.move(600, 400);
+		await expect(tooltip).toBeHidden();
+		await townHall.focus();
+		await expect(tooltip).toHaveText("Founds the colony and claims the surrounding chunks.");
+		await townHall.blur();
 
 		await planner.place(RESIDENCE, 40, 10);
 		await expect(check).toContainText("No guard buildings yet");

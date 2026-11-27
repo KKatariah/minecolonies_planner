@@ -20,20 +20,27 @@ import { showShapeInTray } from "./tray.js";
 const STATUS_ICONS = { ok: "✅", warn: "⚠️", info: "🏠" };
 
 // A warning with a `fix` is a button: clicking it arms that building in the
-// tray (opening its tab), ready to place.
+// tray (opening its tab), ready to place. The explanation isn't printed
+// under the title: it shows in the sidebar tooltip (sidebar-hints.js) on
+// hovering the info icon, or on focusing the item, and screen readers get
+// it from a visually hidden copy.
 function renderItem(item) {
+	const detail = escapeHtml(item.detail);
 	const text = `
 		<span class="plan-check__icon">${getIconSvg(STATUS_ICONS[item.status], { size: 15 })}</span>
 		<span class="plan-check__text">
-			<span class="plan-check__title">${escapeHtml(item.title)}</span>
-			<span class="plan-check__detail">${escapeHtml(item.detail)}</span>
+			<span class="plan-check__title-row">
+				<span class="plan-check__title">${escapeHtml(item.title)}</span>
+				<span class="plan-check__info" data-hint="${detail}">${getIconSvg("ℹ️", { size: 14 })}</span>
+			</span>
+			<span class="plan-check__detail visually-hidden">${detail}</span>
 			${item.fix ? `<span class="plan-check__fix">Click to pick a ${escapeHtml(item.fix)}</span>` : ""}
 		</span>
 	`;
 	const classes = `plan-check__item plan-check__item--${item.status}`;
 	return item.fix
 		? `<button type="button" class="${classes} plan-check__item--fix" data-plan-check-fix="${escapeHtml(item.fix)}">${text}</button>`
-		: `<div class="${classes}">${text}</div>`;
+		: `<div class="${classes}" tabindex="0">${text}</div>`;
 }
 
 function renderGroup(title, items) {

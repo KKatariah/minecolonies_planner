@@ -46,11 +46,25 @@ export function initSidebarHints() {
 
 	for (const row of leftSidebar.querySelectorAll("[data-hint]")) {
 		row.querySelector("input")?.setAttribute("aria-describedby", tooltip.id);
-		row.addEventListener("pointerenter", () => show(row));
-		row.addEventListener("pointerleave", () => hide(row));
-		row.addEventListener("focusin", () => show(row));
-		row.addEventListener("focusout", () => hide(row));
 	}
+	// Delegated, so rows drawn later (the Plan Check's info icons, redrawn
+	// with every plan change) work too. Focusing an element that holds a
+	// hinted part (a Plan Check item) shows that part's hint.
+	const hinted = (target) => target?.closest?.("[data-hint]") || null;
+	leftSidebar.addEventListener("pointerover", (event) => {
+		const row = hinted(event.target);
+		if (row && row !== current) show(row);
+		else if (!row && current && !current.isConnected) hide(current);
+	});
+	leftSidebar.addEventListener("pointerout", (event) => {
+		const row = hinted(event.target);
+		if (row && !row.contains(event.relatedTarget)) hide(row);
+	});
+	leftSidebar.addEventListener("focusin", (event) => {
+		const row = hinted(event.target) || event.target.querySelector?.("[data-hint]");
+		if (row) show(row);
+	});
+	leftSidebar.addEventListener("focusout", () => current && hide(current));
 	// A scrolled or collapsed pane would leave it floating by nothing.
 	leftSidebar.addEventListener("scroll", () => current && hide(current), { passive: true });
 }

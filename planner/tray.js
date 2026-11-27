@@ -16,7 +16,7 @@ import {
 	shapes,
 } from "./catalog.js";
 import { emit, on } from "./events.js";
-import { getIsoRender, isoRendersLoaded } from "./iso-renders.js";
+import { getIsoRender, isoRendersLoaded, isoRendersReady } from "./iso-renders.js";
 import { pathControls, shapeSearchInput, shapeTray, styleSelect, subTabBar, tabBar } from "./layout.js";
 import { pathToolActive, renderPathControls, setPathToolActive } from "./path-tool.js";
 
@@ -187,12 +187,15 @@ function setActiveSubcategory(sub) {
 	emit("selection-changed", {});
 }
 
-// Shows the shape's front photo as its thumbnail, trying each candidate
-// name in turn, else its front render; with neither the flat category color
-// and label stay.
+// Shows the shape's front render as its thumbnail, else (no render) its
+// style photo, trying each candidate name in turn; with neither the flat
+// category color and label stay. Called once per tile, when it first scrolls
+// into view and the list of renders is in (see watchThumbnail).
 function loadThumbnail(img, badge, shape) {
+	// The 3D render wherever there is one; a style photo only for the few
+	// buildings without a blueprint to render.
 	const render = getIsoRender(shape);
-	const candidates = [...getFrontImageCandidates(shape), ...(render ? [render] : [])];
+	const candidates = render ? [render] : getFrontImageCandidates(shape);
 	let index = 0;
 	const tryNext = () => {
 		if (index < candidates.length) img.src = candidates[index++];
@@ -237,28 +240,37 @@ function sectionLabel(text) {
 	return label;
 }
 
-// A search query looks across every category (that's the point of it),
-// even from the Roads & Rivers tab, which otherwise shows the brush
-// controls. Every slot is the same size; the footprint is shown as text.
-export function renderShapeTray() {
-	shapeTray.replaceChildren();
-	if (activeTab === "roads" && !searchQuery) {
-		renderPathControls();
-		shapeTray.appendChild(pathControls);
-		return;
-	}
-	const visible = shapes.filter((shape) => {
-		if (searchQuery) return (shape.label || "").toLowerCase().includes(searchQuery);
-		if (getCategory(shape) !== activeTab) return false;
-		return activeSubcategory === "all" || getSubcategory(shape) === activeSubcategory;
-	});
-	for (const shape of inSections(visible)) {
-		if (shape.section) {
-			shapeTray.appendChild(sectionLabel(shape.section));
-			continue;
-		}
-		const rotated = shape.id === selectedShapeId && pendingRotated;
-		const { w, h } = rotated ? { w: shape.h, h: shape.w } : shape;
+// Tiles are built once per shape and reused on every re-render (a search
+// keystroke, a tab switch, arming a shape), so their thumbnails load once
+// rather than restarting each time. Keyed by the shape object, which is
+// unique per style (catalog.js keeps each style's shapes once loaded).
+const tiles = new WeakMap(); // shape -> { button, dimensions }
+
+// Thumbnails load only once a tile is on screen: a style's "All" tab or a
+// one-letter search can list hundreds of shapes. (Not <img loading="lazy">:
+// the img stays hidden until it loads, and browsers never fetch a hidden
+// lazy image.)
+const thumbnailsPending = new Map(); // tile button -> shape
+let thumbnailObserver = null;
+
+function startThumbnail(button, shape) {
+	thumbnailsPending.delete(button);
+	thumbnailObserver?.unobserve(button);
+	loadThumbnail(button.querySelector(".shape-preview__image"), button.querySelector(".preview-badge"), shape);
+}
+
+function watchThumbnail(button, shape) {
+	thumbnailsPending.set(button, shape);
+	// Until the list of renders is in, every shape would look render-less
+	// and probe for photos; initTray() starts the visible ones once it is.
+	if (!isoRendersReady) return;
+	if (thumbnailObserver) thumbnailObserver.observe(button);
+	else startThumbnail(button, shape); // no IntersectionObserver: load now
+}
+
+function shapeTile(shape) {
+	let tile = tiles.get(shape);
+	if (!tile) {
 		const label = escapeHtml(shape.label);
 		const button = document.createElement("button");
 		button.type = "button";
@@ -267,18 +279,44 @@ export function renderShapeTray() {
 		button.title = shape.label;
 		button.innerHTML = `
 			<div class="shape-preview category-${escapeHtml(getCategory(shape))}">
-				<img class="shape-preview__image" alt="" hidden />
+				<img class="shape-preview__image" alt="" decoding="async" hidden />
 				<div class="preview-badge">${label}</div>
 			</div>
 			<div class="shape-label">${label}</div>
-			<div class="shape-dimensions">${w}×${h}${rotated ? " ↻" : ""}</div>
+			<div class="shape-dimensions"></div>
 		`;
 		button.addEventListener("click", () => selectShape(shape.id));
-		shapeTray.appendChild(button);
-		loadThumbnail(button.querySelector(".shape-preview__image"), button.querySelector(".preview-badge"), shape);
+		tile = { button, dimensions: button.querySelector(".shape-dimensions") };
+		tiles.set(shape, tile);
+		watchThumbnail(button, shape);
 	}
+	const rotated = shape.id === selectedShapeId && pendingRotated;
+	const { w, h } = rotated ? { w: shape.h, h: shape.w } : shape;
+	tile.dimensions.textContent = `${w}×${h}${rotated ? " ↻" : ""}`;
+	return tile.button;
+}
+
+// A search query looks across every category (that's the point of it),
+// even from the Roads & Rivers tab, which otherwise shows the brush
+// controls. Every slot is the same size; the footprint is shown as text.
+export function renderShapeTray() {
+	if (activeTab === "roads" && !searchQuery) {
+		renderPathControls();
+		shapeTray.replaceChildren(pathControls);
+		return;
+	}
+	const visible = shapes.filter((shape) => {
+		if (searchQuery) return (shape.label || "").toLowerCase().includes(searchQuery);
+		if (getCategory(shape) !== activeTab) return false;
+		return activeSubcategory === "all" || getSubcategory(shape) === activeSubcategory;
+	});
+	shapeTray.replaceChildren(...inSections(visible).map((shape) => (shape.section ? sectionLabel(shape.section) : shapeTile(shape))));
 	updateShapeSelectionClasses();
 }
+
+// Re-filters the tray once typing pauses, not on every keystroke.
+const SEARCH_DELAY_MS = 150;
+let searchTimer = null;
 
 // Switches the tray to another style. Buildings already placed keep their
 // own style.
@@ -309,9 +347,23 @@ export function initTray() {
 	restoreChosenTab();
 	styleSelect.addEventListener("change", () => applyStyle(styleSelect.value));
 	shapeSearchInput.addEventListener("input", () => {
-		searchQuery = shapeSearchInput.value.trim().toLowerCase();
-		renderShapeTray();
+		clearTimeout(searchTimer);
+		searchTimer = setTimeout(() => {
+			searchQuery = shapeSearchInput.value.trim().toLowerCase();
+			renderShapeTray();
+		}, SEARCH_DELAY_MS);
 	});
+	if ("IntersectionObserver" in window) {
+		thumbnailObserver = new IntersectionObserver(
+			(entries) => {
+				for (const entry of entries) {
+					const shape = entry.isIntersecting && thumbnailsPending.get(entry.target);
+					if (shape) startThumbnail(entry.target, shape);
+				}
+			},
+			{ rootMargin: "0px 400px" }, // a few tiles ahead of a scroll
+		);
+	}
 	// Selecting a building on the grid takes over the preview pane, so the
 	// armed shape is dropped (or the next click would place a copy of it).
 	on("selection-changed", ({ buildingSelected } = {}) => {
@@ -322,7 +374,9 @@ export function initTray() {
 			updateShapeSelectionClasses();
 		}
 	});
-	// Thumbnails of buildings with no photo use their render, once the list
-	// of renders is in.
-	isoRendersLoaded.then(renderShapeTray);
+	// Tiles built before the list of renders came in start their
+	// thumbnails now.
+	isoRendersLoaded.then(() => {
+		for (const [button, shape] of thumbnailsPending) watchThumbnail(button, shape);
+	});
 }

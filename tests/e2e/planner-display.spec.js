@@ -41,18 +41,19 @@ test.describe("building preview pane", () => {
 		expect(await img.evaluate((el) => el.naturalWidth)).toBeGreaterThan(0);
 	});
 
-	test("tray thumbnails load photos (with fallback to the label badge)", async ({ page }) => {
+	test("tray thumbnails are the 3D renders, not the style photos", async ({ page }) => {
 		await page.waitForLoadState("networkidle");
 		const states = await page.locator(".shape-option").evaluateAll((els) =>
 			els.map((el) => {
 				const img = el.querySelector(".shape-preview__image");
 				const badge = el.querySelector(".preview-badge");
-				return { photo: !img.hidden && img.naturalWidth > 0, badge: !badge.hidden };
+				return { photo: !img.hidden && img.naturalWidth > 0, badge: !badge.hidden, src: img.getAttribute("src") || "" };
 			}),
 		);
 		expect(states.length).toBeGreaterThan(0);
 		for (const s of states) expect(s.photo !== s.badge).toBe(true); // exactly one shown
 		expect(states.some((s) => s.photo)).toBe(true);
+		for (const s of states) expect(s.src).not.toMatch(/\.jpg$/);
 	});
 
 	test("the preview pane collapses and expands", async ({ page }) => {
