@@ -87,6 +87,12 @@ function updatePreviewSidebar() {
 		if (requestId !== previewRequestId) return;
 		if (index >= candidates.length) {
 			previewImage.removeAttribute("src");
+			// No photo of this one: its render is the preview.
+			if (hasRooftopData) {
+				previewViewToggle.hidden = true;
+				showPreviewView("top");
+				return;
+			}
 			previewImage.style.display = "none";
 			previewEmpty.style.display = "flex";
 			previewEmpty.textContent = "No preview image found. Expected: images/<building>_front.jpg";
