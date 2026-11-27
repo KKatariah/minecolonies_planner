@@ -1,19 +1,22 @@
 // Rooftop render data generator — reads real MineColonies .blueprint files
 // and produces a per-block top-down grid (block icon, shape, connections,
-// relief-shading data) for each building listed in TARGETS below. The
-// browser-side renderer (lib/rooftop-render.js) turns that grid into an actual
-// canvas image; this script only produces the data.
+// relief-shading data) for every shape of every style in
+// scripts/style-packs.js. The browser-side renderer (lib/rooftop-render.js)
+// turns that grid into an actual canvas image; this script only produces the
+// data, stored compactly (see lib/rooftop-data.js).
 //
 // It also records where each building's hut block sits in its blueprint
 // (the `huts` field on each shape in styles/*.json: { size_x, size_z,
 // blocks: [{ x, z }] }, in the blueprint's own unrotated frame), which the
 // Plan Check measures home-to-work distances from.
 //
-// Run with: node scripts/generate_rooftop_renders.js
-// Requires a local checkout of the MineColonies mod source (for its
-// .blueprint files, which aren't part of this repo) — point MOD_SRC at it
-// via the MINECOLONIES_MOD_SRC env var, or let it default to a sibling
-// "minecolonies" checkout next to this repo.
+// Blueprints come from a folder of extracted packs (see extract_jars.py).
+// Run generate_style_catalogs.js and resolve_material_icons.js first:
+//
+//   MINECOLONIES_BLUEPRINTS=/tmp/bp node scripts/generate_rooftop_renders.js [style ids...]
+//
+// With style ids, only those styles are redone; the rest of the manifest is
+// kept.
 //
 // Every rule below (fence/wall connections, door labeling, stair/shingle
 // facing, trapdoor/ladder/button edge-hugging, tile-entity retexturing,
@@ -25,25 +28,13 @@ const fs = require("fs");
 const path = require("path");
 const zlib = require("zlib");
 const NBT = require("../lib/nbt.js");
+const { packRooftopData } = require("../lib/rooftop-data.js");
 const { getSubcategory } = require("../planner/catalog.js");
+const { PACKS, blueprintRoot, buildCatalog } = require("./style-packs.js");
 
 const REPO_ROOT = path.join(__dirname, "..");
 const OUT_DIR = path.join(REPO_ROOT, "rooftop-data");
-
-const MOD_SRC =
-	process.env.MINECOLONIES_MOD_SRC ||
-	path.join(REPO_ROOT, "..", "minecolonies");
-const MOD_BLUEPRINTS = path.join(MOD_SRC, "src/main/resources/blueprints/minecolonies");
-
-if (!fs.existsSync(MOD_BLUEPRINTS)) {
-	console.error(
-		`Can't find MineColonies mod blueprints at ${MOD_BLUEPRINTS}\n` +
-			`Set MINECOLONIES_MOD_SRC to a local checkout of the mod source ` +
-			`(the .blueprint files aren't part of this repo), e.g.:\n` +
-			`  MINECOLONIES_MOD_SRC=~/path/to/minecolonies node scripts/generate_rooftop_renders.js`,
-	);
-	process.exit(1);
-}
+const BLUEPRINT_ROOT = blueprintRoot();
 
 const materialIconsPath = path.join(REPO_ROOT, "images/material-icons.json");
 const materialIcons = JSON.parse(fs.readFileSync(materialIconsPath, "utf8"));
@@ -1064,23 +1055,36 @@ function compositeHutBlueprint(parentPath, folderIndex, styleRoot) {
 }
 
 fs.mkdirSync(OUT_DIR, { recursive: true });
-const manifest = {};
+const manifestPath = path.join(OUT_DIR, "manifest.json");
+const manifest = fs.existsSync(manifestPath) ? JSON.parse(fs.readFileSync(manifestPath, "utf8")) : {};
+const only = new Set(process.argv.slice(2));
+const targets = PACKS.filter((pack) => !only.size || only.has(pack.id));
 let successCount = 0;
 let skipCount = 0;
-const STYLE_TARGETS = [
-	{ styleFile: "styles/medievalspruce.json", modFolder: "medievalspruce" },
-	{ styleFile: "styles/caledonia.json", modFolder: "caledonia" },
-];
 
-for (const { styleFile, modFolder } of STYLE_TARGETS) {
-	const styleRoot = path.join(MOD_BLUEPRINTS, modFolder);
-	const shapes = JSON.parse(fs.readFileSync(path.join(REPO_ROOT, styleFile), "utf8")).shapes;
-	const index = indexBlueprintsByFolder(styleRoot);
+for (const pack of targets) {
+	const styleFile = `styles/${pack.id}.json`;
+	const styleRoot = path.join(BLUEPRINT_ROOT, pack.dir);
+	const styleData = JSON.parse(fs.readFileSync(path.join(REPO_ROOT, styleFile), "utf8"));
+	const shapes = styleData.shapes;
+	// Generated styles know each shape's blueprint exactly; the hand-sourced
+	// ones are matched by name (resolveShapeBlueprint).
+	const generatedBlueprints = pack.handSourced ? null : buildCatalog(pack, BLUEPRINT_ROOT).blueprints;
+	const index = pack.handSourced ? indexBlueprintsByFolder(styleRoot) : null;
 	console.log(`\n--- ${styleFile} (${shapes.length} shapes) ---`);
+
+	// Redoing a style replaces all of its renders.
+	for (const [key, dataPath] of Object.entries(manifest)) {
+		if (!key.startsWith(`${styleFile}::`)) continue;
+		fs.rmSync(path.join(REPO_ROOT, dataPath), { force: true });
+		delete manifest[key];
+	}
 
 	for (const shape of shapes) {
 		delete shape.huts;
-		const relPath = resolveShapeBlueprint(shape, styleFile, index);
+		const relPath = pack.handSourced
+			? resolveShapeBlueprint(shape, styleFile, index)
+			: generatedBlueprints.get(shape.id)?.replace(/\.blueprint$/, "");
 		if (!relPath) {
 			console.warn(`SKIP ${shape.id} (${shape.label}): no matching blueprint found`);
 			skipCount++;
@@ -1092,14 +1096,10 @@ for (const { styleFile, modFolder } of STYLE_TARGETS) {
 			skipCount++;
 			continue;
 		}
-		// modFolder-prefixed, not just the label - 51 labels are shared
-		// between the two styles (every style has its own "Cook", "Farmer",
-		// etc.), so the label alone would have let the second style's file
-		// silently overwrite the first's on disk while the manifest still
-		// pointed both style keys at whichever one wrote last. Confirmed by
-		// diffing styles/medievalspruce.json and styles/caledonia.json's
-		// label sets before wiring this in.
-		const outLabel = `${modFolder}_${norm(shape.label) || shape.id}`;
+		// Style-prefixed, so the many labels and ids styles share ("Cook",
+		// "Farmer") can't overwrite each other's files. Hand-sourced styles
+		// keep their original label-based names.
+		const outLabel = pack.handSourced ? `${pack.id}_${norm(shape.label) || shape.id}` : `${pack.id}_${shape.id}`;
 		try {
 			const override = OVERRIDES[`${styleFile}::${shape.id}`];
 			let result;
@@ -1117,7 +1117,7 @@ for (const { styleFile, modFolder } of STYLE_TARGETS) {
 			// Some catalog footprints are the blueprint turned a quarter; the
 			// planner corrects for that, so keep the blueprint's own size.
 			if (hutBlocks.length) shape.huts = { size_x: result.size_x, size_z: result.size_z, blocks: hutBlocks };
-			fs.writeFileSync(path.join(OUT_DIR, `${outLabel}.json`), JSON.stringify(result));
+			fs.writeFileSync(path.join(OUT_DIR, `${outLabel}.json`), JSON.stringify(packRooftopData(result)));
 			const unresolvedCount = result.grid.flat().filter((c) => c && !c.icon).length;
 			const totalCount = result.grid.flat().filter((c) => c).length;
 			console.log(`${shape.id}: ${result.size_x}x${result.size_z}, ${totalCount} occupied cells, ${unresolvedCount} unresolved (${relPath})`);
@@ -1128,11 +1128,11 @@ for (const { styleFile, modFolder } of STYLE_TARGETS) {
 			skipCount++;
 		}
 	}
-	const styleData = JSON.parse(fs.readFileSync(path.join(REPO_ROOT, styleFile), "utf8"));
-	styleData.shapes = shapes;
 	fs.writeFileSync(path.join(REPO_ROOT, styleFile), JSON.stringify(styleData, null, "\t") + "\n");
 	console.log(`${styleFile}: hut positions for ${shapes.filter((s) => s.huts).length}/${shapes.length} shapes`);
 }
 
-fs.writeFileSync(path.join(OUT_DIR, "manifest.json"), JSON.stringify(manifest, null, "\t") + "\n");
+// Sorted, so a partial run doesn't reorder everything.
+const sortedManifest = Object.fromEntries(Object.entries(manifest).sort(([a], [b]) => a.localeCompare(b)));
+fs.writeFileSync(manifestPath, JSON.stringify(sortedManifest, null, "\t") + "\n");
 console.log(`\nWrote ${successCount} buildings + manifest.json to ${OUT_DIR} (${skipCount} skipped - see warnings above)`);

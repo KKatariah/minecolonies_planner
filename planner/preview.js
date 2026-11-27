@@ -75,6 +75,13 @@ function updatePreviewSidebar() {
 	if (hasRooftopData) setViewButtons("front");
 
 	const candidates = getFrontImageCandidates(shape);
+	// No photos for this style: its render is the preview.
+	if (!candidates.length && hasRooftopData) {
+		previewViewToggle.hidden = true;
+		previewImage.removeAttribute("src");
+		showPreviewView("top");
+		return;
+	}
 	let index = 0;
 	const tryNext = () => {
 		if (requestId !== previewRequestId) return;

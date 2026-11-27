@@ -1,0 +1,2081 @@
+{
+	"name": "Thaylar's Decorations",
+	"shapes": [
+		{
+			"id": "homes_house",
+			"label": "Homes House",
+			"w": 17,
+			"h": 17,
+			"category": "decoration",
+			"emoji": "🌿",
+			"levels": [
+				{
+					"level": 1,
+					"materials": {
+						"minecraft:cobblestone": 74,
+						"minecraft:grass_block": 209,
+						"minecraft:dirt": 52,
+						"minecraft:stone_bricks": 44,
+						"minecraft:stone_brick_stairs": 24,
+						"minecraft:oak_planks": 49,
+						"minecraft:spruce_log": 123,
+						"domum_ornamentum:plain@@minecraft:stripped_spruce_wood,minecraft:white_wool": 59,
+						"domum_ornamentum:vanilla_wall_compat": 36,
+						"minecraft:oak_stairs": 8,
+						"domum_ornamentum:side_framed@@minecraft:stripped_spruce_wood,minecraft:white_wool": 36,
+						"domum_ornamentum:panel@@minecraft:stripped_spruce_wood": 27,
+						"domum_ornamentum:up_gated@@minecraft:stripped_spruce_wood,minecraft:white_wool": 40,
+						"domum_ornamentum:horizontal_plain@@minecraft:stripped_spruce_wood,minecraft:white_wool": 15,
+						"minecraft:lantern": 3,
+						"domum_ornamentum:double_crossed@@minecraft:stripped_spruce_wood,minecraft:white_wool": 1,
+						"domum_ornamentum:vanilla_stairs_compat": 15,
+						"domum_ornamentum:vanilla_slab_compat": 24,
+						"minecraft:oak_slab": 55,
+						"minecraft:stripped_spruce_log": 72,
+						"minecraft:ladder": 5,
+						"minecraft:deepslate_tile_slab": 38,
+						"minecraft:deepslate_tile_stairs": 120,
+						"minecraft:oxidized_cut_copper_slab": 6,
+						"minecraft:oxidized_cut_copper_stairs": 24,
+						"minecraft:spruce_stairs": 26,
+						"domum_ornamentum:vanilla_fence_gate_compat": 4,
+						"minecraft:deepslate_tiles": 10,
+						"minecraft:oxidized_copper": 3,
+						"minecraft:red_wool": 1
+					},
+					"upgradeCost": {
+						"minecraft:cobblestone": 74,
+						"minecraft:grass_block": 209,
+						"minecraft:dirt": 52,
+						"minecraft:stone_bricks": 44,
+						"minecraft:stone_brick_stairs": 24,
+						"minecraft:oak_planks": 49,
+						"minecraft:spruce_log": 123,
+						"domum_ornamentum:plain@@minecraft:stripped_spruce_wood,minecraft:white_wool": 59,
+						"domum_ornamentum:vanilla_wall_compat": 36,
+						"minecraft:oak_stairs": 8,
+						"domum_ornamentum:side_framed@@minecraft:stripped_spruce_wood,minecraft:white_wool": 36,
+						"domum_ornamentum:panel@@minecraft:stripped_spruce_wood": 27,
+						"domum_ornamentum:up_gated@@minecraft:stripped_spruce_wood,minecraft:white_wool": 40,
+						"domum_ornamentum:horizontal_plain@@minecraft:stripped_spruce_wood,minecraft:white_wool": 15,
+						"minecraft:lantern": 3,
+						"domum_ornamentum:double_crossed@@minecraft:stripped_spruce_wood,minecraft:white_wool": 1,
+						"domum_ornamentum:vanilla_stairs_compat": 15,
+						"domum_ornamentum:vanilla_slab_compat": 24,
+						"minecraft:oak_slab": 55,
+						"minecraft:stripped_spruce_log": 72,
+						"minecraft:ladder": 5,
+						"minecraft:deepslate_tile_slab": 38,
+						"minecraft:deepslate_tile_stairs": 120,
+						"minecraft:oxidized_cut_copper_slab": 6,
+						"minecraft:oxidized_cut_copper_stairs": 24,
+						"minecraft:spruce_stairs": 26,
+						"domum_ornamentum:vanilla_fence_gate_compat": 4,
+						"minecraft:deepslate_tiles": 10,
+						"minecraft:oxidized_copper": 3,
+						"minecraft:red_wool": 1
+					}
+				}
+			],
+			"subcategory": "homes"
+		},
+		{
+			"id": "homes_house_a",
+			"label": "Homes House A",
+			"w": 16,
+			"h": 12,
+			"category": "decoration",
+			"emoji": "🌿",
+			"levels": [
+				{
+					"level": 1,
+					"materials": {
+						"minecraft:grass_block": 90,
+						"minecraft:dirt": 323,
+						"minecraft:cobblestone": 160,
+						"minecraft:gravel": 53,
+						"minecraft:crafting_table": 5,
+						"minecraft:barrel": 5,
+						"minecraft:cobblestone_stairs": 95,
+						"storagedrawers:oak_full_drawers_4": 23,
+						"storagedrawers:oak_half_drawers_4": 21,
+						"minecraft:spruce_door": 4,
+						"domum_ornamentum:architectscutter": 1,
+						"minecraft:spruce_pressure_plate": 2,
+						"minecraft:spruce_planks": 1,
+						"minecraft:spruce_stairs": 123,
+						"minecraft:chest": 8,
+						"minecraft:stonecutter": 1,
+						"minecraft:oak_leaves": 26,
+						"minecraft:wall_torch": 2,
+						"minecraft:furnace": 5,
+						"minecraft:smoker": 1,
+						"minecraft:blast_furnace": 1,
+						"minecraft:spruce_fence": 8,
+						"minecraft:cobblestone_slab": 63,
+						"minecraft:stripped_spruce_log": 76,
+						"minecraft:spruce_slab": 94,
+						"supplementaries:flower_box": 18,
+						"minecraft:stripped_oak_log": 164,
+						"minecraft:oak_planks": 107,
+						"minecraft:oak_stairs": 77,
+						"minecraft:oak_door": 2,
+						"minecraft:oak_trapdoor": 29,
+						"minecraft:campfire": 1,
+						"minecraft:spruce_trapdoor": 10,
+						"minecraft:lantern": 2,
+						"minecraft:spruce_fence_gate": 43,
+						"storagedrawers:spruce_half_drawers_4": 4,
+						"supplementaries:book_pile_horizontal": 1,
+						"minecraft:ladder": 5,
+						"minecraft:glass_pane": 10,
+						"domum_ornamentum:panel@@minecraft:cobblestone": 6,
+						"minecraft:bookshelf": 30,
+						"minecraft:enchanting_table": 1,
+						"minecraft:birch_stairs": 27,
+						"minecraft:cobblestone_wall": 1
+					},
+					"upgradeCost": {
+						"minecraft:grass_block": 90,
+						"minecraft:dirt": 323,
+						"minecraft:cobblestone": 160,
+						"minecraft:gravel": 53,
+						"minecraft:crafting_table": 5,
+						"minecraft:barrel": 5,
+						"minecraft:cobblestone_stairs": 95,
+						"storagedrawers:oak_full_drawers_4": 23,
+						"storagedrawers:oak_half_drawers_4": 21,
+						"minecraft:spruce_door": 4,
+						"domum_ornamentum:architectscutter": 1,
+						"minecraft:spruce_pressure_plate": 2,
+						"minecraft:spruce_planks": 1,
+						"minecraft:spruce_stairs": 123,
+						"minecraft:chest": 8,
+						"minecraft:stonecutter": 1,
+						"minecraft:oak_leaves": 26,
+						"minecraft:wall_torch": 2,
+						"minecraft:furnace": 5,
+						"minecraft:smoker": 1,
+						"minecraft:blast_furnace": 1,
+						"minecraft:spruce_fence": 8,
+						"minecraft:cobblestone_slab": 63,
+						"minecraft:stripped_spruce_log": 76,
+						"minecraft:spruce_slab": 94,
+						"supplementaries:flower_box": 18,
+						"minecraft:stripped_oak_log": 164,
+						"minecraft:oak_planks": 107,
+						"minecraft:oak_stairs": 77,
+						"minecraft:oak_door": 2,
+						"minecraft:oak_trapdoor": 29,
+						"minecraft:campfire": 1,
+						"minecraft:spruce_trapdoor": 10,
+						"minecraft:lantern": 2,
+						"minecraft:spruce_fence_gate": 43,
+						"storagedrawers:spruce_half_drawers_4": 4,
+						"supplementaries:book_pile_horizontal": 1,
+						"minecraft:ladder": 5,
+						"minecraft:glass_pane": 10,
+						"domum_ornamentum:panel@@minecraft:cobblestone": 6,
+						"minecraft:bookshelf": 30,
+						"minecraft:enchanting_table": 1,
+						"minecraft:birch_stairs": 27,
+						"minecraft:cobblestone_wall": 1
+					}
+				}
+			],
+			"subcategory": "homes"
+		},
+		{
+			"id": "homes_house_b",
+			"label": "Homes House B",
+			"w": 18,
+			"h": 25,
+			"category": "decoration",
+			"emoji": "🌿",
+			"levels": [
+				{
+					"level": 1,
+					"materials": {
+						"minecraft:stone_bricks": 515,
+						"minecraft:stone_brick_wall": 23,
+						"minecraft:stone_brick_stairs": 42,
+						"domum_ornamentum:panel@@minecraft:waxed_oxidized_copper": 42,
+						"minecraft:stone_brick_slab": 11,
+						"minecraft:stripped_spruce_log": 266,
+						"domum_ornamentum:vanilla_stairs_compat": 283,
+						"minecraft:torch": 16,
+						"minecraft:ladder": 68,
+						"domum_ornamentum:vanilla_wall_compat": 52,
+						"minecraft:spruce_door": 2,
+						"minecraft:oak_planks": 18,
+						"minecraft:oak_stairs": 20,
+						"minecraft:glass_pane": 86,
+						"minecraft:lantern": 21,
+						"domum_ornamentum:panel": 91,
+						"minecraft:chain": 25,
+						"domum_ornamentum:panel@@minecraft:oxidized_copper": 79,
+						"minecraft:deepslate_brick_stairs": 238,
+						"minecraft:stripped_spruce_wood": 2,
+						"minecraft:deepslate_bricks": 209,
+						"minecraft:stripped_oak_log": 75,
+						"minecraft:birch_stairs": 88,
+						"minecraft:oak_slab": 42,
+						"domum_ornamentum:squarepillar@@minecraft:stripped_spruce_wood": 39,
+						"domum_ornamentum:panel@@minecraft:birch_planks": 56,
+						"domum_ornamentum:vanilla_fence_compat": 58,
+						"domum_ornamentum:panel@@minecraft:deepslate_bricks": 32,
+						"minecraft:birch_planks": 22,
+						"minecraft:oxidized_copper": 21,
+						"domum_ornamentum:squarepillar@@minecraft:birch_planks": 4,
+						"minecraft:stripped_birch_log": 1
+					},
+					"upgradeCost": {
+						"minecraft:stone_bricks": 515,
+						"minecraft:stone_brick_wall": 23,
+						"minecraft:stone_brick_stairs": 42,
+						"domum_ornamentum:panel@@minecraft:waxed_oxidized_copper": 42,
+						"minecraft:stone_brick_slab": 11,
+						"minecraft:stripped_spruce_log": 266,
+						"domum_ornamentum:vanilla_stairs_compat": 283,
+						"minecraft:torch": 16,
+						"minecraft:ladder": 68,
+						"domum_ornamentum:vanilla_wall_compat": 52,
+						"minecraft:spruce_door": 2,
+						"minecraft:oak_planks": 18,
+						"minecraft:oak_stairs": 20,
+						"minecraft:glass_pane": 86,
+						"minecraft:lantern": 21,
+						"domum_ornamentum:panel": 91,
+						"minecraft:chain": 25,
+						"domum_ornamentum:panel@@minecraft:oxidized_copper": 79,
+						"minecraft:deepslate_brick_stairs": 238,
+						"minecraft:stripped_spruce_wood": 2,
+						"minecraft:deepslate_bricks": 209,
+						"minecraft:stripped_oak_log": 75,
+						"minecraft:birch_stairs": 88,
+						"minecraft:oak_slab": 42,
+						"domum_ornamentum:squarepillar@@minecraft:stripped_spruce_wood": 39,
+						"domum_ornamentum:panel@@minecraft:birch_planks": 56,
+						"domum_ornamentum:vanilla_fence_compat": 58,
+						"domum_ornamentum:panel@@minecraft:deepslate_bricks": 32,
+						"minecraft:birch_planks": 22,
+						"minecraft:oxidized_copper": 21,
+						"domum_ornamentum:squarepillar@@minecraft:birch_planks": 4,
+						"minecraft:stripped_birch_log": 1
+					}
+				}
+			],
+			"subcategory": "homes"
+		},
+		{
+			"id": "homes_house_c",
+			"label": "Homes House C",
+			"w": 22,
+			"h": 27,
+			"category": "decoration",
+			"emoji": "🌿",
+			"levels": [
+				{
+					"level": 1,
+					"materials": {
+						"minecraft:stone_bricks": 1034,
+						"minecraft:stone_brick_wall": 39,
+						"minecraft:spruce_door": 12,
+						"minecraft:spruce_stairs": 18,
+						"minecraft:stone_brick_stairs": 93,
+						"domum_ornamentum:squarepillar@@minecraft:stone_bricks": 6,
+						"domum_ornamentum:vanilla_fence_compat": 77,
+						"minecraft:lantern": 18,
+						"minecraft:spruce_slab": 266,
+						"minecraft:stone_brick_slab": 3,
+						"domum_ornamentum:panel@@minecraft:waxed_oxidized_copper": 84,
+						"minecraft:stripped_spruce_log": 647,
+						"minecraft:spruce_planks": 2,
+						"domum_ornamentum:vanilla_stairs_compat": 466,
+						"minecraft:torch": 34,
+						"minecraft:ladder": 101,
+						"minecraft:glass_pane": 131,
+						"domum_ornamentum:vanilla_wall_compat": 80,
+						"domum_ornamentum:panel": 170,
+						"minecraft:chain": 20,
+						"domum_ornamentum:panel@@minecraft:oxidized_copper": 112,
+						"minecraft:deepslate_brick_stairs": 337,
+						"domum_ornamentum:squarepillar@@minecraft:stripped_spruce_wood": 100,
+						"minecraft:deepslate_brick_slab": 7,
+						"minecraft:deepslate_bricks": 269,
+						"minecraft:oxidized_copper": 51
+					},
+					"upgradeCost": {
+						"minecraft:stone_bricks": 1034,
+						"minecraft:stone_brick_wall": 39,
+						"minecraft:spruce_door": 12,
+						"minecraft:spruce_stairs": 18,
+						"minecraft:stone_brick_stairs": 93,
+						"domum_ornamentum:squarepillar@@minecraft:stone_bricks": 6,
+						"domum_ornamentum:vanilla_fence_compat": 77,
+						"minecraft:lantern": 18,
+						"minecraft:spruce_slab": 266,
+						"minecraft:stone_brick_slab": 3,
+						"domum_ornamentum:panel@@minecraft:waxed_oxidized_copper": 84,
+						"minecraft:stripped_spruce_log": 647,
+						"minecraft:spruce_planks": 2,
+						"domum_ornamentum:vanilla_stairs_compat": 466,
+						"minecraft:torch": 34,
+						"minecraft:ladder": 101,
+						"minecraft:glass_pane": 131,
+						"domum_ornamentum:vanilla_wall_compat": 80,
+						"domum_ornamentum:panel": 170,
+						"minecraft:chain": 20,
+						"domum_ornamentum:panel@@minecraft:oxidized_copper": 112,
+						"minecraft:deepslate_brick_stairs": 337,
+						"domum_ornamentum:squarepillar@@minecraft:stripped_spruce_wood": 100,
+						"minecraft:deepslate_brick_slab": 7,
+						"minecraft:deepslate_bricks": 269,
+						"minecraft:oxidized_copper": 51
+					}
+				}
+			],
+			"subcategory": "homes"
+		},
+		{
+			"id": "homes_small_house",
+			"label": "Homes Small House",
+			"w": 64,
+			"h": 52,
+			"category": "decoration",
+			"emoji": "🌿",
+			"levels": [
+				{
+					"level": 1,
+					"materials": {
+						"minecraft:black_concrete": 9,
+						"minecraft:bricks": 54,
+						"minecraft:stone_bricks": 233,
+						"minecraft:oak_planks": 49,
+						"minecraft:stone_slab": 5,
+						"minecraft:stripped_spruce_log": 108,
+						"minecraft:stone": 3,
+						"minecraft:cobblestone": 3,
+						"minecraft:white_concrete": 9,
+						"minecraft:oak_slab": 72,
+						"minecraft:spruce_door": 6,
+						"minecraft:spruce_pressure_plate": 3,
+						"minecraft:brick_slab": 1,
+						"minecraft:glass_pane": 24,
+						"minecraft:furnace": 1,
+						"minecraft:dark_oak_stairs": 159,
+						"minecraft:spruce_slab": 10,
+						"minecraft:spruce_stairs": 9,
+						"minecraft:stone_brick_stairs": 1,
+						"minecraft:brick_stairs": 3,
+						"minecraft:cobblestone_wall": 11,
+						"minecraft:stripped_spruce_wood": 1,
+						"minecraft:white_terracotta": 118,
+						"minecraft:spruce_planks": 40,
+						"minecraft:ladder": 6,
+						"minecraft:spruce_fence": 3,
+						"minecraft:dark_oak_slab": 35,
+						"create:spruce_window_pane": 1,
+						"minecraft:oak_stairs": 22,
+						"minecraft:dark_oak_fence": 4,
+						"minecraft:lantern": 1,
+						"minecraft:flower_pot": 2,
+						"minecraft:brick_wall": 1
+					},
+					"upgradeCost": {
+						"minecraft:black_concrete": 9,
+						"minecraft:bricks": 54,
+						"minecraft:stone_bricks": 233,
+						"minecraft:oak_planks": 49,
+						"minecraft:stone_slab": 5,
+						"minecraft:stripped_spruce_log": 108,
+						"minecraft:stone": 3,
+						"minecraft:cobblestone": 3,
+						"minecraft:white_concrete": 9,
+						"minecraft:oak_slab": 72,
+						"minecraft:spruce_door": 6,
+						"minecraft:spruce_pressure_plate": 3,
+						"minecraft:brick_slab": 1,
+						"minecraft:glass_pane": 24,
+						"minecraft:furnace": 1,
+						"minecraft:dark_oak_stairs": 159,
+						"minecraft:spruce_slab": 10,
+						"minecraft:spruce_stairs": 9,
+						"minecraft:stone_brick_stairs": 1,
+						"minecraft:brick_stairs": 3,
+						"minecraft:cobblestone_wall": 11,
+						"minecraft:stripped_spruce_wood": 1,
+						"minecraft:white_terracotta": 118,
+						"minecraft:spruce_planks": 40,
+						"minecraft:ladder": 6,
+						"minecraft:spruce_fence": 3,
+						"minecraft:dark_oak_slab": 35,
+						"create:spruce_window_pane": 1,
+						"minecraft:oak_stairs": 22,
+						"minecraft:dark_oak_fence": 4,
+						"minecraft:lantern": 1,
+						"minecraft:flower_pot": 2,
+						"minecraft:brick_wall": 1
+					}
+				}
+			],
+			"subcategory": "homes"
+		},
+		{
+			"id": "trees_palm_trees_palm_a",
+			"label": "Trees Palm Trees Palm A",
+			"w": 9,
+			"h": 9,
+			"category": "decoration",
+			"emoji": "🌿",
+			"levels": [
+				{
+					"level": 1,
+					"materials": {
+						"minecraft:jungle_wood": 2,
+						"minecraft:jungle_leaves": 49
+					},
+					"upgradeCost": {
+						"minecraft:jungle_wood": 2,
+						"minecraft:jungle_leaves": 49
+					}
+				}
+			],
+			"subcategory": "trees"
+		},
+		{
+			"id": "trees_palm_trees_palm_b",
+			"label": "Trees Palm Trees Palm B",
+			"w": 7,
+			"h": 7,
+			"category": "decoration",
+			"emoji": "🌿",
+			"levels": [
+				{
+					"level": 1,
+					"materials": {
+						"minecraft:jungle_wood": 2,
+						"minecraft:jungle_leaves": 50
+					},
+					"upgradeCost": {
+						"minecraft:jungle_wood": 2,
+						"minecraft:jungle_leaves": 50
+					}
+				}
+			],
+			"subcategory": "trees"
+		},
+		{
+			"id": "trees_palm_trees_palm_c",
+			"label": "Trees Palm Trees Palm C",
+			"w": 7,
+			"h": 7,
+			"category": "decoration",
+			"emoji": "🌿",
+			"levels": [
+				{
+					"level": 1,
+					"materials": {
+						"minecraft:jungle_wood": 2,
+						"minecraft:jungle_leaves": 26
+					},
+					"upgradeCost": {
+						"minecraft:jungle_wood": 2,
+						"minecraft:jungle_leaves": 26
+					}
+				}
+			],
+			"subcategory": "trees"
+		},
+		{
+			"id": "trees_palm_trees_palm_d",
+			"label": "Trees Palm Trees Palm D",
+			"w": 9,
+			"h": 9,
+			"category": "decoration",
+			"emoji": "🌿",
+			"levels": [
+				{
+					"level": 1,
+					"materials": {
+						"minecraft:jungle_wood": 2,
+						"minecraft:jungle_leaves": 85
+					},
+					"upgradeCost": {
+						"minecraft:jungle_wood": 2,
+						"minecraft:jungle_leaves": 85
+					}
+				}
+			],
+			"subcategory": "trees"
+		},
+		{
+			"id": "trees_palm_trees_palm_tree_a",
+			"label": "Trees Palm Trees Palm Tree A",
+			"w": 7,
+			"h": 7,
+			"category": "decoration",
+			"emoji": "🌿",
+			"levels": [
+				{
+					"level": 1,
+					"materials": {
+						"minecraft:jungle_log": 12,
+						"domum_ornamentum:vanilla_stairs_compat": 4,
+						"minecraft:jungle_leaves": 26,
+						"minecraft:jungle_wood": 1
+					},
+					"upgradeCost": {
+						"minecraft:jungle_log": 12,
+						"domum_ornamentum:vanilla_stairs_compat": 4,
+						"minecraft:jungle_leaves": 26,
+						"minecraft:jungle_wood": 1
+					}
+				}
+			],
+			"subcategory": "trees"
+		},
+		{
+			"id": "trees_palm_trees_palm_tree_b",
+			"label": "Trees Palm Trees Palm Tree B",
+			"w": 7,
+			"h": 7,
+			"category": "decoration",
+			"emoji": "🌿",
+			"levels": [
+				{
+					"level": 1,
+					"materials": {
+						"minecraft:jungle_log": 7,
+						"domum_ornamentum:vanilla_stairs_compat": 6,
+						"minecraft:jungle_leaves": 50,
+						"minecraft:jungle_wood": 1
+					},
+					"upgradeCost": {
+						"minecraft:jungle_log": 7,
+						"domum_ornamentum:vanilla_stairs_compat": 6,
+						"minecraft:jungle_leaves": 50,
+						"minecraft:jungle_wood": 1
+					}
+				}
+			],
+			"subcategory": "trees"
+		},
+		{
+			"id": "trees_palm_trees_palm_tree_c",
+			"label": "Trees Palm Trees Palm Tree C",
+			"w": 7,
+			"h": 7,
+			"category": "decoration",
+			"emoji": "🌿",
+			"levels": [
+				{
+					"level": 1,
+					"materials": {
+						"minecraft:jungle_log": 7,
+						"domum_ornamentum:vanilla_stairs_compat": 6,
+						"minecraft:jungle_leaves": 50,
+						"minecraft:jungle_wood": 1
+					},
+					"upgradeCost": {
+						"minecraft:jungle_log": 7,
+						"domum_ornamentum:vanilla_stairs_compat": 6,
+						"minecraft:jungle_leaves": 50,
+						"minecraft:jungle_wood": 1
+					}
+				}
+			],
+			"subcategory": "trees"
+		},
+		{
+			"id": "trees_palm_trees_palm_tree_d",
+			"label": "Trees Palm Trees Palm Tree D",
+			"w": 7,
+			"h": 7,
+			"category": "decoration",
+			"emoji": "🌿",
+			"levels": [
+				{
+					"level": 1,
+					"materials": {
+						"minecraft:jungle_log": 14,
+						"domum_ornamentum:vanilla_stairs_compat": 2,
+						"minecraft:jungle_leaves": 50,
+						"minecraft:jungle_wood": 1
+					},
+					"upgradeCost": {
+						"minecraft:jungle_log": 14,
+						"domum_ornamentum:vanilla_stairs_compat": 2,
+						"minecraft:jungle_leaves": 50,
+						"minecraft:jungle_wood": 1
+					}
+				}
+			],
+			"subcategory": "trees"
+		},
+		{
+			"id": "trees_palm_trees_palm_tree_e",
+			"label": "Trees Palm Trees Palm Tree E",
+			"w": 9,
+			"h": 9,
+			"category": "decoration",
+			"emoji": "🌿",
+			"levels": [
+				{
+					"level": 1,
+					"materials": {
+						"minecraft:jungle_log": 8,
+						"domum_ornamentum:vanilla_stairs_compat": 4,
+						"minecraft:jungle_leaves": 49,
+						"minecraft:jungle_wood": 1
+					},
+					"upgradeCost": {
+						"minecraft:jungle_log": 8,
+						"domum_ornamentum:vanilla_stairs_compat": 4,
+						"minecraft:jungle_leaves": 49,
+						"minecraft:jungle_wood": 1
+					}
+				}
+			],
+			"subcategory": "trees"
+		},
+		{
+			"id": "trees_spruce_trees_spruce_a",
+			"label": "Trees Spruce Trees Spruce A",
+			"w": 11,
+			"h": 11,
+			"category": "decoration",
+			"emoji": "🌿",
+			"levels": [
+				{
+					"level": 1,
+					"materials": {
+						"minecraft:spruce_log": 59,
+						"minecraft:spruce_leaves": 180
+					},
+					"upgradeCost": {
+						"minecraft:spruce_log": 59,
+						"minecraft:spruce_leaves": 180
+					}
+				}
+			],
+			"subcategory": "trees"
+		},
+		{
+			"id": "trees_spruce_trees_spruce_b",
+			"label": "Trees Spruce Trees Spruce B",
+			"w": 9,
+			"h": 9,
+			"category": "decoration",
+			"emoji": "🌿",
+			"levels": [
+				{
+					"level": 1,
+					"materials": {
+						"minecraft:spruce_log": 39,
+						"minecraft:spruce_leaves": 93
+					},
+					"upgradeCost": {
+						"minecraft:spruce_log": 39,
+						"minecraft:spruce_leaves": 93
+					}
+				}
+			],
+			"subcategory": "trees"
+		},
+		{
+			"id": "trees_spruce_trees_spruce_c",
+			"label": "Trees Spruce Trees Spruce C",
+			"w": 7,
+			"h": 7,
+			"category": "decoration",
+			"emoji": "🌿",
+			"levels": [
+				{
+					"level": 1,
+					"materials": {
+						"minecraft:spruce_log": 35,
+						"minecraft:spruce_leaves": 76
+					},
+					"upgradeCost": {
+						"minecraft:spruce_log": 35,
+						"minecraft:spruce_leaves": 76
+					}
+				}
+			],
+			"subcategory": "trees"
+		},
+		{
+			"id": "trees_spruce_trees_spruce_d",
+			"label": "Trees Spruce Trees Spruce D",
+			"w": 7,
+			"h": 7,
+			"category": "decoration",
+			"emoji": "🌿",
+			"levels": [
+				{
+					"level": 1,
+					"materials": {
+						"minecraft:spruce_log": 24,
+						"minecraft:spruce_leaves": 48
+					},
+					"upgradeCost": {
+						"minecraft:spruce_log": 24,
+						"minecraft:spruce_leaves": 48
+					}
+				}
+			],
+			"subcategory": "trees"
+		},
+		{
+			"id": "trees_spruce_trees_spruce_e",
+			"label": "Trees Spruce Trees Spruce E",
+			"w": 5,
+			"h": 5,
+			"category": "decoration",
+			"emoji": "🌿",
+			"levels": [
+				{
+					"level": 1,
+					"materials": {
+						"minecraft:spruce_log": 12,
+						"minecraft:spruce_leaves": 22
+					},
+					"upgradeCost": {
+						"minecraft:spruce_log": 12,
+						"minecraft:spruce_leaves": 22
+					}
+				}
+			],
+			"subcategory": "trees"
+		},
+		{
+			"id": "trees_spruce_trees_spruce_f",
+			"label": "Trees Spruce Trees Spruce F",
+			"w": 11,
+			"h": 11,
+			"category": "decoration",
+			"emoji": "🌿",
+			"levels": [
+				{
+					"level": 1,
+					"materials": {
+						"minecraft:spruce_log": 42,
+						"minecraft:spruce_leaves": 140
+					},
+					"upgradeCost": {
+						"minecraft:spruce_log": 42,
+						"minecraft:spruce_leaves": 140
+					}
+				}
+			],
+			"subcategory": "trees"
+		},
+		{
+			"id": "palisade_corner",
+			"label": "Palisade Corner",
+			"w": 11,
+			"h": 11,
+			"category": "walls",
+			"emoji": "🧱",
+			"levels": [
+				{
+					"level": 1,
+					"materials": {
+						"minecraft:stripped_spruce_log": 46,
+						"minecraft:wall_torch": 4,
+						"domum_ornamentum:vanilla_wall_compat": 17,
+						"domum_ornamentum:vanilla_fence_compat": 17
+					},
+					"upgradeCost": {
+						"minecraft:stripped_spruce_log": 46,
+						"minecraft:wall_torch": 4,
+						"domum_ornamentum:vanilla_wall_compat": 17,
+						"domum_ornamentum:vanilla_fence_compat": 17
+					}
+				}
+			],
+			"subcategory": "palisade"
+		},
+		{
+			"id": "palisade_diagonal",
+			"label": "Palisade Diagonal",
+			"w": 11,
+			"h": 11,
+			"category": "walls",
+			"emoji": "🧱",
+			"levels": [
+				{
+					"level": 1,
+					"materials": {
+						"minecraft:stripped_spruce_log": 40,
+						"minecraft:wall_torch": 2,
+						"domum_ornamentum:vanilla_wall_compat": 15,
+						"domum_ornamentum:vanilla_fence_compat": 15
+					},
+					"upgradeCost": {
+						"minecraft:stripped_spruce_log": 40,
+						"minecraft:wall_torch": 2,
+						"domum_ornamentum:vanilla_wall_compat": 15,
+						"domum_ornamentum:vanilla_fence_compat": 15
+					}
+				}
+			],
+			"subcategory": "palisade"
+		},
+		{
+			"id": "palisade_gate",
+			"label": "Palisade Gate",
+			"w": 11,
+			"h": 5,
+			"category": "walls",
+			"emoji": "🧱",
+			"levels": [
+				{
+					"level": 1,
+					"materials": {
+						"minecraft:stripped_spruce_log": 24,
+						"minecraft:spruce_fence": 1,
+						"minecraft:spruce_fence_gate": 3,
+						"minecraft:wall_torch": 2,
+						"domum_ornamentum:vanilla_wall_compat": 8,
+						"domum_ornamentum:vanilla_stairs_compat": 16,
+						"domum_ornamentum:vanilla_fence_compat": 8
+					},
+					"upgradeCost": {
+						"minecraft:stripped_spruce_log": 24,
+						"minecraft:spruce_fence": 1,
+						"minecraft:spruce_fence_gate": 3,
+						"minecraft:wall_torch": 2,
+						"domum_ornamentum:vanilla_wall_compat": 8,
+						"domum_ornamentum:vanilla_stairs_compat": 16,
+						"domum_ornamentum:vanilla_fence_compat": 8
+					}
+				}
+			],
+			"subcategory": "palisade"
+		},
+		{
+			"id": "palisade_slope_slab",
+			"label": "Palisade Slope Slab",
+			"w": 11,
+			"h": 5,
+			"category": "walls",
+			"emoji": "🧱",
+			"levels": [
+				{
+					"level": 1,
+					"materials": {
+						"minecraft:stripped_spruce_log": 34,
+						"minecraft:wall_torch": 3,
+						"domum_ornamentum:vanilla_wall_compat": 11,
+						"domum_ornamentum:vanilla_fence_compat": 11
+					},
+					"upgradeCost": {
+						"minecraft:stripped_spruce_log": 34,
+						"minecraft:wall_torch": 3,
+						"domum_ornamentum:vanilla_wall_compat": 11,
+						"domum_ornamentum:vanilla_fence_compat": 11
+					}
+				}
+			],
+			"subcategory": "palisade"
+		},
+		{
+			"id": "palisade_slope_stair",
+			"label": "Palisade Slope Stair",
+			"w": 11,
+			"h": 5,
+			"category": "walls",
+			"emoji": "🧱",
+			"levels": [
+				{
+					"level": 1,
+					"materials": {
+						"minecraft:stripped_spruce_log": 32,
+						"domum_ornamentum:vanilla_wall_compat": 11,
+						"minecraft:wall_torch": 3,
+						"domum_ornamentum:vanilla_fence_compat": 11
+					},
+					"upgradeCost": {
+						"minecraft:stripped_spruce_log": 32,
+						"domum_ornamentum:vanilla_wall_compat": 11,
+						"minecraft:wall_torch": 3,
+						"domum_ornamentum:vanilla_fence_compat": 11
+					}
+				}
+			],
+			"subcategory": "palisade"
+		},
+		{
+			"id": "palisade_straight_a",
+			"label": "Palisade Straight A",
+			"w": 11,
+			"h": 5,
+			"category": "walls",
+			"emoji": "🧱",
+			"levels": [
+				{
+					"level": 1,
+					"materials": {
+						"minecraft:stripped_spruce_log": 35,
+						"minecraft:wall_torch": 2,
+						"domum_ornamentum:vanilla_fence_compat": 11,
+						"domum_ornamentum:vanilla_wall_compat": 10
+					},
+					"upgradeCost": {
+						"minecraft:stripped_spruce_log": 35,
+						"minecraft:wall_torch": 2,
+						"domum_ornamentum:vanilla_fence_compat": 11,
+						"domum_ornamentum:vanilla_wall_compat": 10
+					}
+				}
+			],
+			"subcategory": "palisade"
+		},
+		{
+			"id": "palisade_straight_b",
+			"label": "Palisade Straight B",
+			"w": 11,
+			"h": 5,
+			"category": "walls",
+			"emoji": "🧱",
+			"levels": [
+				{
+					"level": 1,
+					"materials": {
+						"minecraft:stripped_spruce_log": 32,
+						"minecraft:wall_torch": 3,
+						"domum_ornamentum:vanilla_wall_compat": 11,
+						"domum_ornamentum:vanilla_fence_compat": 11
+					},
+					"upgradeCost": {
+						"minecraft:stripped_spruce_log": 32,
+						"minecraft:wall_torch": 3,
+						"domum_ornamentum:vanilla_wall_compat": 11,
+						"domum_ornamentum:vanilla_fence_compat": 11
+					}
+				}
+			],
+			"subcategory": "palisade"
+		},
+		{
+			"id": "palisade_tower_corner",
+			"label": "Palisade Tower Corner",
+			"w": 11,
+			"h": 11,
+			"category": "walls",
+			"emoji": "🧱",
+			"levels": [
+				{
+					"level": 1,
+					"materials": {
+						"minecraft:stripped_spruce_log": 50,
+						"domum_ornamentum:panel@@minecraft:stripped_spruce_wood": 10,
+						"minecraft:spruce_stairs": 2,
+						"minecraft:spruce_slab": 2,
+						"minecraft:wall_torch": 4,
+						"domum_ornamentum:vanilla_wall_compat": 15,
+						"domum_ornamentum:vanilla_fence_compat": 15
+					},
+					"upgradeCost": {
+						"minecraft:stripped_spruce_log": 50,
+						"domum_ornamentum:panel@@minecraft:stripped_spruce_wood": 10,
+						"minecraft:spruce_stairs": 2,
+						"minecraft:spruce_slab": 2,
+						"minecraft:wall_torch": 4,
+						"domum_ornamentum:vanilla_wall_compat": 15,
+						"domum_ornamentum:vanilla_fence_compat": 15
+					}
+				}
+			],
+			"subcategory": "palisade"
+		},
+		{
+			"id": "palisade_tower_straight",
+			"label": "Palisade Tower Straight",
+			"w": 11,
+			"h": 5,
+			"category": "walls",
+			"emoji": "🧱",
+			"levels": [
+				{
+					"level": 1,
+					"materials": {
+						"minecraft:stripped_spruce_log": 33,
+						"minecraft:spruce_stairs": 9,
+						"minecraft:wall_torch": 2,
+						"minecraft:spruce_slab": 11,
+						"domum_ornamentum:vanilla_wall_compat": 11,
+						"domum_ornamentum:vanilla_fence_compat": 11
+					},
+					"upgradeCost": {
+						"minecraft:stripped_spruce_log": 33,
+						"minecraft:spruce_stairs": 9,
+						"minecraft:wall_torch": 2,
+						"minecraft:spruce_slab": 11,
+						"domum_ornamentum:vanilla_wall_compat": 11,
+						"domum_ornamentum:vanilla_fence_compat": 11
+					}
+				}
+			],
+			"subcategory": "palisade"
+		},
+		{
+			"id": "sandstone_corner",
+			"label": "Sandstone Corner",
+			"w": 11,
+			"h": 11,
+			"category": "walls",
+			"emoji": "🧱",
+			"levels": [
+				{
+					"level": 1,
+					"materials": {
+						"domum_ornamentum:panel@@minecraft:cut_sandstone": 3,
+						"minecraft:cut_sandstone": 35,
+						"minecraft:sandstone": 68,
+						"minecraft:smooth_sandstone": 16,
+						"minecraft:smooth_sandstone_stairs": 16,
+						"minecraft:chiseled_sandstone": 7,
+						"domum_ornamentum:vanilla_wall_compat": 19,
+						"minecraft:torch": 3
+					},
+					"upgradeCost": {
+						"domum_ornamentum:panel@@minecraft:cut_sandstone": 3,
+						"minecraft:cut_sandstone": 35,
+						"minecraft:sandstone": 68,
+						"minecraft:smooth_sandstone": 16,
+						"minecraft:smooth_sandstone_stairs": 16,
+						"minecraft:chiseled_sandstone": 7,
+						"domum_ornamentum:vanilla_wall_compat": 19,
+						"minecraft:torch": 3
+					}
+				}
+			],
+			"subcategory": "sandstone"
+		},
+		{
+			"id": "sandstone_diagonal",
+			"label": "Sandstone Diagonal",
+			"w": 11,
+			"h": 11,
+			"category": "walls",
+			"emoji": "🧱",
+			"levels": [
+				{
+					"level": 1,
+					"materials": {
+						"domum_ornamentum:panel@@minecraft:cut_sandstone": 8,
+						"minecraft:cut_sandstone": 21,
+						"minecraft:sandstone": 68,
+						"minecraft:smooth_sandstone": 15,
+						"minecraft:smooth_sandstone_stairs": 11,
+						"minecraft:chiseled_sandstone": 7,
+						"domum_ornamentum:vanilla_wall_compat": 19,
+						"minecraft:torch": 3
+					},
+					"upgradeCost": {
+						"domum_ornamentum:panel@@minecraft:cut_sandstone": 8,
+						"minecraft:cut_sandstone": 21,
+						"minecraft:sandstone": 68,
+						"minecraft:smooth_sandstone": 15,
+						"minecraft:smooth_sandstone_stairs": 11,
+						"minecraft:chiseled_sandstone": 7,
+						"domum_ornamentum:vanilla_wall_compat": 19,
+						"minecraft:torch": 3
+					}
+				}
+			],
+			"subcategory": "sandstone"
+		},
+		{
+			"id": "sandstone_gate",
+			"label": "Sandstone Gate",
+			"w": 11,
+			"h": 5,
+			"category": "walls",
+			"emoji": "🧱",
+			"levels": [
+				{
+					"level": 1,
+					"materials": {
+						"domum_ornamentum:panel@@minecraft:cut_sandstone": 2,
+						"minecraft:cut_sandstone": 24,
+						"minecraft:sandstone": 32,
+						"minecraft:birch_fence_gate": 3,
+						"domum_ornamentum:panel@@minecraft:stripped_birch_wood": 6,
+						"minecraft:ladder": 8,
+						"minecraft:wall_torch": 4,
+						"minecraft:smooth_sandstone": 10,
+						"minecraft:smooth_sandstone_stairs": 14,
+						"minecraft:chiseled_sandstone": 4,
+						"domum_ornamentum:vanilla_wall_compat": 8,
+						"minecraft:smooth_sandstone_slab": 5
+					},
+					"upgradeCost": {
+						"domum_ornamentum:panel@@minecraft:cut_sandstone": 2,
+						"minecraft:cut_sandstone": 24,
+						"minecraft:sandstone": 32,
+						"minecraft:birch_fence_gate": 3,
+						"domum_ornamentum:panel@@minecraft:stripped_birch_wood": 6,
+						"minecraft:ladder": 8,
+						"minecraft:wall_torch": 4,
+						"minecraft:smooth_sandstone": 10,
+						"minecraft:smooth_sandstone_stairs": 14,
+						"minecraft:chiseled_sandstone": 4,
+						"domum_ornamentum:vanilla_wall_compat": 8,
+						"minecraft:smooth_sandstone_slab": 5
+					}
+				}
+			],
+			"subcategory": "sandstone"
+		},
+		{
+			"id": "sandstone_slope_slab",
+			"label": "Sandstone Slope Slab",
+			"w": 11,
+			"h": 5,
+			"category": "walls",
+			"emoji": "🧱",
+			"levels": [
+				{
+					"level": 1,
+					"materials": {
+						"minecraft:cut_sandstone": 22,
+						"minecraft:sandstone": 40,
+						"domum_ornamentum:panel@@minecraft:cut_sandstone": 3,
+						"minecraft:smooth_sandstone": 14,
+						"minecraft:smooth_sandstone_stairs": 12,
+						"minecraft:chiseled_sandstone": 6,
+						"domum_ornamentum:vanilla_wall_compat": 11,
+						"minecraft:sandstone_stairs": 4,
+						"minecraft:torch": 3
+					},
+					"upgradeCost": {
+						"minecraft:cut_sandstone": 22,
+						"minecraft:sandstone": 40,
+						"domum_ornamentum:panel@@minecraft:cut_sandstone": 3,
+						"minecraft:smooth_sandstone": 14,
+						"minecraft:smooth_sandstone_stairs": 12,
+						"minecraft:chiseled_sandstone": 6,
+						"domum_ornamentum:vanilla_wall_compat": 11,
+						"minecraft:sandstone_stairs": 4,
+						"minecraft:torch": 3
+					}
+				}
+			],
+			"subcategory": "sandstone"
+		},
+		{
+			"id": "sandstone_slope_stair",
+			"label": "Sandstone Slope Stair",
+			"w": 11,
+			"h": 5,
+			"category": "walls",
+			"emoji": "🧱",
+			"levels": [
+				{
+					"level": 1,
+					"materials": {
+						"minecraft:cut_sandstone": 11,
+						"minecraft:sandstone": 36,
+						"domum_ornamentum:panel@@minecraft:cut_sandstone": 3,
+						"minecraft:smooth_sandstone": 19,
+						"minecraft:smooth_sandstone_stairs": 23,
+						"minecraft:chiseled_sandstone": 6,
+						"domum_ornamentum:vanilla_wall_compat": 7,
+						"minecraft:sandstone_stairs": 8,
+						"minecraft:torch": 3
+					},
+					"upgradeCost": {
+						"minecraft:cut_sandstone": 11,
+						"minecraft:sandstone": 36,
+						"domum_ornamentum:panel@@minecraft:cut_sandstone": 3,
+						"minecraft:smooth_sandstone": 19,
+						"minecraft:smooth_sandstone_stairs": 23,
+						"minecraft:chiseled_sandstone": 6,
+						"domum_ornamentum:vanilla_wall_compat": 7,
+						"minecraft:sandstone_stairs": 8,
+						"minecraft:torch": 3
+					}
+				}
+			],
+			"subcategory": "sandstone"
+		},
+		{
+			"id": "sandstone_straight_a",
+			"label": "Sandstone Straight A",
+			"w": 11,
+			"h": 5,
+			"category": "walls",
+			"emoji": "🧱",
+			"levels": [
+				{
+					"level": 1,
+					"materials": {
+						"domum_ornamentum:panel@@minecraft:cut_sandstone": 3,
+						"minecraft:cut_sandstone": 22,
+						"minecraft:sandstone": 44,
+						"minecraft:smooth_sandstone": 12,
+						"minecraft:smooth_sandstone_stairs": 12,
+						"minecraft:chiseled_sandstone": 6,
+						"domum_ornamentum:vanilla_wall_compat": 11,
+						"minecraft:torch": 2
+					},
+					"upgradeCost": {
+						"domum_ornamentum:panel@@minecraft:cut_sandstone": 3,
+						"minecraft:cut_sandstone": 22,
+						"minecraft:sandstone": 44,
+						"minecraft:smooth_sandstone": 12,
+						"minecraft:smooth_sandstone_stairs": 12,
+						"minecraft:chiseled_sandstone": 6,
+						"domum_ornamentum:vanilla_wall_compat": 11,
+						"minecraft:torch": 2
+					}
+				}
+			],
+			"subcategory": "sandstone"
+		},
+		{
+			"id": "sandstone_straight_b",
+			"label": "Sandstone Straight B",
+			"w": 11,
+			"h": 5,
+			"category": "walls",
+			"emoji": "🧱",
+			"levels": [
+				{
+					"level": 1,
+					"materials": {
+						"domum_ornamentum:panel@@minecraft:cut_sandstone": 3,
+						"minecraft:cut_sandstone": 22,
+						"minecraft:sandstone": 44,
+						"minecraft:ladder": 4,
+						"minecraft:smooth_sandstone": 12,
+						"minecraft:smooth_sandstone_stairs": 12,
+						"minecraft:chiseled_sandstone": 6,
+						"domum_ornamentum:vanilla_wall_compat": 11,
+						"minecraft:torch": 2
+					},
+					"upgradeCost": {
+						"domum_ornamentum:panel@@minecraft:cut_sandstone": 3,
+						"minecraft:cut_sandstone": 22,
+						"minecraft:sandstone": 44,
+						"minecraft:ladder": 4,
+						"minecraft:smooth_sandstone": 12,
+						"minecraft:smooth_sandstone_stairs": 12,
+						"minecraft:chiseled_sandstone": 6,
+						"domum_ornamentum:vanilla_wall_compat": 11,
+						"minecraft:torch": 2
+					}
+				}
+			],
+			"subcategory": "sandstone"
+		},
+		{
+			"id": "sandstone_tower_corner",
+			"label": "Sandstone Tower Corner",
+			"w": 11,
+			"h": 11,
+			"category": "walls",
+			"emoji": "🧱",
+			"levels": [
+				{
+					"level": 1,
+					"materials": {
+						"domum_ornamentum:panel@@minecraft:cut_sandstone": 6,
+						"minecraft:cut_sandstone": 35,
+						"minecraft:sandstone": 68,
+						"minecraft:ladder": 8,
+						"minecraft:smooth_sandstone": 26,
+						"minecraft:smooth_sandstone_stairs": 16,
+						"minecraft:chiseled_sandstone": 7,
+						"domum_ornamentum:panel@@minecraft:smooth_sandstone": 8,
+						"domum_ornamentum:vanilla_wall_compat": 14,
+						"minecraft:torch": 2,
+						"minecraft:wall_torch": 2,
+						"create:analog_lever": 6,
+						"minecraft:stripped_birch_log": 5,
+						"domum_ornamentum:vanilla_stairs_compat": 6,
+						"domum_ornamentum:vanilla_slab_compat": 3,
+						"domum_ornamentum:shingle_flat_lower@@minecraft:birch_planks": 14,
+						"domum_ornamentum:shingle_flat@@minecraft:birch_planks": 14,
+						"minecraft:birch_planks": 5,
+						"domum_ornamentum:shingle_slab@@minecraft:birch_planks": 7
+					},
+					"upgradeCost": {
+						"domum_ornamentum:panel@@minecraft:cut_sandstone": 6,
+						"minecraft:cut_sandstone": 35,
+						"minecraft:sandstone": 68,
+						"minecraft:ladder": 8,
+						"minecraft:smooth_sandstone": 26,
+						"minecraft:smooth_sandstone_stairs": 16,
+						"minecraft:chiseled_sandstone": 7,
+						"domum_ornamentum:panel@@minecraft:smooth_sandstone": 8,
+						"domum_ornamentum:vanilla_wall_compat": 14,
+						"minecraft:torch": 2,
+						"minecraft:wall_torch": 2,
+						"create:analog_lever": 6,
+						"minecraft:stripped_birch_log": 5,
+						"domum_ornamentum:vanilla_stairs_compat": 6,
+						"domum_ornamentum:vanilla_slab_compat": 3,
+						"domum_ornamentum:shingle_flat_lower@@minecraft:birch_planks": 14,
+						"domum_ornamentum:shingle_flat@@minecraft:birch_planks": 14,
+						"minecraft:birch_planks": 5,
+						"domum_ornamentum:shingle_slab@@minecraft:birch_planks": 7
+					}
+				}
+			],
+			"subcategory": "sandstone"
+		},
+		{
+			"id": "sandstone_tower_straight",
+			"label": "Sandstone Tower Straight",
+			"w": 11,
+			"h": 5,
+			"category": "walls",
+			"emoji": "🧱",
+			"levels": [
+				{
+					"level": 1,
+					"materials": {
+						"domum_ornamentum:panel@@minecraft:cut_sandstone": 3,
+						"minecraft:cut_sandstone": 22,
+						"minecraft:sandstone": 44,
+						"minecraft:ladder": 4,
+						"minecraft:smooth_sandstone": 20,
+						"minecraft:smooth_sandstone_stairs": 12,
+						"minecraft:chiseled_sandstone": 6,
+						"minecraft:wall_torch": 2,
+						"domum_ornamentum:vanilla_wall_compat": 8,
+						"domum_ornamentum:panel@@minecraft:smooth_sandstone": 9,
+						"create:analog_lever": 4,
+						"minecraft:stripped_birch_log": 4,
+						"domum_ornamentum:vanilla_stairs_compat": 4,
+						"domum_ornamentum:vanilla_slab_compat": 6,
+						"domum_ornamentum:shingle_flat_lower@@minecraft:birch_planks": 14,
+						"domum_ornamentum:shingle_flat@@minecraft:birch_planks": 14,
+						"minecraft:birch_planks": 5,
+						"domum_ornamentum:shingle_slab@@minecraft:birch_planks": 7
+					},
+					"upgradeCost": {
+						"domum_ornamentum:panel@@minecraft:cut_sandstone": 3,
+						"minecraft:cut_sandstone": 22,
+						"minecraft:sandstone": 44,
+						"minecraft:ladder": 4,
+						"minecraft:smooth_sandstone": 20,
+						"minecraft:smooth_sandstone_stairs": 12,
+						"minecraft:chiseled_sandstone": 6,
+						"minecraft:wall_torch": 2,
+						"domum_ornamentum:vanilla_wall_compat": 8,
+						"domum_ornamentum:panel@@minecraft:smooth_sandstone": 9,
+						"create:analog_lever": 4,
+						"minecraft:stripped_birch_log": 4,
+						"domum_ornamentum:vanilla_stairs_compat": 4,
+						"domum_ornamentum:vanilla_slab_compat": 6,
+						"domum_ornamentum:shingle_flat_lower@@minecraft:birch_planks": 14,
+						"domum_ornamentum:shingle_flat@@minecraft:birch_planks": 14,
+						"minecraft:birch_planks": 5,
+						"domum_ornamentum:shingle_slab@@minecraft:birch_planks": 7
+					}
+				}
+			],
+			"subcategory": "sandstone"
+		},
+		{
+			"id": "spruce_corner",
+			"label": "Spruce Corner",
+			"w": 11,
+			"h": 11,
+			"category": "walls",
+			"emoji": "🧱",
+			"levels": [
+				{
+					"level": 1,
+					"materials": {
+						"minecraft:stripped_spruce_log": 58,
+						"minecraft:oak_log": 31,
+						"minecraft:spruce_log": 37,
+						"domum_ornamentum:panel@@minecraft:stripped_oak_wood": 14,
+						"minecraft:ladder": 8,
+						"minecraft:oak_fence": 19,
+						"minecraft:torch": 3
+					},
+					"upgradeCost": {
+						"minecraft:stripped_spruce_log": 58,
+						"minecraft:oak_log": 31,
+						"minecraft:spruce_log": 37,
+						"domum_ornamentum:panel@@minecraft:stripped_oak_wood": 14,
+						"minecraft:ladder": 8,
+						"minecraft:oak_fence": 19,
+						"minecraft:torch": 3
+					}
+				}
+			],
+			"subcategory": "spruce"
+		},
+		{
+			"id": "spruce_diagonal",
+			"label": "Spruce Diagonal",
+			"w": 11,
+			"h": 11,
+			"category": "walls",
+			"emoji": "🧱",
+			"levels": [
+				{
+					"level": 1,
+					"materials": {
+						"minecraft:stripped_spruce_log": 34,
+						"minecraft:spruce_log": 21,
+						"minecraft:spruce_wood": 16,
+						"minecraft:oak_log": 19,
+						"minecraft:oak_wood": 12,
+						"domum_ornamentum:panel@@minecraft:stripped_oak_wood": 6,
+						"minecraft:stripped_spruce_wood": 5,
+						"minecraft:oak_fence": 19,
+						"minecraft:torch": 3
+					},
+					"upgradeCost": {
+						"minecraft:stripped_spruce_log": 34,
+						"minecraft:spruce_log": 21,
+						"minecraft:spruce_wood": 16,
+						"minecraft:oak_log": 19,
+						"minecraft:oak_wood": 12,
+						"domum_ornamentum:panel@@minecraft:stripped_oak_wood": 6,
+						"minecraft:stripped_spruce_wood": 5,
+						"minecraft:oak_fence": 19,
+						"minecraft:torch": 3
+					}
+				}
+			],
+			"subcategory": "spruce"
+		},
+		{
+			"id": "spruce_gate",
+			"label": "Spruce Gate",
+			"w": 11,
+			"h": 5,
+			"category": "walls",
+			"emoji": "🧱",
+			"levels": [
+				{
+					"level": 1,
+					"materials": {
+						"minecraft:stripped_spruce_log": 34,
+						"minecraft:spruce_log": 17,
+						"minecraft:spruce_fence_gate": 3,
+						"minecraft:oak_log": 15,
+						"domum_ornamentum:panel@@minecraft:stripped_oak_wood": 13,
+						"minecraft:ladder": 8,
+						"minecraft:wall_torch": 4,
+						"minecraft:oak_fence": 11,
+						"minecraft:torch": 2
+					},
+					"upgradeCost": {
+						"minecraft:stripped_spruce_log": 34,
+						"minecraft:spruce_log": 17,
+						"minecraft:spruce_fence_gate": 3,
+						"minecraft:oak_log": 15,
+						"domum_ornamentum:panel@@minecraft:stripped_oak_wood": 13,
+						"minecraft:ladder": 8,
+						"minecraft:wall_torch": 4,
+						"minecraft:oak_fence": 11,
+						"minecraft:torch": 2
+					}
+				}
+			],
+			"subcategory": "spruce"
+		},
+		{
+			"id": "spruce_slope_slab",
+			"label": "Spruce Slope Slab",
+			"w": 11,
+			"h": 5,
+			"category": "walls",
+			"emoji": "🧱",
+			"levels": [
+				{
+					"level": 1,
+					"materials": {
+						"minecraft:stripped_spruce_log": 46,
+						"minecraft:spruce_log": 20,
+						"minecraft:oak_log": 22,
+						"domum_ornamentum:panel@@minecraft:stripped_oak_wood": 6,
+						"minecraft:oak_fence": 11,
+						"domum_ornamentum:vanilla_slab_compat": 4,
+						"minecraft:torch": 2
+					},
+					"upgradeCost": {
+						"minecraft:stripped_spruce_log": 46,
+						"minecraft:spruce_log": 20,
+						"minecraft:oak_log": 22,
+						"domum_ornamentum:panel@@minecraft:stripped_oak_wood": 6,
+						"minecraft:oak_fence": 11,
+						"domum_ornamentum:vanilla_slab_compat": 4,
+						"minecraft:torch": 2
+					}
+				}
+			],
+			"subcategory": "spruce"
+		},
+		{
+			"id": "spruce_slope_stair",
+			"label": "Spruce Slope Stair",
+			"w": 11,
+			"h": 5,
+			"category": "walls",
+			"emoji": "🧱",
+			"levels": [
+				{
+					"level": 1,
+					"materials": {
+						"minecraft:stripped_spruce_log": 51,
+						"minecraft:spruce_log": 19,
+						"minecraft:oak_log": 17,
+						"domum_ornamentum:vanilla_stairs_compat": 10,
+						"minecraft:oak_fence": 12,
+						"minecraft:oak_stairs": 8,
+						"domum_ornamentum:panel@@minecraft:stripped_oak_wood": 6,
+						"minecraft:torch": 3
+					},
+					"upgradeCost": {
+						"minecraft:stripped_spruce_log": 51,
+						"minecraft:spruce_log": 19,
+						"minecraft:oak_log": 17,
+						"domum_ornamentum:vanilla_stairs_compat": 10,
+						"minecraft:oak_fence": 12,
+						"minecraft:oak_stairs": 8,
+						"domum_ornamentum:panel@@minecraft:stripped_oak_wood": 6,
+						"minecraft:torch": 3
+					}
+				}
+			],
+			"subcategory": "spruce"
+		},
+		{
+			"id": "spruce_straight_a",
+			"label": "Spruce Straight A",
+			"w": 11,
+			"h": 5,
+			"category": "walls",
+			"emoji": "🧱",
+			"levels": [
+				{
+					"level": 1,
+					"materials": {
+						"minecraft:stripped_spruce_log": 40,
+						"minecraft:spruce_log": 21,
+						"minecraft:oak_log": 23,
+						"domum_ornamentum:panel@@minecraft:stripped_oak_wood": 6,
+						"minecraft:oak_fence": 11,
+						"minecraft:torch": 2
+					},
+					"upgradeCost": {
+						"minecraft:stripped_spruce_log": 40,
+						"minecraft:spruce_log": 21,
+						"minecraft:oak_log": 23,
+						"domum_ornamentum:panel@@minecraft:stripped_oak_wood": 6,
+						"minecraft:oak_fence": 11,
+						"minecraft:torch": 2
+					}
+				}
+			],
+			"subcategory": "spruce"
+		},
+		{
+			"id": "spruce_straight_b",
+			"label": "Spruce Straight B",
+			"w": 11,
+			"h": 5,
+			"category": "walls",
+			"emoji": "🧱",
+			"levels": [
+				{
+					"level": 1,
+					"materials": {
+						"minecraft:stripped_spruce_log": 40,
+						"minecraft:oak_log": 25,
+						"minecraft:spruce_log": 19,
+						"minecraft:ladder": 4,
+						"domum_ornamentum:panel@@minecraft:stripped_oak_wood": 5,
+						"minecraft:oak_fence": 11,
+						"minecraft:torch": 2
+					},
+					"upgradeCost": {
+						"minecraft:stripped_spruce_log": 40,
+						"minecraft:oak_log": 25,
+						"minecraft:spruce_log": 19,
+						"minecraft:ladder": 4,
+						"domum_ornamentum:panel@@minecraft:stripped_oak_wood": 5,
+						"minecraft:oak_fence": 11,
+						"minecraft:torch": 2
+					}
+				}
+			],
+			"subcategory": "spruce"
+		},
+		{
+			"id": "spruce_tower_corner",
+			"label": "Spruce Tower Corner",
+			"w": 11,
+			"h": 11,
+			"category": "walls",
+			"emoji": "🧱",
+			"levels": [
+				{
+					"level": 1,
+					"materials": {
+						"minecraft:stripped_spruce_log": 70,
+						"minecraft:oak_log": 52,
+						"minecraft:spruce_log": 62,
+						"domum_ornamentum:vanilla_stairs_compat": 4,
+						"domum_ornamentum:panel@@minecraft:stripped_oak_wood": 10,
+						"minecraft:oak_fence": 10,
+						"minecraft:torch": 2,
+						"minecraft:wall_torch": 2,
+						"domum_ornamentum:shingle_flat_lower@@minecraft:oak_wood,minecraft:spruce_planks": 11,
+						"domum_ornamentum:shingle_flat_lower@@minecraft:spruce_planks,minecraft:spruce_wood": 9,
+						"domum_ornamentum:shingle_flat@@minecraft:spruce_planks,minecraft:spruce_wood": 5,
+						"domum_ornamentum:shingle_flat@@minecraft:oak_wood,minecraft:spruce_planks": 7
+					},
+					"upgradeCost": {
+						"minecraft:stripped_spruce_log": 70,
+						"minecraft:oak_log": 52,
+						"minecraft:spruce_log": 62,
+						"domum_ornamentum:vanilla_stairs_compat": 4,
+						"domum_ornamentum:panel@@minecraft:stripped_oak_wood": 10,
+						"minecraft:oak_fence": 10,
+						"minecraft:torch": 2,
+						"minecraft:wall_torch": 2,
+						"domum_ornamentum:shingle_flat_lower@@minecraft:oak_wood,minecraft:spruce_planks": 11,
+						"domum_ornamentum:shingle_flat_lower@@minecraft:spruce_planks,minecraft:spruce_wood": 9,
+						"domum_ornamentum:shingle_flat@@minecraft:spruce_planks,minecraft:spruce_wood": 5,
+						"domum_ornamentum:shingle_flat@@minecraft:oak_wood,minecraft:spruce_planks": 7
+					}
+				}
+			],
+			"subcategory": "spruce"
+		},
+		{
+			"id": "spruce_tower_straight",
+			"label": "Spruce Tower Straight",
+			"w": 11,
+			"h": 5,
+			"category": "walls",
+			"emoji": "🧱",
+			"levels": [
+				{
+					"level": 1,
+					"materials": {
+						"minecraft:stripped_spruce_log": 63,
+						"minecraft:oak_log": 36,
+						"minecraft:spruce_log": 28,
+						"minecraft:ladder": 8,
+						"domum_ornamentum:panel@@minecraft:stripped_oak_wood": 10,
+						"domum_ornamentum:vanilla_stairs_compat": 4,
+						"minecraft:oak_fence": 6,
+						"minecraft:torch": 2,
+						"domum_ornamentum:shingle_flat_lower@@minecraft:oak_wood,minecraft:spruce_planks": 5,
+						"domum_ornamentum:shingle_flat_lower@@minecraft:spruce_planks,minecraft:spruce_wood": 5,
+						"domum_ornamentum:shingle_flat@@minecraft:spruce_planks,minecraft:spruce_wood": 5,
+						"domum_ornamentum:shingle_flat@@minecraft:oak_wood,minecraft:spruce_planks": 5,
+						"domum_ornamentum:shingle_slab@@minecraft:spruce_planks,minecraft:spruce_wood": 2,
+						"domum_ornamentum:shingle_slab@@minecraft:oak_wood,minecraft:spruce_planks": 3
+					},
+					"upgradeCost": {
+						"minecraft:stripped_spruce_log": 63,
+						"minecraft:oak_log": 36,
+						"minecraft:spruce_log": 28,
+						"minecraft:ladder": 8,
+						"domum_ornamentum:panel@@minecraft:stripped_oak_wood": 10,
+						"domum_ornamentum:vanilla_stairs_compat": 4,
+						"minecraft:oak_fence": 6,
+						"minecraft:torch": 2,
+						"domum_ornamentum:shingle_flat_lower@@minecraft:oak_wood,minecraft:spruce_planks": 5,
+						"domum_ornamentum:shingle_flat_lower@@minecraft:spruce_planks,minecraft:spruce_wood": 5,
+						"domum_ornamentum:shingle_flat@@minecraft:spruce_planks,minecraft:spruce_wood": 5,
+						"domum_ornamentum:shingle_flat@@minecraft:oak_wood,minecraft:spruce_planks": 5,
+						"domum_ornamentum:shingle_slab@@minecraft:spruce_planks,minecraft:spruce_wood": 2,
+						"domum_ornamentum:shingle_slab@@minecraft:oak_wood,minecraft:spruce_planks": 3
+					}
+				}
+			],
+			"subcategory": "spruce"
+		},
+		{
+			"id": "stone_corner",
+			"label": "Stone Corner",
+			"w": 11,
+			"h": 11,
+			"category": "walls",
+			"emoji": "🧱",
+			"levels": [
+				{
+					"level": 1,
+					"materials": {
+						"minecraft:stone_bricks": 27,
+						"minecraft:cracked_stone_bricks": 31,
+						"minecraft:andesite": 29,
+						"minecraft:cobblestone": 19,
+						"minecraft:stone": 20,
+						"minecraft:stone_brick_stairs": 16,
+						"domum_ornamentum:panel@@minecraft:stone_bricks": 20,
+						"minecraft:stone_brick_wall": 19,
+						"minecraft:torch": 3
+					},
+					"upgradeCost": {
+						"minecraft:stone_bricks": 27,
+						"minecraft:cracked_stone_bricks": 31,
+						"minecraft:andesite": 29,
+						"minecraft:cobblestone": 19,
+						"minecraft:stone": 20,
+						"minecraft:stone_brick_stairs": 16,
+						"domum_ornamentum:panel@@minecraft:stone_bricks": 20,
+						"minecraft:stone_brick_wall": 19,
+						"minecraft:torch": 3
+					}
+				}
+			],
+			"subcategory": "stone"
+		},
+		{
+			"id": "stone_diagonal",
+			"label": "Stone Diagonal",
+			"w": 11,
+			"h": 11,
+			"category": "walls",
+			"emoji": "🧱",
+			"levels": [
+				{
+					"level": 1,
+					"materials": {
+						"minecraft:stone_bricks": 21,
+						"domum_ornamentum:panel@@minecraft:stone_bricks": 12,
+						"minecraft:stone": 18,
+						"minecraft:andesite": 28,
+						"minecraft:cobblestone": 22,
+						"minecraft:cracked_stone_bricks": 21,
+						"minecraft:stone_brick_stairs": 12,
+						"minecraft:stone_brick_wall": 19,
+						"minecraft:torch": 3
+					},
+					"upgradeCost": {
+						"minecraft:stone_bricks": 21,
+						"domum_ornamentum:panel@@minecraft:stone_bricks": 12,
+						"minecraft:stone": 18,
+						"minecraft:andesite": 28,
+						"minecraft:cobblestone": 22,
+						"minecraft:cracked_stone_bricks": 21,
+						"minecraft:stone_brick_stairs": 12,
+						"minecraft:stone_brick_wall": 19,
+						"minecraft:torch": 3
+					}
+				}
+			],
+			"subcategory": "stone"
+		},
+		{
+			"id": "stone_gate",
+			"label": "Stone Gate",
+			"w": 11,
+			"h": 5,
+			"category": "walls",
+			"emoji": "🧱",
+			"levels": [
+				{
+					"level": 1,
+					"materials": {
+						"domum_ornamentum:panel@@minecraft:stone_bricks": 10,
+						"minecraft:cracked_stone_bricks": 15,
+						"minecraft:andesite": 11,
+						"minecraft:cobblestone": 13,
+						"minecraft:stone": 8,
+						"minecraft:spruce_fence_gate": 3,
+						"minecraft:stone_bricks": 25,
+						"minecraft:ladder": 8,
+						"minecraft:wall_torch": 2,
+						"minecraft:stone_brick_stairs": 14,
+						"minecraft:stone_brick_slab": 7,
+						"minecraft:stone_brick_wall": 6
+					},
+					"upgradeCost": {
+						"domum_ornamentum:panel@@minecraft:stone_bricks": 10,
+						"minecraft:cracked_stone_bricks": 15,
+						"minecraft:andesite": 11,
+						"minecraft:cobblestone": 13,
+						"minecraft:stone": 8,
+						"minecraft:spruce_fence_gate": 3,
+						"minecraft:stone_bricks": 25,
+						"minecraft:ladder": 8,
+						"minecraft:wall_torch": 2,
+						"minecraft:stone_brick_stairs": 14,
+						"minecraft:stone_brick_slab": 7,
+						"minecraft:stone_brick_wall": 6
+					}
+				}
+			],
+			"subcategory": "stone"
+		},
+		{
+			"id": "stone_slope_slab",
+			"label": "Stone Slope Slab",
+			"w": 11,
+			"h": 5,
+			"category": "walls",
+			"emoji": "🧱",
+			"levels": [
+				{
+					"level": 1,
+					"materials": {
+						"minecraft:cracked_stone_bricks": 19,
+						"minecraft:cobblestone": 12,
+						"minecraft:stone_bricks": 23,
+						"minecraft:stone": 16,
+						"minecraft:andesite": 12,
+						"minecraft:stone_brick_stairs": 12,
+						"domum_ornamentum:panel@@minecraft:stone_bricks": 11,
+						"minecraft:stone_brick_wall": 11,
+						"minecraft:stone_stairs": 4,
+						"minecraft:torch": 3
+					},
+					"upgradeCost": {
+						"minecraft:cracked_stone_bricks": 19,
+						"minecraft:cobblestone": 12,
+						"minecraft:stone_bricks": 23,
+						"minecraft:stone": 16,
+						"minecraft:andesite": 12,
+						"minecraft:stone_brick_stairs": 12,
+						"domum_ornamentum:panel@@minecraft:stone_bricks": 11,
+						"minecraft:stone_brick_wall": 11,
+						"minecraft:stone_stairs": 4,
+						"minecraft:torch": 3
+					}
+				}
+			],
+			"subcategory": "stone"
+		},
+		{
+			"id": "stone_slope_stair",
+			"label": "Stone Slope Stair",
+			"w": 11,
+			"h": 5,
+			"category": "walls",
+			"emoji": "🧱",
+			"levels": [
+				{
+					"level": 1,
+					"materials": {
+						"minecraft:stone_bricks": 21,
+						"minecraft:stone": 14,
+						"minecraft:cobblestone": 7,
+						"minecraft:cracked_stone_bricks": 15,
+						"minecraft:stone_brick_stairs": 23,
+						"minecraft:andesite": 15,
+						"domum_ornamentum:panel@@minecraft:stone_bricks": 7,
+						"minecraft:stone_brick_wall": 7,
+						"minecraft:stone_stairs": 8,
+						"minecraft:torch": 3
+					},
+					"upgradeCost": {
+						"minecraft:stone_bricks": 21,
+						"minecraft:stone": 14,
+						"minecraft:cobblestone": 7,
+						"minecraft:cracked_stone_bricks": 15,
+						"minecraft:stone_brick_stairs": 23,
+						"minecraft:andesite": 15,
+						"domum_ornamentum:panel@@minecraft:stone_bricks": 7,
+						"minecraft:stone_brick_wall": 7,
+						"minecraft:stone_stairs": 8,
+						"minecraft:torch": 3
+					}
+				}
+			],
+			"subcategory": "stone"
+		},
+		{
+			"id": "stone_straight_a",
+			"label": "Stone Straight A",
+			"w": 11,
+			"h": 5,
+			"category": "walls",
+			"emoji": "🧱",
+			"levels": [
+				{
+					"level": 1,
+					"materials": {
+						"minecraft:cracked_stone_bricks": 28,
+						"minecraft:stone": 13,
+						"minecraft:andesite": 15,
+						"minecraft:cobblestone": 16,
+						"minecraft:stone_bricks": 6,
+						"minecraft:stone_brick_stairs": 8,
+						"domum_ornamentum:panel@@minecraft:stone_bricks": 11,
+						"minecraft:stone_brick_wall": 11,
+						"minecraft:torch": 2
+					},
+					"upgradeCost": {
+						"minecraft:cracked_stone_bricks": 28,
+						"minecraft:stone": 13,
+						"minecraft:andesite": 15,
+						"minecraft:cobblestone": 16,
+						"minecraft:stone_bricks": 6,
+						"minecraft:stone_brick_stairs": 8,
+						"domum_ornamentum:panel@@minecraft:stone_bricks": 11,
+						"minecraft:stone_brick_wall": 11,
+						"minecraft:torch": 2
+					}
+				}
+			],
+			"subcategory": "stone"
+		},
+		{
+			"id": "stone_straight_b",
+			"label": "Stone Straight B",
+			"w": 11,
+			"h": 5,
+			"category": "walls",
+			"emoji": "🧱",
+			"levels": [
+				{
+					"level": 1,
+					"materials": {
+						"minecraft:stone_bricks": 15,
+						"minecraft:cobblestone": 12,
+						"minecraft:stone": 15,
+						"minecraft:andesite": 17,
+						"minecraft:cracked_stone_bricks": 19,
+						"minecraft:ladder": 4,
+						"minecraft:stone_brick_stairs": 7,
+						"domum_ornamentum:panel@@minecraft:stone_bricks": 11,
+						"minecraft:stone_brick_wall": 11,
+						"minecraft:torch": 2
+					},
+					"upgradeCost": {
+						"minecraft:stone_bricks": 15,
+						"minecraft:cobblestone": 12,
+						"minecraft:stone": 15,
+						"minecraft:andesite": 17,
+						"minecraft:cracked_stone_bricks": 19,
+						"minecraft:ladder": 4,
+						"minecraft:stone_brick_stairs": 7,
+						"domum_ornamentum:panel@@minecraft:stone_bricks": 11,
+						"minecraft:stone_brick_wall": 11,
+						"minecraft:torch": 2
+					}
+				}
+			],
+			"subcategory": "stone"
+		},
+		{
+			"id": "stone_tower_corner",
+			"label": "Stone Tower Corner",
+			"w": 11,
+			"h": 11,
+			"category": "walls",
+			"emoji": "🧱",
+			"levels": [
+				{
+					"level": 1,
+					"materials": {
+						"minecraft:stone_bricks": 37,
+						"minecraft:cobblestone": 23,
+						"minecraft:stone": 25,
+						"minecraft:andesite": 20,
+						"minecraft:cracked_stone_bricks": 24,
+						"minecraft:ladder": 8,
+						"minecraft:stone_brick_stairs": 20,
+						"domum_ornamentum:panel@@minecraft:stone_bricks": 20,
+						"minecraft:stone_brick_slab": 1,
+						"minecraft:stripped_spruce_log": 15,
+						"domum_ornamentum:panel@@minecraft:stripped_spruce_wood": 6,
+						"minecraft:stone_brick_wall": 11,
+						"minecraft:torch": 3,
+						"domum_ornamentum:vanilla_slab_compat": 6,
+						"domum_ornamentum:vanilla_stairs_compat": 4,
+						"domum_ornamentum:shingle_flat_lower@@minecraft:oak_planks,minecraft:spruce_planks": 28,
+						"domum_ornamentum:shingle_flat@@minecraft:oak_planks,minecraft:spruce_planks": 16,
+						"minecraft:spruce_planks": 10,
+						"domum_ornamentum:shingle_slab@@minecraft:oak_planks,minecraft:spruce_planks": 1
+					},
+					"upgradeCost": {
+						"minecraft:stone_bricks": 37,
+						"minecraft:cobblestone": 23,
+						"minecraft:stone": 25,
+						"minecraft:andesite": 20,
+						"minecraft:cracked_stone_bricks": 24,
+						"minecraft:ladder": 8,
+						"minecraft:stone_brick_stairs": 20,
+						"domum_ornamentum:panel@@minecraft:stone_bricks": 20,
+						"minecraft:stone_brick_slab": 1,
+						"minecraft:stripped_spruce_log": 15,
+						"domum_ornamentum:panel@@minecraft:stripped_spruce_wood": 6,
+						"minecraft:stone_brick_wall": 11,
+						"minecraft:torch": 3,
+						"domum_ornamentum:vanilla_slab_compat": 6,
+						"domum_ornamentum:vanilla_stairs_compat": 4,
+						"domum_ornamentum:shingle_flat_lower@@minecraft:oak_planks,minecraft:spruce_planks": 28,
+						"domum_ornamentum:shingle_flat@@minecraft:oak_planks,minecraft:spruce_planks": 16,
+						"minecraft:spruce_planks": 10,
+						"domum_ornamentum:shingle_slab@@minecraft:oak_planks,minecraft:spruce_planks": 1
+					}
+				}
+			],
+			"subcategory": "stone"
+		},
+		{
+			"id": "stone_tower_straight",
+			"label": "Stone Tower Straight",
+			"w": 11,
+			"h": 5,
+			"category": "walls",
+			"emoji": "🧱",
+			"levels": [
+				{
+					"level": 1,
+					"materials": {
+						"domum_ornamentum:panel@@minecraft:stone_bricks": 13,
+						"minecraft:cracked_stone_bricks": 17,
+						"minecraft:stone": 13,
+						"minecraft:cobblestone": 9,
+						"minecraft:andesite": 22,
+						"minecraft:stone_bricks": 17,
+						"minecraft:ladder": 8,
+						"minecraft:stone_brick_stairs": 12,
+						"minecraft:stone_brick_slab": 1,
+						"minecraft:stone_brick_wall": 6,
+						"minecraft:stripped_spruce_log": 12,
+						"domum_ornamentum:panel@@minecraft:stripped_spruce_wood": 6,
+						"minecraft:torch": 2,
+						"domum_ornamentum:vanilla_slab_compat": 6,
+						"domum_ornamentum:vanilla_stairs_compat": 4,
+						"domum_ornamentum:shingle_flat_lower@@minecraft:oak_planks,minecraft:spruce_planks": 15,
+						"domum_ornamentum:shingle_flat@@minecraft:oak_planks,minecraft:spruce_planks": 10,
+						"minecraft:spruce_planks": 10
+					},
+					"upgradeCost": {
+						"domum_ornamentum:panel@@minecraft:stone_bricks": 13,
+						"minecraft:cracked_stone_bricks": 17,
+						"minecraft:stone": 13,
+						"minecraft:cobblestone": 9,
+						"minecraft:andesite": 22,
+						"minecraft:stone_bricks": 17,
+						"minecraft:ladder": 8,
+						"minecraft:stone_brick_stairs": 12,
+						"minecraft:stone_brick_slab": 1,
+						"minecraft:stone_brick_wall": 6,
+						"minecraft:stripped_spruce_log": 12,
+						"domum_ornamentum:panel@@minecraft:stripped_spruce_wood": 6,
+						"minecraft:torch": 2,
+						"domum_ornamentum:vanilla_slab_compat": 6,
+						"domum_ornamentum:vanilla_stairs_compat": 4,
+						"domum_ornamentum:shingle_flat_lower@@minecraft:oak_planks,minecraft:spruce_planks": 15,
+						"domum_ornamentum:shingle_flat@@minecraft:oak_planks,minecraft:spruce_planks": 10,
+						"minecraft:spruce_planks": 10
+					}
+				}
+			],
+			"subcategory": "stone"
+		}
+	]
+}

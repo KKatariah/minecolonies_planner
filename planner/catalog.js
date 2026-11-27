@@ -1,9 +1,12 @@
 // The building catalog: every style's shapes, which style the tray is
 // showing, and how shapes are grouped into tabs and sub-tabs.
 //
-// All styles stay loaded at once. A placed building remembers the style it
-// came from and always resolves against that style, so switching the tray to
-// another style never changes buildings already on the grid.
+// A style's catalog is fetched the first time it's needed - picked in the
+// tray, or used by a plan being loaded - and then stays loaded. There are
+// dozens of styles and some catalogs run to megabytes, so they aren't all
+// fetched up front. A placed building remembers the style it came from and
+// always resolves against that style, so switching the tray to another style
+// never changes buildings already on the grid.
 
 import { STYLE_FILES } from "./config.js";
 
@@ -33,8 +36,11 @@ async function ensureStyleLoaded(file) {
 	}
 }
 
-export async function loadAllStyles() {
-	await Promise.all(STYLE_FILES.map((entry) => ensureStyleLoaded(entry.file)));
+// Loads the given style files (unknown ones are ignored), e.g. every style a
+// plan uses, before its buildings are resolved.
+export async function loadStyles(files) {
+	const known = [...new Set(files)].filter((file) => STYLE_FILES.some((entry) => entry.file === file));
+	await Promise.all(known.map(ensureStyleLoaded));
 }
 
 export function isLoadedStyle(file) {
@@ -60,11 +66,14 @@ export function getStyleIdForFile(file) {
 // Possible front-view photo URLs for a shape, best guess first:
 // images/<style>/<name>_front.jpg, where <name> is tried as the shape id,
 // the id's last word, then the label. Only some shapes have one.
+// Styles without photos (see STYLE_FILES) have none to try.
 export function getFrontImageCandidates(shape) {
+	const styleFile = shape.styleFile || activeStyleFile;
+	if (!STYLE_FILES.find((entry) => entry.file === styleFile)?.photos) return [];
 	const id = String(shape.id || "").trim().toLowerCase();
 	const lastToken = id.split("_").filter(Boolean).pop() || "";
 	const label = (shape.label || "").trim().toLowerCase().replace(/\s+/g, "_");
-	const styleId = getStyleIdForFile(shape.styleFile || activeStyleFile);
+	const styleId = getStyleIdForFile(styleFile);
 	return [...new Set([id, lastToken, label].filter(Boolean))].map((name) => `images/${styleId}/${name}_front.jpg`);
 }
 

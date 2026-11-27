@@ -2,7 +2,7 @@
 // export, and Clear board. Named plans are in named-plans.js.
 
 import { STYLE_FILES } from "./config.js";
-import { activeStyleFile } from "./catalog.js";
+import { activeStyleFile, loadStyles } from "./catalog.js";
 import { AUTOSAVE_BG_KEY } from "./background-store.js";
 import { placedSquares } from "./buildings.js";
 import { batched, on } from "./events.js";
@@ -65,6 +65,11 @@ export async function applyPlanData(data, { backgroundKey } = {}) {
 	return batched(async () => {
 		if (data.styleFile && data.styleFile !== activeStyleFile && STYLE_FILES.some((s) => s.file === data.styleFile)) {
 			await applyStyle(data.styleFile);
+		}
+		// Its buildings resolve against their own styles' catalogs, which
+		// load on demand.
+		if (Array.isArray(data.buildings)) {
+			await loadStyles(data.buildings.map((building) => building?.styleFile).filter((file) => typeof file === "string"));
 		}
 		// Validated before anything is cleared.
 		const plan = sanitizeForBoard(data);

@@ -109,7 +109,6 @@ persistence.initPersistence();
 namedPlans.initNamedPlans();
 rooftop.loadRooftopManifest(); // not awaited: renders appear when it arrives
 
-await catalog.loadAllStyles();
 await tray.applyStyle(config.STYLE_FILES[0].file);
 await persistence.restoreAutosave();
 // After the restore, which can resize the grid the scroll position needs.

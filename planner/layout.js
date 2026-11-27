@@ -283,12 +283,21 @@ grid.appendChild(runDrawPreviewEl);
 
 export const bottomBar = create("div", "bottom-bar");
 
+// Styles grouped by the mod they come from, in STYLE_FILES order.
 export const styleSelect = create("select", "style-select");
+const styleGroups = new Map();
 for (const style of STYLE_FILES) {
+	const groupLabel = style.group || "Other";
+	if (!styleGroups.has(groupLabel)) {
+		const group = document.createElement("optgroup");
+		group.label = groupLabel;
+		styleGroups.set(groupLabel, group);
+		styleSelect.appendChild(group);
+	}
 	const option = document.createElement("option");
 	option.value = style.file;
 	option.textContent = style.label;
-	styleSelect.appendChild(option);
+	styleGroups.get(groupLabel).appendChild(option);
 }
 
 export const shapeSearchInput = create("input", "shape-search-input");

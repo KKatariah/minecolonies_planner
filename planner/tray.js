@@ -147,12 +147,14 @@ function setActiveTab(tabId) {
 	emit("selection-changed", {});
 }
 
-// Sub-tabs show only when the tab has shapes in more than one subcategory.
+// Sub-tabs show only when the tab has shapes in more than one subcategory:
+// the usual ones first, then any others the style's shapes name themselves
+// (most packs have folders of their own, like "landscaping" or "bridges").
 function renderSubTabs() {
 	const inTab = shapes.filter((shape) => getCategory(shape) === activeTab);
-	const subcategories = (SUBCATEGORIES[activeTab] || []).filter((sub) =>
-		inTab.some((shape) => getSubcategory(shape) === sub),
-	);
+	const present = new Set(inTab.map(getSubcategory).filter(Boolean));
+	const known = SUBCATEGORIES[activeTab] || [];
+	const subcategories = [...known.filter((sub) => present.has(sub)), ...[...present].filter((sub) => !known.includes(sub))];
 	if (subcategories.length <= 1) {
 		subTabBar.replaceChildren();
 		subTabBar.classList.add("is-hidden");

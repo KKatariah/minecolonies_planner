@@ -2,6 +2,7 @@
 // scripts/generate_rooftop_renders.js). Only part of the catalog has renders,
 // so every lookup can come back empty.
 
+import { expandRooftopData } from "../lib/rooftop-data.js";
 import { renderGrid } from "../lib/rooftop-render.js";
 import { activeStyleFile } from "./catalog.js";
 import { rotateFootprintPoint } from "./cell-geometry.js";
@@ -40,6 +41,7 @@ export function fetchRooftopData(dataPath) {
 				if (!response.ok) throw new Error(`HTTP ${response.status} for ${dataPath}`);
 				return response.json();
 			})
+			.then(expandRooftopData)
 			.catch((error) => {
 				rooftopDataCache.delete(dataPath);
 				throw error;
