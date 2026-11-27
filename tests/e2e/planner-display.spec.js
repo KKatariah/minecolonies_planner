@@ -149,13 +149,20 @@ test.describe("top-down renders on the grid", () => {
 		await expect(page.locator(".placed-square")).toHaveClass(/has-topdown/);
 	});
 
+	// The hand-sourced styles only: there are ~9000 renders across every
+	// style, too many to draw in one browser test. data-integrity.test.js
+	// checks every render's size against its footprint, which is what makes
+	// one fail to draw.
 	test("every building with rooftop data renders on the grid in both orientations", async ({ page }) => {
 		test.setTimeout(120_000);
 		await page.locator("[data-rooftop-toggle]").check();
-		const expected = await page.evaluate(() => {
+		const expected = await page.evaluate(async () => {
+			const files = ["styles/caledonia.json", "styles/medievalspruce.json"];
+			await __planner.loadStyles(files);
 			let count = 0;
 			let slot = 0;
-			for (const style of __planner.STYLE_FILES) {
+			for (const file of files) {
+				const style = { file };
 				for (const shape of __planner.getStyleShapes(style.file)) {
 					const dataPath = __planner.rooftopManifest[`${style.file}::${shape.id}`];
 					if (!dataPath) continue;

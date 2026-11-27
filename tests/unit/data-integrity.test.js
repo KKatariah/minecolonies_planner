@@ -10,6 +10,7 @@ const path = require("path");
 
 const { REPO_ROOT } = require("../helpers/repo-root.js");
 const MCIcons = require("../../lib/icons.js");
+const { expandRooftopData } = require("../../lib/rooftop-data.js");
 
 const readJson = (rel) => JSON.parse(fs.readFileSync(path.join(REPO_ROOT, rel), "utf8"));
 const exists = (rel) => fs.existsSync(path.join(REPO_ROOT, rel));
@@ -150,7 +151,7 @@ test("rooftop render grids match their declared size and reference real textures
 	const manifest = readJson("rooftop-data/manifest.json");
 	const missingTextures = new Set();
 	for (const dataPath of new Set(Object.values(manifest))) {
-		const render = readJson(dataPath);
+		const render = expandRooftopData(readJson(dataPath));
 		const sizeX = Number(render.size_x);
 		const sizeZ = Number(render.size_z);
 		assert.ok(sizeX > 0 && sizeZ > 0, `${dataPath}: size`);
@@ -222,13 +223,24 @@ test("hut positions sit inside their blueprint and land inside the footprint at 
 	assert.deepEqual(problems, []);
 });
 
-test("every Plan Check fix names a building every style has", () => {
+// The Plan Check panel arms the active style's shape for a fix: an exact
+// label match, else the first label containing it ("Farmer (Farm)"). Every
+// style with a Town Hall must have one for each fix; decoration-only packs
+// (Bits and Bobs, Christmas Tree, ...) have no colony buildings at all.
+test("every Plan Check fix names a building every colony style has", () => {
 	const source = fs.readFileSync(path.join(REPO_ROOT, "planner/plan-check-rules.js"), "utf8");
 	const fixes = [...new Set([...source.matchAll(/fix: "([^"]+)"/g)].map((m) => m[1]))];
 	assert.ok(fixes.length >= 6, `found ${fixes}`);
 	for (const { file, data } of styles) {
-		const labels = new Set(data.shapes.map((shape) => shape.label));
-		for (const fix of fixes) assert.ok(labels.has(fix), `${file} has no "${fix}"`);
+		const labels = data.shapes.map((shape) => shape.label.toLowerCase());
+		if (!labels.some((label) => label.includes("town hall"))) continue;
+		for (const fix of fixes) {
+			assert.ok(labels.some((label) => label.includes(fix.toLowerCase())), `${file} has no "${fix}"`);
+		}
+	}
+	for (const file of ["styles/caledonia.json", "styles/medievalspruce.json"]) {
+		const labels = new Set(readJson(file).shapes.map((shape) => shape.label));
+		for (const fix of fixes) assert.ok(labels.has(fix), `${file} has no exact "${fix}"`);
 	}
 });
 
@@ -239,11 +251,15 @@ test("material-icons.json maps ids to existing image files", () => {
 	assert.deepEqual(missing, []);
 });
 
-test("every style has preview images and they're all named <name>_front.jpg", () => {
+// Only the hand-sourced styles came with photos; the rest show their render.
+test("preview images are all named <name>_front.jpg", () => {
+	for (const styleId of ["caledonia", "medievalspruce"]) {
+		assert.ok(fs.existsSync(path.join(REPO_ROOT, "images", styleId)), `images/${styleId}/ missing`);
+	}
 	for (const { file } of styles) {
 		const styleId = path.basename(file, ".json");
 		const dir = path.join(REPO_ROOT, "images", styleId);
-		assert.ok(fs.existsSync(dir), `images/${styleId}/ missing`);
+		if (!fs.existsSync(dir)) continue;
 		const files = fs.readdirSync(dir).filter((f) => !f.startsWith("."));
 		assert.ok(files.length > 0);
 		for (const f of files) assert.match(f, /^[a-z0-9_]+_front\.jpg$/, `images/${styleId}/${f}`);
@@ -327,4 +343,23 @@ test("canal's starting width matches the narrow side of a style's straight canal
 	for (const piece of pieces) {
 		assert.equal(Math.min(piece.w, piece.h), PAINT_DEFAULT_WIDTHS.canal, `${piece.id} is ${piece.w}x${piece.h}`);
 	}
+});
+
+test("rooftop data packs to a palette and expands back to the same grid", () => {
+	const { packRooftopData } = require("../../lib/rooftop-data.js");
+	const a = { name: "minecraft:stone", icon: "x.png", y: 3 };
+	const grid = [
+		[null, a, { ...a }],
+		[{ ...a, y: 4 }, null, a],
+	];
+	const packed = packRooftopData({ size_x: 3, size_z: 2, grid });
+	assert.equal(packed.palette.length, 3, "null + two distinct cells");
+	assert.deepEqual(packed.rows, [
+		[0, 1, 1],
+		[2, 0, 1],
+	]);
+	assert.deepEqual(expandRooftopData(JSON.parse(JSON.stringify(packed))), { size_x: 3, size_z: 2, grid });
+	// Files in the old one-object-per-cell form still load.
+	const legacy = { size_x: 3, size_z: 2, grid };
+	assert.equal(expandRooftopData(legacy), legacy);
 });

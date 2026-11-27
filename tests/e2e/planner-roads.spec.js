@@ -582,9 +582,16 @@ test.describe("walls", () => {
 		expect((await planner.buildings()).map((b) => b.id)).toContain(kit.turn.id);
 	});
 
-	test("every style has a walls kit", async ({ page }) => {
-		const missing = await page.evaluate(() => __planner.STYLE_FILES.filter((style) => !__planner.RUN_KITS[style.file]?.walls).map((s) => s.file));
+	// Kits are hand-written per style (planner/run-kits.js); a style without
+	// one just doesn't offer the Walls brush.
+	test("the hand-kitted styles have a walls kit, and others don't offer Walls", async ({ page }) => {
+		const missing = await page.evaluate(() =>
+			["styles/caledonia.json", "styles/medievalspruce.json"].filter((file) => !__planner.RUN_KITS[file]?.walls),
+		);
 		expect(missing).toEqual([]);
+		await page.locator(".style-select").selectOption("styles/acacia.json");
+		await expect(page.locator('[data-path-type-option="walls"]')).toHaveCount(0);
+		await expect(page.locator('[data-path-type-option="default"]')).toHaveCount(1);
 	});
 
 	// The reported bug: Caledonia's corner piece only opens two ways, and

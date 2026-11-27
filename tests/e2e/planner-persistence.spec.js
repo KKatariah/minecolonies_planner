@@ -66,6 +66,25 @@ test.describe("autosave", () => {
 		]);
 	});
 
+	// Style catalogs load on demand; a plan's buildings from a style nobody
+	// has opened yet still resolve (and keep their own footprint) on import.
+	test("an imported plan loads the styles its buildings use", async ({ page, planner }) => {
+		const shapes = JSON.parse(fs.readFileSync("styles/nile.json", "utf8")).shapes;
+		const shape = shapes.find((s) => s.levels.length === 5 && s.w !== s.h);
+		await importPlanFile(page, {
+			formatVersion: 1,
+			styleFile: "styles/caledonia.json",
+			grid: { rows: 512, cols: 512 },
+			buildings: [{ id: shape.id, x: 10, y: 10, w: shape.w, h: shape.h, styleFile: "styles/nile.json", rotated: false }],
+			roads: { paths: [] },
+		});
+		await expect(page.locator(".placed-square")).toHaveCount(1);
+		expect((await planner.buildings()).map((b) => [b.styleFile, b.id, b.label, b.w, b.h])).toEqual([
+			["styles/nile.json", shape.id, shape.label, shape.w, shape.h],
+		]);
+		await expect(page.locator(".style-select")).toHaveValue("styles/caledonia.json");
+	});
+
 	test("the active style is restored", async ({ page, planner }) => {
 		await planner.selectStyle("Medieval Spruce");
 		await planner.place(FARMER, 10, 10);
