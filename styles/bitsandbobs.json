@@ -289,7 +289,8 @@
 					}
 				}
 			],
-			"subcategory": "auto"
+			"subcategory": "auto",
+			"group": "classic"
 		},
 		{
 			"id": "auto_classic_mob_bottom",
@@ -317,7 +318,8 @@
 					}
 				}
 			],
-			"subcategory": "auto"
+			"subcategory": "auto",
+			"group": "classic"
 		},
 		{
 			"id": "auto_classic_mob_bottom1",
@@ -389,7 +391,8 @@
 					}
 				}
 			],
-			"subcategory": "auto"
+			"subcategory": "auto",
+			"group": "classic"
 		},
 		{
 			"id": "auto_classic_mob_top",
@@ -431,7 +434,8 @@
 					}
 				}
 			],
-			"subcategory": "auto"
+			"subcategory": "auto",
+			"group": "classic"
 		},
 		{
 			"id": "auto_iron_farm",
@@ -575,7 +579,8 @@
 					}
 				}
 			],
-			"subcategory": "auto"
+			"subcategory": "auto",
+			"group": "lava"
 		},
 		{
 			"id": "auto_lava_drip",
@@ -609,7 +614,8 @@
 					}
 				}
 			],
-			"subcategory": "auto"
+			"subcategory": "auto",
+			"group": "lava"
 		},
 		{
 			"id": "auto_mob_tower",
@@ -827,7 +833,8 @@
 					}
 				}
 			],
-			"subcategory": "auto"
+			"subcategory": "auto",
+			"group": "wool"
 		},
 		{
 			"id": "auto_wool_tile",
@@ -867,7 +874,8 @@
 					}
 				}
 			],
-			"subcategory": "auto"
+			"subcategory": "auto",
+			"group": "wool"
 		},
 		{
 			"id": "fields_circular",
@@ -1100,6 +1108,7 @@
 				}
 			],
 			"subcategory": "fields",
+			"group": "simple",
 			"huts": {
 				"size_x": 11,
 				"size_z": 11,
@@ -1150,6 +1159,7 @@
 				}
 			],
 			"subcategory": "fields",
+			"group": "simple",
 			"huts": {
 				"size_x": 22,
 				"size_z": 22,
@@ -1250,6 +1260,7 @@
 				}
 			],
 			"subcategory": "fields",
+			"group": "tiered",
 			"huts": {
 				"size_x": 15,
 				"size_z": 14,
@@ -1326,6 +1337,7 @@
 				}
 			],
 			"subcategory": "fields",
+			"group": "tiered",
 			"huts": {
 				"size_x": 18,
 				"size_z": 17,
@@ -1404,6 +1416,7 @@
 				}
 			],
 			"subcategory": "greenhouse",
+			"group": "dome",
 			"huts": {
 				"size_x": 15,
 				"size_z": 15,
@@ -1494,6 +1507,7 @@
 				}
 			],
 			"subcategory": "greenhouse",
+			"group": "dome",
 			"huts": {
 				"size_x": 15,
 				"size_z": 15,
@@ -1680,6 +1694,7 @@
 				}
 			],
 			"subcategory": "greenhouse",
+			"group": "single",
 			"huts": {
 				"size_x": 15,
 				"size_z": 15,
@@ -1760,6 +1775,7 @@
 				}
 			],
 			"subcategory": "greenhouse",
+			"group": "single",
 			"huts": {
 				"size_x": 15,
 				"size_z": 15,
@@ -1858,6 +1874,7 @@
 				}
 			],
 			"subcategory": "greenhouse",
+			"group": "tripple",
 			"huts": {
 				"size_x": 29,
 				"size_z": 17,
@@ -1978,6 +1995,7 @@
 				}
 			],
 			"subcategory": "greenhouse",
+			"group": "tripple",
 			"huts": {
 				"size_x": 29,
 				"size_z": 17,
@@ -2135,7 +2153,7 @@
 		},
 		{
 			"id": "landscaping_beach_sun_shade_black",
-			"label": "Landscaping Beach Sun Shade Black",
+			"label": "Beach Sun Shade Black",
 			"w": 3,
 			"h": 3,
 			"category": "decoration",
@@ -2161,11 +2179,11 @@
 					}
 				}
 			],
-			"subcategory": "landscaping"
+			"subcategory": "beach"
 		},
 		{
 			"id": "landscaping_beach_sun_shade_blue",
-			"label": "Landscaping Beach Sun Shade Blue",
+			"label": "Beach Sun Shade Blue",
 			"w": 3,
 			"h": 3,
 			"category": "decoration",
@@ -2191,11 +2209,11 @@
 					}
 				}
 			],
-			"subcategory": "landscaping"
+			"subcategory": "beach"
 		},
 		{
 			"id": "landscaping_beach_sun_shade_gray",
-			"label": "Landscaping Beach Sun Shade Gray",
+			"label": "Beach Sun Shade Gray",
 			"w": 3,
 			"h": 3,
 			"category": "decoration",
@@ -2221,11 +2239,11 @@
 					}
 				}
 			],
-			"subcategory": "landscaping"
+			"subcategory": "beach"
 		},
 		{
 			"id": "landscaping_beach_sun_shade_green",
-			"label": "Landscaping Beach Sun Shade Green",
+			"label": "Beach Sun Shade Green",
 			"w": 3,
 			"h": 3,
 			"category": "decoration",
@@ -2251,11 +2269,11 @@
 					}
 				}
 			],
-			"subcategory": "landscaping"
+			"subcategory": "beach"
 		},
 		{
 			"id": "landscaping_beach_sun_shade_light_blue",
-			"label": "Landscaping Beach Sun Shade Light Blue",
+			"label": "Beach Sun Shade Light Blue",
 			"w": 3,
 			"h": 3,
 			"category": "decoration",
@@ -2281,11 +2299,11 @@
 					}
 				}
 			],
-			"subcategory": "landscaping"
+			"subcategory": "beach"
 		},
 		{
 			"id": "landscaping_beach_sun_shade_lime",
-			"label": "Landscaping Beach Sun Shade Lime",
+			"label": "Beach Sun Shade Lime",
 			"w": 3,
 			"h": 3,
 			"category": "decoration",
@@ -2311,11 +2329,11 @@
 					}
 				}
 			],
-			"subcategory": "landscaping"
+			"subcategory": "beach"
 		},
 		{
 			"id": "landscaping_beach_sun_shade_orange",
-			"label": "Landscaping Beach Sun Shade Orange",
+			"label": "Beach Sun Shade Orange",
 			"w": 3,
 			"h": 3,
 			"category": "decoration",
@@ -2341,11 +2359,11 @@
 					}
 				}
 			],
-			"subcategory": "landscaping"
+			"subcategory": "beach"
 		},
 		{
 			"id": "landscaping_beach_sun_shade_pink",
-			"label": "Landscaping Beach Sun Shade Pink",
+			"label": "Beach Sun Shade Pink",
 			"w": 3,
 			"h": 3,
 			"category": "decoration",
@@ -2371,11 +2389,11 @@
 					}
 				}
 			],
-			"subcategory": "landscaping"
+			"subcategory": "beach"
 		},
 		{
 			"id": "landscaping_beach_sun_shade_purple",
-			"label": "Landscaping Beach Sun Shade Purple",
+			"label": "Beach Sun Shade Purple",
 			"w": 3,
 			"h": 3,
 			"category": "decoration",
@@ -2401,11 +2419,11 @@
 					}
 				}
 			],
-			"subcategory": "landscaping"
+			"subcategory": "beach"
 		},
 		{
 			"id": "landscaping_beach_sun_shade_red",
-			"label": "Landscaping Beach Sun Shade Red",
+			"label": "Beach Sun Shade Red",
 			"w": 3,
 			"h": 3,
 			"category": "decoration",
@@ -2431,11 +2449,11 @@
 					}
 				}
 			],
-			"subcategory": "landscaping"
+			"subcategory": "beach"
 		},
 		{
 			"id": "landscaping_beach_sun_shade_teal",
-			"label": "Landscaping Beach Sun Shade Teal",
+			"label": "Beach Sun Shade Teal",
 			"w": 35,
 			"h": 3,
 			"category": "decoration",
@@ -2479,11 +2497,11 @@
 					}
 				}
 			],
-			"subcategory": "landscaping"
+			"subcategory": "beach"
 		},
 		{
 			"id": "landscaping_beach_sun_shade_yellow",
-			"label": "Landscaping Beach Sun Shade Yellow",
+			"label": "Beach Sun Shade Yellow",
 			"w": 3,
 			"h": 3,
 			"category": "decoration",
@@ -2509,11 +2527,11 @@
 					}
 				}
 			],
-			"subcategory": "landscaping"
+			"subcategory": "beach"
 		},
 		{
 			"id": "landscaping_clutter_artisan",
-			"label": "Landscaping Clutter Artisan",
+			"label": "Clutter Artisan",
 			"w": 4,
 			"h": 2,
 			"category": "decoration",
@@ -2547,11 +2565,11 @@
 					}
 				}
 			],
-			"subcategory": "landscaping"
+			"subcategory": "clutter"
 		},
 		{
 			"id": "landscaping_clutter_bee_hives",
-			"label": "Landscaping Clutter Bee Hives",
+			"label": "Clutter Bee Hives",
 			"w": 5,
 			"h": 3,
 			"category": "decoration",
@@ -2575,11 +2593,11 @@
 					}
 				}
 			],
-			"subcategory": "landscaping"
+			"subcategory": "clutter"
 		},
 		{
 			"id": "landscaping_clutter_cannon",
-			"label": "Landscaping Clutter Cannon",
+			"label": "Clutter Cannon",
 			"w": 3,
 			"h": 4,
 			"category": "decoration",
@@ -2609,11 +2627,11 @@
 					}
 				}
 			],
-			"subcategory": "landscaping"
+			"subcategory": "clutter"
 		},
 		{
 			"id": "landscaping_clutter_dinner",
-			"label": "Landscaping Clutter Dinner",
+			"label": "Clutter Dinner",
 			"w": 5,
 			"h": 3,
 			"category": "decoration",
@@ -2639,11 +2657,11 @@
 					}
 				}
 			],
-			"subcategory": "landscaping"
+			"subcategory": "clutter"
 		},
 		{
 			"id": "landscaping_clutter_dyer_a",
-			"label": "Landscaping Clutter Dyer A",
+			"label": "Clutter Dyer A",
 			"w": 2,
 			"h": 2,
 			"category": "decoration",
@@ -2667,11 +2685,12 @@
 					}
 				}
 			],
-			"subcategory": "landscaping"
+			"subcategory": "clutter",
+			"group": "dyer"
 		},
 		{
 			"id": "landscaping_clutter_dyer_b",
-			"label": "Landscaping Clutter Dyer B",
+			"label": "Clutter Dyer B",
 			"w": 3,
 			"h": 2,
 			"category": "decoration",
@@ -2699,11 +2718,12 @@
 					}
 				}
 			],
-			"subcategory": "landscaping"
+			"subcategory": "clutter",
+			"group": "dyer"
 		},
 		{
 			"id": "landscaping_clutter_dyer_d",
-			"label": "Landscaping Clutter Dyer D",
+			"label": "Clutter Dyer D",
 			"w": 2,
 			"h": 2,
 			"category": "decoration",
@@ -2727,11 +2747,12 @@
 					}
 				}
 			],
-			"subcategory": "landscaping"
+			"subcategory": "clutter",
+			"group": "dyer"
 		},
 		{
 			"id": "landscaping_clutter_dyer_e",
-			"label": "Landscaping Clutter Dyer E",
+			"label": "Clutter Dyer E",
 			"w": 3,
 			"h": 2,
 			"category": "decoration",
@@ -2759,11 +2780,12 @@
 					}
 				}
 			],
-			"subcategory": "landscaping"
+			"subcategory": "clutter",
+			"group": "dyer"
 		},
 		{
 			"id": "landscaping_clutter_fletcher_a",
-			"label": "Landscaping Clutter Fletcher A",
+			"label": "Clutter Fletcher A",
 			"w": 3,
 			"h": 1,
 			"category": "decoration",
@@ -2783,11 +2805,12 @@
 					}
 				}
 			],
-			"subcategory": "landscaping"
+			"subcategory": "clutter",
+			"group": "fletcher"
 		},
 		{
 			"id": "landscaping_clutter_fletcher_b",
-			"label": "Landscaping Clutter Fletcher B",
+			"label": "Clutter Fletcher B",
 			"w": 3,
 			"h": 2,
 			"category": "decoration",
@@ -2811,11 +2834,12 @@
 					}
 				}
 			],
-			"subcategory": "landscaping"
+			"subcategory": "clutter",
+			"group": "fletcher"
 		},
 		{
 			"id": "landscaping_clutter_fletcher_c",
-			"label": "Landscaping Clutter Fletcher C",
+			"label": "Clutter Fletcher C",
 			"w": 4,
 			"h": 1,
 			"category": "decoration",
@@ -2837,11 +2861,12 @@
 					}
 				}
 			],
-			"subcategory": "landscaping"
+			"subcategory": "clutter",
+			"group": "fletcher"
 		},
 		{
 			"id": "landscaping_clutter_fletcher_d",
-			"label": "Landscaping Clutter Fletcher D",
+			"label": "Clutter Fletcher D",
 			"w": 3,
 			"h": 3,
 			"category": "decoration",
@@ -2869,11 +2894,12 @@
 					}
 				}
 			],
-			"subcategory": "landscaping"
+			"subcategory": "clutter",
+			"group": "fletcher"
 		},
 		{
 			"id": "landscaping_clutter_flower_pots",
-			"label": "Landscaping Clutter Flower Pots",
+			"label": "Clutter Flower Pots",
 			"w": 4,
 			"h": 3,
 			"category": "decoration",
@@ -2905,11 +2931,11 @@
 					}
 				}
 			],
-			"subcategory": "landscaping"
+			"subcategory": "clutter"
 		},
 		{
 			"id": "landscaping_clutter_furnace_pile",
-			"label": "Landscaping Clutter Furnace Pile",
+			"label": "Clutter Furnace Pile",
 			"w": 6,
 			"h": 6,
 			"category": "decoration",
@@ -2951,11 +2977,11 @@
 					}
 				}
 			],
-			"subcategory": "landscaping"
+			"subcategory": "clutter"
 		},
 		{
 			"id": "landscaping_clutter_glassblower_a",
-			"label": "Landscaping Clutter Glassblower A",
+			"label": "Clutter Glassblower A",
 			"w": 3,
 			"h": 1,
 			"category": "decoration",
@@ -2975,11 +3001,12 @@
 					}
 				}
 			],
-			"subcategory": "landscaping"
+			"subcategory": "clutter",
+			"group": "glassblower"
 		},
 		{
 			"id": "landscaping_clutter_glassblower_b",
-			"label": "Landscaping Clutter Glassblower B",
+			"label": "Clutter Glassblower B",
 			"w": 3,
 			"h": 1,
 			"category": "decoration",
@@ -3005,11 +3032,12 @@
 					}
 				}
 			],
-			"subcategory": "landscaping"
+			"subcategory": "clutter",
+			"group": "glassblower"
 		},
 		{
 			"id": "landscaping_clutter_glassblower_c",
-			"label": "Landscaping Clutter Glassblower C",
+			"label": "Clutter Glassblower C",
 			"w": 3,
 			"h": 1,
 			"category": "decoration",
@@ -3031,11 +3059,12 @@
 					}
 				}
 			],
-			"subcategory": "landscaping"
+			"subcategory": "clutter",
+			"group": "glassblower"
 		},
 		{
 			"id": "landscaping_clutter_hay_piles",
-			"label": "Landscaping Clutter Hay Piles",
+			"label": "Clutter Hay Piles",
 			"w": 3,
 			"h": 3,
 			"category": "decoration",
@@ -3063,11 +3092,11 @@
 					}
 				}
 			],
-			"subcategory": "landscaping"
+			"subcategory": "clutter"
 		},
 		{
 			"id": "landscaping_clutter_hot_tub",
-			"label": "Landscaping Clutter Hot Tub",
+			"label": "Clutter Hot Tub",
 			"w": 7,
 			"h": 8,
 			"category": "decoration",
@@ -3109,11 +3138,11 @@
 					}
 				}
 			],
-			"subcategory": "landscaping"
+			"subcategory": "clutter"
 		},
 		{
 			"id": "landscaping_clutter_log_pile_a",
-			"label": "Landscaping Clutter Log Pile A",
+			"label": "Clutter Log Pile A",
 			"w": 8,
 			"h": 7,
 			"category": "decoration",
@@ -3155,11 +3184,12 @@
 					}
 				}
 			],
-			"subcategory": "landscaping"
+			"subcategory": "clutter",
+			"group": "log"
 		},
 		{
 			"id": "landscaping_clutter_log_pile_b",
-			"label": "Landscaping Clutter Log Pile B",
+			"label": "Clutter Log Pile B",
 			"w": 8,
 			"h": 7,
 			"category": "decoration",
@@ -3199,11 +3229,12 @@
 					}
 				}
 			],
-			"subcategory": "landscaping"
+			"subcategory": "clutter",
+			"group": "log"
 		},
 		{
 			"id": "landscaping_clutter_log_pile_c",
-			"label": "Landscaping Clutter Log Pile C",
+			"label": "Clutter Log Pile C",
 			"w": 3,
 			"h": 4,
 			"category": "decoration",
@@ -3231,11 +3262,12 @@
 					}
 				}
 			],
-			"subcategory": "landscaping"
+			"subcategory": "clutter",
+			"group": "log"
 		},
 		{
 			"id": "landscaping_clutter_mechanic_a",
-			"label": "Landscaping Clutter Mechanic A",
+			"label": "Clutter Mechanic A",
 			"w": 2,
 			"h": 2,
 			"category": "decoration",
@@ -3257,11 +3289,12 @@
 					}
 				}
 			],
-			"subcategory": "landscaping"
+			"subcategory": "clutter",
+			"group": "mechanic"
 		},
 		{
 			"id": "landscaping_clutter_mechanic_b",
-			"label": "Landscaping Clutter Mechanic B",
+			"label": "Clutter Mechanic B",
 			"w": 2,
 			"h": 1,
 			"category": "decoration",
@@ -3283,11 +3316,12 @@
 					}
 				}
 			],
-			"subcategory": "landscaping"
+			"subcategory": "clutter",
+			"group": "mechanic"
 		},
 		{
 			"id": "landscaping_clutter_mechanic_c",
-			"label": "Landscaping Clutter Mechanic C",
+			"label": "Clutter Mechanic C",
 			"w": 2,
 			"h": 2,
 			"category": "decoration",
@@ -3315,11 +3349,12 @@
 					}
 				}
 			],
-			"subcategory": "landscaping"
+			"subcategory": "clutter",
+			"group": "mechanic"
 		},
 		{
 			"id": "landscaping_clutter_mechanic_d",
-			"label": "Landscaping Clutter Mechanic D",
+			"label": "Clutter Mechanic D",
 			"w": 4,
 			"h": 2,
 			"category": "decoration",
@@ -3343,11 +3378,12 @@
 					}
 				}
 			],
-			"subcategory": "landscaping"
+			"subcategory": "clutter",
+			"group": "mechanic"
 		},
 		{
 			"id": "landscaping_clutter_mechanic_e",
-			"label": "Landscaping Clutter Mechanic E",
+			"label": "Clutter Mechanic E",
 			"w": 3,
 			"h": 1,
 			"category": "decoration",
@@ -3369,11 +3405,12 @@
 					}
 				}
 			],
-			"subcategory": "landscaping"
+			"subcategory": "clutter",
+			"group": "mechanic"
 		},
 		{
 			"id": "landscaping_clutter_mine",
-			"label": "Landscaping Clutter Mine",
+			"label": "Clutter Mine",
 			"w": 4,
 			"h": 3,
 			"category": "decoration",
@@ -3403,11 +3440,11 @@
 					}
 				}
 			],
-			"subcategory": "landscaping"
+			"subcategory": "clutter"
 		},
 		{
 			"id": "landscaping_clutter_picnic_table",
-			"label": "Landscaping Clutter Picnic Table",
+			"label": "Clutter Picnic Table",
 			"w": 3,
 			"h": 4,
 			"category": "decoration",
@@ -3429,11 +3466,11 @@
 					}
 				}
 			],
-			"subcategory": "landscaping"
+			"subcategory": "clutter"
 		},
 		{
 			"id": "landscaping_clutter_plant_wall",
-			"label": "Landscaping Clutter Plant Wall",
+			"label": "Clutter Plant Wall",
 			"w": 6,
 			"h": 3,
 			"category": "decoration",
@@ -3467,11 +3504,11 @@
 					}
 				}
 			],
-			"subcategory": "landscaping"
+			"subcategory": "clutter"
 		},
 		{
 			"id": "landscaping_clutter_planter_lilac",
-			"label": "Landscaping Clutter Planter Lilac",
+			"label": "Clutter Planter Lilac",
 			"w": 7,
 			"h": 3,
 			"category": "decoration",
@@ -3495,11 +3532,12 @@
 					}
 				}
 			],
-			"subcategory": "landscaping"
+			"subcategory": "clutter",
+			"group": "planter"
 		},
 		{
 			"id": "landscaping_clutter_planter_rose",
-			"label": "Landscaping Clutter Planter Rose",
+			"label": "Clutter Planter Rose",
 			"w": 7,
 			"h": 3,
 			"category": "decoration",
@@ -3523,11 +3561,12 @@
 					}
 				}
 			],
-			"subcategory": "landscaping"
+			"subcategory": "clutter",
+			"group": "planter"
 		},
 		{
 			"id": "landscaping_clutter_pots",
-			"label": "Landscaping Clutter Pots",
+			"label": "Clutter Pots",
 			"w": 3,
 			"h": 2,
 			"category": "decoration",
@@ -3551,11 +3590,11 @@
 					}
 				}
 			],
-			"subcategory": "landscaping"
+			"subcategory": "clutter"
 		},
 		{
 			"id": "landscaping_clutter_raised_bed",
-			"label": "Landscaping Clutter Raised Bed",
+			"label": "Clutter Raised Bed",
 			"w": 8,
 			"h": 5,
 			"category": "decoration",
@@ -3593,11 +3632,11 @@
 					}
 				}
 			],
-			"subcategory": "landscaping"
+			"subcategory": "clutter"
 		},
 		{
 			"id": "landscaping_clutter_rustic_seating",
-			"label": "Landscaping Clutter Rustic Seating",
+			"label": "Clutter Rustic Seating",
 			"w": 6,
 			"h": 2,
 			"category": "decoration",
@@ -3633,11 +3672,11 @@
 					}
 				}
 			],
-			"subcategory": "landscaping"
+			"subcategory": "clutter"
 		},
 		{
 			"id": "landscaping_clutter_storage",
-			"label": "Landscaping Clutter Storage",
+			"label": "Clutter Storage",
 			"w": 3,
 			"h": 2,
 			"category": "decoration",
@@ -3661,11 +3700,11 @@
 					}
 				}
 			],
-			"subcategory": "landscaping"
+			"subcategory": "clutter"
 		},
 		{
 			"id": "landscaping_clutter_swing",
-			"label": "Landscaping Clutter Swing",
+			"label": "Clutter Swing",
 			"w": 7,
 			"h": 3,
 			"category": "decoration",
@@ -3697,11 +3736,11 @@
 					}
 				}
 			],
-			"subcategory": "landscaping"
+			"subcategory": "clutter"
 		},
 		{
 			"id": "landscaping_clutter_tnt",
-			"label": "Landscaping Clutter Tnt",
+			"label": "Clutter Tnt",
 			"w": 3,
 			"h": 2,
 			"category": "decoration",
@@ -3725,11 +3764,11 @@
 					}
 				}
 			],
-			"subcategory": "landscaping"
+			"subcategory": "clutter"
 		},
 		{
 			"id": "landscaping_clutter_trough",
-			"label": "Landscaping Clutter Trough",
+			"label": "Clutter Trough",
 			"w": 6,
 			"h": 3,
 			"category": "decoration",
@@ -3781,11 +3820,11 @@
 					}
 				}
 			],
-			"subcategory": "landscaping"
+			"subcategory": "clutter"
 		},
 		{
 			"id": "landscaping_clutter_water_jar",
-			"label": "Landscaping Clutter Water Jar",
+			"label": "Clutter Water Jar",
 			"w": 1,
 			"h": 2,
 			"category": "decoration",
@@ -3811,11 +3850,12 @@
 					}
 				}
 			],
-			"subcategory": "landscaping"
+			"subcategory": "clutter",
+			"group": "water"
 		},
 		{
 			"id": "landscaping_clutter_water_tank",
-			"label": "Landscaping Clutter Water Tank",
+			"label": "Clutter Water Tank",
 			"w": 1,
 			"h": 2,
 			"category": "decoration",
@@ -3841,11 +3881,12 @@
 					}
 				}
 			],
-			"subcategory": "landscaping"
+			"subcategory": "clutter",
+			"group": "water"
 		},
 		{
 			"id": "landscaping_cranes_crane_a",
-			"label": "Landscaping Cranes Crane A",
+			"label": "Cranes Crane A",
 			"w": 16,
 			"h": 5,
 			"category": "decoration",
@@ -3911,11 +3952,11 @@
 					}
 				}
 			],
-			"subcategory": "landscaping"
+			"subcategory": "cranes"
 		},
 		{
 			"id": "landscaping_cranes_crane_b",
-			"label": "Landscaping Cranes Crane B",
+			"label": "Cranes Crane B",
 			"w": 15,
 			"h": 5,
 			"category": "decoration",
@@ -3965,11 +4006,11 @@
 					}
 				}
 			],
-			"subcategory": "landscaping"
+			"subcategory": "cranes"
 		},
 		{
 			"id": "landscaping_cranes_crane_c",
-			"label": "Landscaping Cranes Crane C",
+			"label": "Cranes Crane C",
 			"w": 9,
 			"h": 9,
 			"category": "decoration",
@@ -4015,11 +4056,11 @@
 					}
 				}
 			],
-			"subcategory": "landscaping"
+			"subcategory": "cranes"
 		},
 		{
 			"id": "landscaping_cranes_crane_d",
-			"label": "Landscaping Cranes Crane D",
+			"label": "Cranes Crane D",
 			"w": 15,
 			"h": 5,
 			"category": "decoration",
@@ -4093,11 +4134,11 @@
 					}
 				}
 			],
-			"subcategory": "landscaping"
+			"subcategory": "cranes"
 		},
 		{
 			"id": "landscaping_cranes_crane_e",
-			"label": "Landscaping Cranes Crane E",
+			"label": "Cranes Crane E",
 			"w": 13,
 			"h": 10,
 			"category": "decoration",
@@ -4165,11 +4206,11 @@
 					}
 				}
 			],
-			"subcategory": "landscaping"
+			"subcategory": "cranes"
 		},
 		{
 			"id": "landscaping_cranes_crane_f",
-			"label": "Landscaping Cranes Crane F",
+			"label": "Cranes Crane F",
 			"w": 17,
 			"h": 9,
 			"category": "decoration",
@@ -4233,11 +4274,11 @@
 					}
 				}
 			],
-			"subcategory": "landscaping"
+			"subcategory": "cranes"
 		},
 		{
 			"id": "landscaping_cranes_crane_g",
-			"label": "Landscaping Cranes Crane G",
+			"label": "Cranes Crane G",
 			"w": 8,
 			"h": 3,
 			"category": "decoration",
@@ -4279,11 +4320,11 @@
 					}
 				}
 			],
-			"subcategory": "landscaping"
+			"subcategory": "cranes"
 		},
 		{
 			"id": "landscaping_cranes_crane_h",
-			"label": "Landscaping Cranes Crane H",
+			"label": "Cranes Crane H",
 			"w": 7,
 			"h": 3,
 			"category": "decoration",
@@ -4323,11 +4364,11 @@
 					}
 				}
 			],
-			"subcategory": "landscaping"
+			"subcategory": "cranes"
 		},
 		{
 			"id": "landscaping_gazebo_beige_brick",
-			"label": "Landscaping Gazebo Beige Brick",
+			"label": "Gazebo Beige Brick",
 			"w": 9,
 			"h": 9,
 			"category": "decoration",
@@ -4365,11 +4406,11 @@
 					}
 				}
 			],
-			"subcategory": "landscaping"
+			"subcategory": "gazebo"
 		},
 		{
 			"id": "landscaping_gazebo_benches_green",
-			"label": "Landscaping Gazebo Benches Green",
+			"label": "Gazebo Benches Green",
 			"w": 7,
 			"h": 5,
 			"category": "decoration",
@@ -4407,11 +4448,11 @@
 					}
 				}
 			],
-			"subcategory": "landscaping"
+			"subcategory": "gazebo"
 		},
 		{
 			"id": "landscaping_gazebo_benches_wood",
-			"label": "Landscaping Gazebo Benches Wood",
+			"label": "Gazebo Benches Wood",
 			"w": 7,
 			"h": 5,
 			"category": "decoration",
@@ -4447,11 +4488,11 @@
 					}
 				}
 			],
-			"subcategory": "landscaping"
+			"subcategory": "gazebo"
 		},
 		{
 			"id": "landscaping_gazebo_brown_brick",
-			"label": "Landscaping Gazebo Brown Brick",
+			"label": "Gazebo Brown Brick",
 			"w": 9,
 			"h": 9,
 			"category": "decoration",
@@ -4489,11 +4530,11 @@
 					}
 				}
 			],
-			"subcategory": "landscaping"
+			"subcategory": "gazebo"
 		},
 		{
 			"id": "landscaping_gazebo_romantic",
-			"label": "Landscaping Gazebo Romantic",
+			"label": "Gazebo Romantic",
 			"w": 5,
 			"h": 5,
 			"category": "decoration",
@@ -4537,11 +4578,11 @@
 					}
 				}
 			],
-			"subcategory": "landscaping"
+			"subcategory": "gazebo"
 		},
 		{
 			"id": "landscaping_gazebo_rustic_mud",
-			"label": "Landscaping Gazebo Rustic Mud",
+			"label": "Gazebo Rustic Mud",
 			"w": 5,
 			"h": 4,
 			"category": "decoration",
@@ -4571,11 +4612,11 @@
 					}
 				}
 			],
-			"subcategory": "landscaping"
+			"subcategory": "gazebo"
 		},
 		{
 			"id": "landscaping_lighthouse_lighthouse",
-			"label": "Landscaping Lighthouse Lighthouse",
+			"label": "Lighthouse",
 			"w": 13,
 			"h": 13,
 			"category": "decoration",
@@ -4671,11 +4712,11 @@
 					}
 				}
 			],
-			"subcategory": "landscaping"
+			"subcategory": "misc"
 		},
 		{
 			"id": "landscaping_parks_formal_square",
-			"label": "Landscaping Parks Formal Square",
+			"label": "Parks Formal Square",
 			"w": 12,
 			"h": 12,
 			"category": "decoration",
@@ -4729,11 +4770,11 @@
 					}
 				}
 			],
-			"subcategory": "landscaping"
+			"subcategory": "parks"
 		},
 		{
 			"id": "landscaping_parks_hedge_maze_a",
-			"label": "Landscaping Parks Hedge Maze A",
+			"label": "Parks Hedge Maze A",
 			"w": 15,
 			"h": 15,
 			"category": "decoration",
@@ -4755,11 +4796,11 @@
 					}
 				}
 			],
-			"subcategory": "landscaping"
+			"subcategory": "parks"
 		},
 		{
 			"id": "landscaping_parks_market_plaza_a",
-			"label": "Landscaping Parks Market Plaza A",
+			"label": "Parks Market Plaza A",
 			"w": 16,
 			"h": 16,
 			"category": "decoration",
@@ -4913,11 +4954,11 @@
 					}
 				}
 			],
-			"subcategory": "landscaping"
+			"subcategory": "parks"
 		},
 		{
 			"id": "landscaping_parks_planter_lilac",
-			"label": "Landscaping Parks Planter Lilac",
+			"label": "Parks Planter Lilac",
 			"w": 11,
 			"h": 11,
 			"category": "decoration",
@@ -4945,11 +4986,11 @@
 					}
 				}
 			],
-			"subcategory": "landscaping"
+			"subcategory": "parks"
 		},
 		{
 			"id": "landscaping_parks_planter_mix",
-			"label": "Landscaping Parks Planter Mix",
+			"label": "Parks Planter Mix",
 			"w": 11,
 			"h": 11,
 			"category": "decoration",
@@ -4979,11 +5020,11 @@
 					}
 				}
 			],
-			"subcategory": "landscaping"
+			"subcategory": "parks"
 		},
 		{
 			"id": "landscaping_parks_planter_peony",
-			"label": "Landscaping Parks Planter Peony",
+			"label": "Parks Planter Peony",
 			"w": 11,
 			"h": 11,
 			"category": "decoration",
@@ -5011,11 +5052,11 @@
 					}
 				}
 			],
-			"subcategory": "landscaping"
+			"subcategory": "parks"
 		},
 		{
 			"id": "landscaping_parks_planter_rose",
-			"label": "Landscaping Parks Planter Rose",
+			"label": "Parks Planter Rose",
 			"w": 11,
 			"h": 11,
 			"category": "decoration",
@@ -5043,11 +5084,11 @@
 					}
 				}
 			],
-			"subcategory": "landscaping"
+			"subcategory": "parks"
 		},
 		{
 			"id": "landscaping_parks_rope_swing",
-			"label": "Landscaping Parks Rope Swing",
+			"label": "Parks Rope Swing",
 			"w": 14,
 			"h": 14,
 			"category": "decoration",
@@ -5151,11 +5192,11 @@
 					}
 				}
 			],
-			"subcategory": "landscaping"
+			"subcategory": "parks"
 		},
 		{
 			"id": "landscaping_parks_tree_square",
-			"label": "Landscaping Parks Tree Square",
+			"label": "Parks Tree Square",
 			"w": 23,
 			"h": 23,
 			"category": "decoration",
@@ -5207,11 +5248,11 @@
 					}
 				}
 			],
-			"subcategory": "landscaping"
+			"subcategory": "parks"
 		},
 		{
 			"id": "landscaping_playground_jungle_gym",
-			"label": "Landscaping Playground Jungle Gym",
+			"label": "Playground Jungle Gym",
 			"w": 4,
 			"h": 11,
 			"category": "decoration",
@@ -5241,11 +5282,11 @@
 					}
 				}
 			],
-			"subcategory": "landscaping"
+			"subcategory": "playground"
 		},
 		{
 			"id": "landscaping_playground_marry_go_round",
-			"label": "Landscaping Playground Marry Go Round",
+			"label": "Playground Marry Go Round",
 			"w": 5,
 			"h": 5,
 			"category": "decoration",
@@ -5267,11 +5308,11 @@
 					}
 				}
 			],
-			"subcategory": "landscaping"
+			"subcategory": "playground"
 		},
 		{
 			"id": "landscaping_playground_monkey_bars",
-			"label": "Landscaping Playground Monkey Bars",
+			"label": "Playground Monkey Bars",
 			"w": 7,
 			"h": 4,
 			"category": "decoration",
@@ -5291,11 +5332,11 @@
 					}
 				}
 			],
-			"subcategory": "landscaping"
+			"subcategory": "playground"
 		},
 		{
 			"id": "landscaping_playground_playground",
-			"label": "Landscaping Playground Playground",
+			"label": "Playground",
 			"w": 31,
 			"h": 15,
 			"category": "decoration",
@@ -5363,11 +5404,11 @@
 					}
 				}
 			],
-			"subcategory": "landscaping"
+			"subcategory": "playground"
 		},
 		{
 			"id": "landscaping_playground_sandbox",
-			"label": "Landscaping Playground Sandbox",
+			"label": "Playground Sandbox",
 			"w": 5,
 			"h": 6,
 			"category": "decoration",
@@ -5397,11 +5438,11 @@
 					}
 				}
 			],
-			"subcategory": "landscaping"
+			"subcategory": "playground"
 		},
 		{
 			"id": "landscaping_playground_swing_blue",
-			"label": "Landscaping Playground Swing Blue",
+			"label": "Playground Swing Blue",
 			"w": 7,
 			"h": 1,
 			"category": "decoration",
@@ -5421,11 +5462,12 @@
 					}
 				}
 			],
-			"subcategory": "landscaping"
+			"subcategory": "playground",
+			"group": "swing"
 		},
 		{
 			"id": "landscaping_playground_swing_yellow",
-			"label": "Landscaping Playground Swing Yellow",
+			"label": "Playground Swing Yellow",
 			"w": 7,
 			"h": 1,
 			"category": "decoration",
@@ -5445,11 +5487,12 @@
 					}
 				}
 			],
-			"subcategory": "landscaping"
+			"subcategory": "playground",
+			"group": "swing"
 		},
 		{
 			"id": "landscaping_playground_teeter_totter",
-			"label": "Landscaping Playground Teeter Totter",
+			"label": "Playground Teeter Totter",
 			"w": 5,
 			"h": 1,
 			"category": "decoration",
@@ -5471,11 +5514,12 @@
 					}
 				}
 			],
-			"subcategory": "landscaping"
+			"subcategory": "playground",
+			"group": "teeter"
 		},
 		{
 			"id": "landscaping_playground_teeter_totter_b",
-			"label": "Landscaping Playground Teeter Totter B",
+			"label": "Playground Teeter Totter B",
 			"w": 5,
 			"h": 1,
 			"category": "decoration",
@@ -5495,11 +5539,12 @@
 					}
 				}
 			],
-			"subcategory": "landscaping"
+			"subcategory": "playground",
+			"group": "teeter"
 		},
 		{
 			"id": "landscaping_ponds_corner",
-			"label": "Landscaping Ponds Corner",
+			"label": "Ponds Corner",
 			"w": 7,
 			"h": 7,
 			"category": "decoration",
@@ -5559,11 +5604,11 @@
 					}
 				}
 			],
-			"subcategory": "landscaping"
+			"subcategory": "ponds"
 		},
 		{
 			"id": "landscaping_ponds_diorite_bridge",
-			"label": "Landscaping Ponds Diorite Bridge",
+			"label": "Ponds Diorite Bridge",
 			"w": 12,
 			"h": 12,
 			"category": "decoration",
@@ -5659,11 +5704,11 @@
 					}
 				}
 			],
-			"subcategory": "landscaping"
+			"subcategory": "ponds"
 		},
 		{
 			"id": "landscaping_ponds_fishing",
-			"label": "Landscaping Ponds Fishing",
+			"label": "Ponds Fishing",
 			"w": 24,
 			"h": 21,
 			"category": "decoration",
@@ -5751,11 +5796,11 @@
 					}
 				}
 			],
-			"subcategory": "landscaping"
+			"subcategory": "ponds"
 		},
 		{
 			"id": "landscaping_ponds_wood_bridge",
-			"label": "Landscaping Ponds Wood Bridge",
+			"label": "Ponds Wood Bridge",
 			"w": 12,
 			"h": 12,
 			"category": "decoration",
@@ -5851,11 +5896,11 @@
 					}
 				}
 			],
-			"subcategory": "landscaping"
+			"subcategory": "ponds"
 		},
 		{
 			"id": "landscaping_trellis_arch_overgrown",
-			"label": "Landscaping Trellis Arch Overgrown",
+			"label": "Trellis Arch Overgrown",
 			"w": 6,
 			"h": 3,
 			"category": "decoration",
@@ -5885,11 +5930,11 @@
 					}
 				}
 			],
-			"subcategory": "landscaping"
+			"subcategory": "trellis"
 		},
 		{
 			"id": "landscaping_trellis_arch_pillar",
-			"label": "Landscaping Trellis Arch Pillar",
+			"label": "Trellis Arch Pillar",
 			"w": 6,
 			"h": 3,
 			"category": "decoration",
@@ -5921,11 +5966,11 @@
 					}
 				}
 			],
-			"subcategory": "landscaping"
+			"subcategory": "trellis"
 		},
 		{
 			"id": "landscaping_trellis_bamboo",
-			"label": "Landscaping Trellis Bamboo",
+			"label": "Trellis Bamboo",
 			"w": 5,
 			"h": 3,
 			"category": "decoration",
@@ -5957,11 +6002,11 @@
 					}
 				}
 			],
-			"subcategory": "landscaping"
+			"subcategory": "trellis"
 		},
 		{
 			"id": "landscaping_trellis_dripleaf",
-			"label": "Landscaping Trellis Dripleaf",
+			"label": "Trellis Dripleaf",
 			"w": 5,
 			"h": 3,
 			"category": "decoration",
@@ -6001,11 +6046,11 @@
 					}
 				}
 			],
-			"subcategory": "landscaping"
+			"subcategory": "trellis"
 		},
 		{
 			"id": "landscaping_trellis_sugarcane",
-			"label": "Landscaping Trellis Sugarcane",
+			"label": "Trellis Sugarcane",
 			"w": 5,
 			"h": 3,
 			"category": "decoration",
@@ -6045,7 +6090,7 @@
 					}
 				}
 			],
-			"subcategory": "landscaping"
+			"subcategory": "trellis"
 		},
 		{
 			"id": "lighting_organic_double_cobble",
@@ -6075,7 +6120,8 @@
 					}
 				}
 			],
-			"subcategory": "lighting"
+			"subcategory": "lighting",
+			"group": "organic"
 		},
 		{
 			"id": "lighting_organic_double_compost",
@@ -6105,7 +6151,8 @@
 					}
 				}
 			],
-			"subcategory": "lighting"
+			"subcategory": "lighting",
+			"group": "organic"
 		},
 		{
 			"id": "lighting_organic_double_wood",
@@ -6135,7 +6182,8 @@
 					}
 				}
 			],
-			"subcategory": "lighting"
+			"subcategory": "lighting",
+			"group": "organic"
 		},
 		{
 			"id": "lighting_organic_glowberry",
@@ -6179,7 +6227,8 @@
 					}
 				}
 			],
-			"subcategory": "lighting"
+			"subcategory": "lighting",
+			"group": "organic"
 		},
 		{
 			"id": "lighting_organic_overgrown",
@@ -6217,7 +6266,8 @@
 					}
 				}
 			],
-			"subcategory": "lighting"
+			"subcategory": "lighting",
+			"group": "organic"
 		},
 		{
 			"id": "lighting_organic_single_cobble",
@@ -6247,7 +6297,8 @@
 					}
 				}
 			],
-			"subcategory": "lighting"
+			"subcategory": "lighting",
+			"group": "organic"
 		},
 		{
 			"id": "lighting_organic_sweetberry",
@@ -6281,7 +6332,8 @@
 					}
 				}
 			],
-			"subcategory": "lighting"
+			"subcategory": "lighting",
+			"group": "organic"
 		},
 		{
 			"id": "lighting_rustic_covered",
@@ -6311,7 +6363,8 @@
 					}
 				}
 			],
-			"subcategory": "lighting"
+			"subcategory": "lighting",
+			"group": "rustic"
 		},
 		{
 			"id": "lighting_rustic_double_artisan",
@@ -6345,7 +6398,8 @@
 					}
 				}
 			],
-			"subcategory": "lighting"
+			"subcategory": "lighting",
+			"group": "rustic"
 		},
 		{
 			"id": "lighting_rustic_double_stone",
@@ -6373,7 +6427,8 @@
 					}
 				}
 			],
-			"subcategory": "lighting"
+			"subcategory": "lighting",
+			"group": "rustic"
 		},
 		{
 			"id": "lighting_rustic_double_wall",
@@ -6397,7 +6452,8 @@
 					}
 				}
 			],
-			"subcategory": "lighting"
+			"subcategory": "lighting",
+			"group": "rustic"
 		},
 		{
 			"id": "lighting_rustic_double_wood",
@@ -6425,7 +6481,8 @@
 					}
 				}
 			],
-			"subcategory": "lighting"
+			"subcategory": "lighting",
+			"group": "rustic"
 		},
 		{
 			"id": "lighting_rustic_glowstone",
@@ -6455,7 +6512,8 @@
 					}
 				}
 			],
-			"subcategory": "lighting"
+			"subcategory": "lighting",
+			"group": "rustic"
 		},
 		{
 			"id": "lighting_rustic_horizontal_barrel",
@@ -6485,7 +6543,8 @@
 					}
 				}
 			],
-			"subcategory": "lighting"
+			"subcategory": "lighting",
+			"group": "rustic"
 		},
 		{
 			"id": "lighting_rustic_single_barrel_oak",
@@ -6515,7 +6574,8 @@
 					}
 				}
 			],
-			"subcategory": "lighting"
+			"subcategory": "lighting",
+			"group": "rustic"
 		},
 		{
 			"id": "lighting_rustic_single_barrel_spruce",
@@ -6545,7 +6605,8 @@
 					}
 				}
 			],
-			"subcategory": "lighting"
+			"subcategory": "lighting",
+			"group": "rustic"
 		},
 		{
 			"id": "lighting_rustic_single_cobble",
@@ -6573,7 +6634,8 @@
 					}
 				}
 			],
-			"subcategory": "lighting"
+			"subcategory": "lighting",
+			"group": "rustic"
 		},
 		{
 			"id": "lighting_rustic_single_stone",
@@ -6601,7 +6663,8 @@
 					}
 				}
 			],
-			"subcategory": "lighting"
+			"subcategory": "lighting",
+			"group": "rustic"
 		},
 		{
 			"id": "lighting_rustic_single_wall",
@@ -6627,7 +6690,8 @@
 					}
 				}
 			],
-			"subcategory": "lighting"
+			"subcategory": "lighting",
+			"group": "rustic"
 		},
 		{
 			"id": "lighting_rustic_single_wood",
@@ -6655,7 +6719,8 @@
 					}
 				}
 			],
-			"subcategory": "lighting"
+			"subcategory": "lighting",
+			"group": "rustic"
 		},
 		{
 			"id": "lighting_rustic_vertical_barrel",
@@ -6685,7 +6750,8 @@
 					}
 				}
 			],
-			"subcategory": "lighting"
+			"subcategory": "lighting",
+			"group": "rustic"
 		},
 		{
 			"id": "lighting_sensor_birch",
@@ -6717,7 +6783,8 @@
 					}
 				}
 			],
-			"subcategory": "lighting"
+			"subcategory": "lighting",
+			"group": "sensor"
 		},
 		{
 			"id": "lighting_sensor_blackstone",
@@ -6749,7 +6816,8 @@
 					}
 				}
 			],
-			"subcategory": "lighting"
+			"subcategory": "lighting",
+			"group": "sensor"
 		},
 		{
 			"id": "lighting_sensor_cherry",
@@ -6781,7 +6849,8 @@
 					}
 				}
 			],
-			"subcategory": "lighting"
+			"subcategory": "lighting",
+			"group": "sensor"
 		},
 		{
 			"id": "lighting_sensor_cherry_white",
@@ -6813,7 +6882,8 @@
 					}
 				}
 			],
-			"subcategory": "lighting"
+			"subcategory": "lighting",
+			"group": "sensor"
 		},
 		{
 			"id": "lighting_sensor_copper",
@@ -6845,7 +6915,8 @@
 					}
 				}
 			],
-			"subcategory": "lighting"
+			"subcategory": "lighting",
+			"group": "sensor"
 		},
 		{
 			"id": "lighting_sensor_deepslate",
@@ -6877,7 +6948,8 @@
 					}
 				}
 			],
-			"subcategory": "lighting"
+			"subcategory": "lighting",
+			"group": "sensor"
 		},
 		{
 			"id": "lighting_sensor_diorite",
@@ -6909,7 +6981,8 @@
 					}
 				}
 			],
-			"subcategory": "lighting"
+			"subcategory": "lighting",
+			"group": "sensor"
 		},
 		{
 			"id": "lighting_sensor_golden",
@@ -6941,7 +7014,8 @@
 					}
 				}
 			],
-			"subcategory": "lighting"
+			"subcategory": "lighting",
+			"group": "sensor"
 		},
 		{
 			"id": "lighting_sensor_granite",
@@ -6973,7 +7047,8 @@
 					}
 				}
 			],
-			"subcategory": "lighting"
+			"subcategory": "lighting",
+			"group": "sensor"
 		},
 		{
 			"id": "lighting_sensor_modern",
@@ -7005,7 +7080,8 @@
 					}
 				}
 			],
-			"subcategory": "lighting"
+			"subcategory": "lighting",
+			"group": "sensor"
 		},
 		{
 			"id": "lighting_sensor_mossy",
@@ -7041,7 +7117,8 @@
 					}
 				}
 			],
-			"subcategory": "lighting"
+			"subcategory": "lighting",
+			"group": "sensor"
 		},
 		{
 			"id": "lighting_sensor_nether_brick",
@@ -7073,7 +7150,8 @@
 					}
 				}
 			],
-			"subcategory": "lighting"
+			"subcategory": "lighting",
+			"group": "sensor"
 		},
 		{
 			"id": "lighting_sensor_oxidized",
@@ -7105,7 +7183,8 @@
 					}
 				}
 			],
-			"subcategory": "lighting"
+			"subcategory": "lighting",
+			"group": "sensor"
 		},
 		{
 			"id": "lighting_sensor_sandstone",
@@ -7137,7 +7216,8 @@
 					}
 				}
 			],
-			"subcategory": "lighting"
+			"subcategory": "lighting",
+			"group": "sensor"
 		},
 		{
 			"id": "lighting_sensor_urban_birch",
@@ -7169,7 +7249,8 @@
 					}
 				}
 			],
-			"subcategory": "lighting"
+			"subcategory": "lighting",
+			"group": "sensor"
 		},
 		{
 			"id": "lighting_sensor_white",
@@ -7201,11 +7282,12 @@
 					}
 				}
 			],
-			"subcategory": "lighting"
+			"subcategory": "lighting",
+			"group": "sensor"
 		},
 		{
 			"id": "markets_carts_barrels",
-			"label": "Markets Carts Barrels",
+			"label": "Carts Barrels",
 			"w": 4,
 			"h": 4,
 			"category": "decoration",
@@ -7229,11 +7311,11 @@
 					}
 				}
 			],
-			"subcategory": "markets"
+			"subcategory": "carts"
 		},
 		{
 			"id": "markets_carts_coal",
-			"label": "Markets Carts Coal",
+			"label": "Carts Coal",
 			"w": 4,
 			"h": 5,
 			"category": "decoration",
@@ -7269,11 +7351,11 @@
 					}
 				}
 			],
-			"subcategory": "markets"
+			"subcategory": "carts"
 		},
 		{
 			"id": "markets_carts_cobble",
-			"label": "Markets Carts Cobble",
+			"label": "Carts Cobble",
 			"w": 4,
 			"h": 5,
 			"category": "decoration",
@@ -7307,11 +7389,11 @@
 					}
 				}
 			],
-			"subcategory": "markets"
+			"subcategory": "carts"
 		},
 		{
 			"id": "markets_carts_empty_iron",
-			"label": "Markets Carts Empty Iron",
+			"label": "Carts Empty Iron",
 			"w": 3,
 			"h": 3,
 			"category": "decoration",
@@ -7335,11 +7417,12 @@
 					}
 				}
 			],
-			"subcategory": "markets"
+			"subcategory": "carts",
+			"group": "empty"
 		},
 		{
 			"id": "markets_carts_empty_oak",
-			"label": "Markets Carts Empty Oak",
+			"label": "Carts Empty Oak",
 			"w": 3,
 			"h": 3,
 			"category": "decoration",
@@ -7363,11 +7446,12 @@
 					}
 				}
 			],
-			"subcategory": "markets"
+			"subcategory": "carts",
+			"group": "empty"
 		},
 		{
 			"id": "markets_carts_empty_spruce",
-			"label": "Markets Carts Empty Spruce",
+			"label": "Carts Empty Spruce",
 			"w": 3,
 			"h": 3,
 			"category": "decoration",
@@ -7391,11 +7475,12 @@
 					}
 				}
 			],
-			"subcategory": "markets"
+			"subcategory": "carts",
+			"group": "empty"
 		},
 		{
 			"id": "markets_carts_golden",
-			"label": "Markets Carts Golden",
+			"label": "Carts Golden",
 			"w": 4,
 			"h": 5,
 			"category": "decoration",
@@ -7425,11 +7510,11 @@
 					}
 				}
 			],
-			"subcategory": "markets"
+			"subcategory": "carts"
 		},
 		{
 			"id": "markets_carts_hay_oak",
-			"label": "Markets Carts Hay Oak",
+			"label": "Carts Hay Oak",
 			"w": 3,
 			"h": 3,
 			"category": "decoration",
@@ -7453,11 +7538,12 @@
 					}
 				}
 			],
-			"subcategory": "markets"
+			"subcategory": "carts",
+			"group": "hay"
 		},
 		{
 			"id": "markets_carts_hay_spruce",
-			"label": "Markets Carts Hay Spruce",
+			"label": "Carts Hay Spruce",
 			"w": 3,
 			"h": 3,
 			"category": "decoration",
@@ -7481,11 +7567,12 @@
 					}
 				}
 			],
-			"subcategory": "markets"
+			"subcategory": "carts",
+			"group": "hay"
 		},
 		{
 			"id": "markets_carts_library",
-			"label": "Markets Carts Library",
+			"label": "Carts Library",
 			"w": 4,
 			"h": 5,
 			"category": "decoration",
@@ -7515,11 +7602,11 @@
 					}
 				}
 			],
-			"subcategory": "markets"
+			"subcategory": "carts"
 		},
 		{
 			"id": "markets_carts_logs",
-			"label": "Markets Carts Logs",
+			"label": "Carts Logs",
 			"w": 4,
 			"h": 6,
 			"category": "decoration",
@@ -7547,11 +7634,11 @@
 					}
 				}
 			],
-			"subcategory": "markets"
+			"subcategory": "carts"
 		},
 		{
 			"id": "markets_carts_melon_hay_barrel",
-			"label": "Markets Carts Melon Hay Barrel",
+			"label": "Carts Melon Hay Barrel",
 			"w": 4,
 			"h": 4,
 			"category": "decoration",
@@ -7583,11 +7670,12 @@
 					}
 				}
 			],
-			"subcategory": "markets"
+			"subcategory": "carts",
+			"group": "melon"
 		},
 		{
 			"id": "markets_carts_melon_oak",
-			"label": "Markets Carts Melon Oak",
+			"label": "Carts Melon Oak",
 			"w": 3,
 			"h": 3,
 			"category": "decoration",
@@ -7615,11 +7703,12 @@
 					}
 				}
 			],
-			"subcategory": "markets"
+			"subcategory": "carts",
+			"group": "melon"
 		},
 		{
 			"id": "markets_carts_melon_spruce",
-			"label": "Markets Carts Melon Spruce",
+			"label": "Carts Melon Spruce",
 			"w": 3,
 			"h": 3,
 			"category": "decoration",
@@ -7647,11 +7736,12 @@
 					}
 				}
 			],
-			"subcategory": "markets"
+			"subcategory": "carts",
+			"group": "melon"
 		},
 		{
 			"id": "markets_stalls_beer",
-			"label": "Markets Stalls Beer",
+			"label": "Stalls Beer",
 			"w": 5,
 			"h": 6,
 			"category": "decoration",
@@ -7705,11 +7795,11 @@
 					}
 				}
 			],
-			"subcategory": "markets"
+			"subcategory": "stalls"
 		},
 		{
 			"id": "markets_stalls_better_blooms",
-			"label": "Markets Stalls Better Blooms",
+			"label": "Stalls Better Blooms",
 			"w": 5,
 			"h": 5,
 			"category": "decoration",
@@ -7773,11 +7863,11 @@
 					}
 				}
 			],
-			"subcategory": "markets"
+			"subcategory": "stalls"
 		},
 		{
 			"id": "markets_stalls_blacksmith",
-			"label": "Markets Stalls Blacksmith",
+			"label": "Stalls Blacksmith",
 			"w": 7,
 			"h": 6,
 			"category": "decoration",
@@ -7845,11 +7935,11 @@
 					}
 				}
 			],
-			"subcategory": "markets"
+			"subcategory": "stalls"
 		},
 		{
 			"id": "markets_stalls_dual_color",
-			"label": "Markets Stalls Dual Color",
+			"label": "Stalls Dual Color",
 			"w": 9,
 			"h": 6,
 			"category": "decoration",
@@ -7907,11 +7997,11 @@
 					}
 				}
 			],
-			"subcategory": "markets"
+			"subcategory": "stalls"
 		},
 		{
 			"id": "markets_stalls_farmers_market",
-			"label": "Markets Stalls Farmers Market",
+			"label": "Stalls Farmers Market",
 			"w": 9,
 			"h": 6,
 			"category": "decoration",
@@ -7971,11 +8061,11 @@
 					}
 				}
 			],
-			"subcategory": "markets"
+			"subcategory": "stalls"
 		},
 		{
 			"id": "markets_stalls_fishmonger",
-			"label": "Markets Stalls Fishmonger",
+			"label": "Stalls Fishmonger",
 			"w": 5,
 			"h": 5,
 			"category": "decoration",
@@ -8023,11 +8113,11 @@
 					}
 				}
 			],
-			"subcategory": "markets"
+			"subcategory": "stalls"
 		},
 		{
 			"id": "markets_stalls_flower_shop",
-			"label": "Markets Stalls Flower Shop",
+			"label": "Stalls Flower Shop",
 			"w": 7,
 			"h": 4,
 			"category": "decoration",
@@ -8085,11 +8175,12 @@
 					}
 				}
 			],
-			"subcategory": "markets"
+			"subcategory": "stalls",
+			"group": "flower"
 		},
 		{
 			"id": "markets_stalls_flower_shop_alt",
-			"label": "Markets Stalls Flower Shop Alt",
+			"label": "Stalls Flower Shop Alt",
 			"w": 8,
 			"h": 5,
 			"category": "decoration",
@@ -8155,11 +8246,12 @@
 					}
 				}
 			],
-			"subcategory": "markets"
+			"subcategory": "stalls",
+			"group": "flower"
 		},
 		{
 			"id": "markets_stalls_fruit_isle",
-			"label": "Markets Stalls Fruit Isle",
+			"label": "Stalls Fruit Isle",
 			"w": 5,
 			"h": 2,
 			"category": "decoration",
@@ -8183,11 +8275,12 @@
 					}
 				}
 			],
-			"subcategory": "markets"
+			"subcategory": "stalls",
+			"group": "fruit"
 		},
 		{
 			"id": "markets_stalls_fruit_stand",
-			"label": "Markets Stalls Fruit Stand",
+			"label": "Stalls Fruit Stand",
 			"w": 5,
 			"h": 5,
 			"category": "decoration",
@@ -8278,11 +8371,12 @@
 					}
 				}
 			],
-			"subcategory": "markets"
+			"subcategory": "stalls",
+			"group": "fruit"
 		},
 		{
 			"id": "markets_stalls_garden_market",
-			"label": "Markets Stalls Garden Market",
+			"label": "Stalls Garden Market",
 			"w": 5,
 			"h": 5,
 			"category": "decoration",
@@ -8336,11 +8430,11 @@
 					}
 				}
 			],
-			"subcategory": "markets"
+			"subcategory": "stalls"
 		},
 		{
 			"id": "markets_stalls_mini",
-			"label": "Markets Stalls Mini",
+			"label": "Stalls Mini",
 			"w": 5,
 			"h": 5,
 			"category": "decoration",
@@ -8378,11 +8472,11 @@
 					}
 				}
 			],
-			"subcategory": "markets"
+			"subcategory": "stalls"
 		},
 		{
 			"id": "markets_stalls_mystic",
-			"label": "Markets Stalls Mystic",
+			"label": "Stalls Mystic",
 			"w": 5,
 			"h": 2,
 			"category": "decoration",
@@ -8418,11 +8512,11 @@
 					}
 				}
 			],
-			"subcategory": "markets"
+			"subcategory": "stalls"
 		},
 		{
 			"id": "markets_stalls_rare_books",
-			"label": "Markets Stalls Rare Books",
+			"label": "Stalls Rare Books",
 			"w": 9,
 			"h": 5,
 			"category": "decoration",
@@ -8466,11 +8560,11 @@
 					}
 				}
 			],
-			"subcategory": "markets"
+			"subcategory": "stalls"
 		},
 		{
 			"id": "markets_stalls_textiles",
-			"label": "Markets Stalls Textiles",
+			"label": "Stalls Textiles",
 			"w": 7,
 			"h": 5,
 			"category": "decoration",
@@ -8530,11 +8624,11 @@
 					}
 				}
 			],
-			"subcategory": "markets"
+			"subcategory": "stalls"
 		},
 		{
 			"id": "markets_stalls_urban_oasis",
-			"label": "Markets Stalls Urban Oasis",
+			"label": "Stalls Urban Oasis",
 			"w": 5,
 			"h": 5,
 			"category": "decoration",
@@ -8586,11 +8680,11 @@
 					}
 				}
 			],
-			"subcategory": "markets"
+			"subcategory": "stalls"
 		},
 		{
 			"id": "markets_wagons_a_la_carte",
-			"label": "Markets Wagons A La Carte",
+			"label": "Wagons A La Carte",
 			"w": 6,
 			"h": 7,
 			"category": "decoration",
@@ -8658,11 +8752,11 @@
 					}
 				}
 			],
-			"subcategory": "markets"
+			"subcategory": "wagons"
 		},
 		{
 			"id": "markets_wagons_alt_la_carte",
-			"label": "Markets Wagons Alt La Carte",
+			"label": "Wagons Alt La Carte",
 			"w": 6,
 			"h": 7,
 			"category": "decoration",
@@ -8726,11 +8820,11 @@
 					}
 				}
 			],
-			"subcategory": "markets"
+			"subcategory": "wagons"
 		},
 		{
 			"id": "markets_wagons_cargo",
-			"label": "Markets Wagons Cargo",
+			"label": "Wagons Cargo",
 			"w": 7,
 			"h": 11,
 			"category": "decoration",
@@ -8784,11 +8878,11 @@
 					}
 				}
 			],
-			"subcategory": "markets"
+			"subcategory": "wagons"
 		},
 		{
 			"id": "markets_wagons_covered",
-			"label": "Markets Wagons Covered",
+			"label": "Wagons Covered",
 			"w": 5,
 			"h": 6,
 			"category": "decoration",
@@ -8826,11 +8920,11 @@
 					}
 				}
 			],
-			"subcategory": "markets"
+			"subcategory": "wagons"
 		},
 		{
 			"id": "markets_wagons_fish_merchant",
-			"label": "Markets Wagons Fish Merchant",
+			"label": "Wagons Fish Merchant",
 			"w": 5,
 			"h": 7,
 			"category": "decoration",
@@ -8884,11 +8978,11 @@
 					}
 				}
 			],
-			"subcategory": "markets"
+			"subcategory": "wagons"
 		},
 		{
 			"id": "markets_wagons_large_wagon",
-			"label": "Markets Wagons Large Wagon",
+			"label": "Wagons Large Wagon",
 			"w": 15,
 			"h": 9,
 			"category": "decoration",
@@ -9030,11 +9124,11 @@
 					}
 				}
 			],
-			"subcategory": "markets"
+			"subcategory": "wagons"
 		},
 		{
 			"id": "markets_wagons_logging",
-			"label": "Markets Wagons Logging",
+			"label": "Wagons Logging",
 			"w": 4,
 			"h": 6,
 			"category": "decoration",
@@ -9068,11 +9162,11 @@
 					}
 				}
 			],
-			"subcategory": "markets"
+			"subcategory": "wagons"
 		},
 		{
 			"id": "markets_wagons_stardew",
-			"label": "Markets Wagons Stardew",
+			"label": "Wagons Stardew",
 			"w": 15,
 			"h": 9,
 			"category": "decoration",
@@ -9238,11 +9332,11 @@
 					}
 				}
 			],
-			"subcategory": "markets"
+			"subcategory": "wagons"
 		},
 		{
 			"id": "markets_wagons_supply_wagon",
-			"label": "Markets Wagons Supply Wagon",
+			"label": "Wagons Supply Wagon",
 			"w": 15,
 			"h": 9,
 			"category": "decoration",
@@ -9384,11 +9478,11 @@
 					}
 				}
 			],
-			"subcategory": "markets"
+			"subcategory": "wagons"
 		},
 		{
 			"id": "markets_wagons_tinker",
-			"label": "Markets Wagons Tinker",
+			"label": "Wagons Tinker",
 			"w": 5,
 			"h": 7,
 			"category": "decoration",
@@ -9446,11 +9540,11 @@
 					}
 				}
 			],
-			"subcategory": "markets"
+			"subcategory": "wagons"
 		},
 		{
 			"id": "player_ghast_dock_black",
-			"label": "Player Ghast Dock Black",
+			"label": "Ghast Dock Black",
 			"w": 9,
 			"h": 11,
 			"category": "decoration",
@@ -9528,11 +9622,11 @@
 					}
 				}
 			],
-			"subcategory": "player"
+			"subcategory": "ghast_dock"
 		},
 		{
 			"id": "player_ghast_dock_blue",
-			"label": "Player Ghast Dock Blue",
+			"label": "Ghast Dock Blue",
 			"w": 9,
 			"h": 11,
 			"category": "decoration",
@@ -9610,11 +9704,11 @@
 					}
 				}
 			],
-			"subcategory": "player"
+			"subcategory": "ghast_dock"
 		},
 		{
 			"id": "player_ghast_dock_brown",
-			"label": "Player Ghast Dock Brown",
+			"label": "Ghast Dock Brown",
 			"w": 9,
 			"h": 11,
 			"category": "decoration",
@@ -9692,11 +9786,11 @@
 					}
 				}
 			],
-			"subcategory": "player"
+			"subcategory": "ghast_dock"
 		},
 		{
 			"id": "player_ghast_dock_cyan",
-			"label": "Player Ghast Dock Cyan",
+			"label": "Ghast Dock Cyan",
 			"w": 9,
 			"h": 11,
 			"category": "decoration",
@@ -9774,11 +9868,11 @@
 					}
 				}
 			],
-			"subcategory": "player"
+			"subcategory": "ghast_dock"
 		},
 		{
 			"id": "player_ghast_dock_gray",
-			"label": "Player Ghast Dock Gray",
+			"label": "Ghast Dock Gray",
 			"w": 9,
 			"h": 11,
 			"category": "decoration",
@@ -9856,11 +9950,11 @@
 					}
 				}
 			],
-			"subcategory": "player"
+			"subcategory": "ghast_dock"
 		},
 		{
 			"id": "player_ghast_dock_green",
-			"label": "Player Ghast Dock Green",
+			"label": "Ghast Dock Green",
 			"w": 9,
 			"h": 11,
 			"category": "decoration",
@@ -9938,11 +10032,11 @@
 					}
 				}
 			],
-			"subcategory": "player"
+			"subcategory": "ghast_dock"
 		},
 		{
 			"id": "player_ghast_dock_light_blue",
-			"label": "Player Ghast Dock Light Blue",
+			"label": "Ghast Dock Light Blue",
 			"w": 9,
 			"h": 11,
 			"category": "decoration",
@@ -10020,11 +10114,11 @@
 					}
 				}
 			],
-			"subcategory": "player"
+			"subcategory": "ghast_dock"
 		},
 		{
 			"id": "player_ghast_dock_light_gray",
-			"label": "Player Ghast Dock Light Gray",
+			"label": "Ghast Dock Light Gray",
 			"w": 9,
 			"h": 11,
 			"category": "decoration",
@@ -10102,11 +10196,11 @@
 					}
 				}
 			],
-			"subcategory": "player"
+			"subcategory": "ghast_dock"
 		},
 		{
 			"id": "player_ghast_dock_lime",
-			"label": "Player Ghast Dock Lime",
+			"label": "Ghast Dock Lime",
 			"w": 9,
 			"h": 11,
 			"category": "decoration",
@@ -10184,11 +10278,11 @@
 					}
 				}
 			],
-			"subcategory": "player"
+			"subcategory": "ghast_dock"
 		},
 		{
 			"id": "player_ghast_dock_magenta",
-			"label": "Player Ghast Dock Magenta",
+			"label": "Ghast Dock Magenta",
 			"w": 9,
 			"h": 11,
 			"category": "decoration",
@@ -10266,11 +10360,11 @@
 					}
 				}
 			],
-			"subcategory": "player"
+			"subcategory": "ghast_dock"
 		},
 		{
 			"id": "player_ghast_dock_orange",
-			"label": "Player Ghast Dock Orange",
+			"label": "Ghast Dock Orange",
 			"w": 9,
 			"h": 11,
 			"category": "decoration",
@@ -10348,11 +10442,11 @@
 					}
 				}
 			],
-			"subcategory": "player"
+			"subcategory": "ghast_dock"
 		},
 		{
 			"id": "player_ghast_dock_pink",
-			"label": "Player Ghast Dock Pink",
+			"label": "Ghast Dock Pink",
 			"w": 9,
 			"h": 11,
 			"category": "decoration",
@@ -10430,11 +10524,11 @@
 					}
 				}
 			],
-			"subcategory": "player"
+			"subcategory": "ghast_dock"
 		},
 		{
 			"id": "player_ghast_dock_purple",
-			"label": "Player Ghast Dock Purple",
+			"label": "Ghast Dock Purple",
 			"w": 9,
 			"h": 11,
 			"category": "decoration",
@@ -10512,11 +10606,11 @@
 					}
 				}
 			],
-			"subcategory": "player"
+			"subcategory": "ghast_dock"
 		},
 		{
 			"id": "player_ghast_dock_red",
-			"label": "Player Ghast Dock Red",
+			"label": "Ghast Dock Red",
 			"w": 9,
 			"h": 11,
 			"category": "decoration",
@@ -10594,11 +10688,11 @@
 					}
 				}
 			],
-			"subcategory": "player"
+			"subcategory": "ghast_dock"
 		},
 		{
 			"id": "player_ghast_dock_stairs",
-			"label": "Player Ghast Dock Stairs",
+			"label": "Ghast Dock Stairs",
 			"w": 3,
 			"h": 11,
 			"category": "decoration",
@@ -10628,11 +10722,11 @@
 					}
 				}
 			],
-			"subcategory": "player"
+			"subcategory": "ghast_dock"
 		},
 		{
 			"id": "player_ghast_dock_yellow",
-			"label": "Player Ghast Dock Yellow",
+			"label": "Ghast Dock Yellow",
 			"w": 9,
 			"h": 11,
 			"category": "decoration",
@@ -10710,11 +10804,11 @@
 					}
 				}
 			],
-			"subcategory": "player"
+			"subcategory": "ghast_dock"
 		},
 		{
 			"id": "player_house_bamboo",
-			"label": "Player House Bamboo",
+			"label": "House Bamboo",
 			"w": 26,
 			"h": 19,
 			"category": "decoration",
@@ -10808,11 +10902,11 @@
 					}
 				}
 			],
-			"subcategory": "player"
+			"subcategory": "house"
 		},
 		{
 			"id": "player_house_bavarian",
-			"label": "Player House Bavarian",
+			"label": "House Bavarian",
 			"w": 30,
 			"h": 27,
 			"category": "decoration",
@@ -10930,11 +11024,11 @@
 					}
 				}
 			],
-			"subcategory": "player"
+			"subcategory": "house"
 		},
 		{
 			"id": "player_house_caledonia_house",
-			"label": "Player House Caledonia House",
+			"label": "House Caledonia House",
 			"w": 26,
 			"h": 19,
 			"category": "decoration",
@@ -11024,11 +11118,12 @@
 					}
 				}
 			],
-			"subcategory": "player"
+			"subcategory": "house",
+			"group": "caledonia"
 		},
 		{
 			"id": "player_house_caledonia_house1",
-			"label": "Player House Caledonia House1",
+			"label": "House Caledonia House1",
 			"w": 26,
 			"h": 19,
 			"category": "decoration",
@@ -11124,11 +11219,12 @@
 					}
 				}
 			],
-			"subcategory": "player"
+			"subcategory": "house",
+			"group": "caledonia"
 		},
 		{
 			"id": "player_house_classic_survival",
-			"label": "Player House Classic Survival",
+			"label": "House Classic Survival",
 			"w": 21,
 			"h": 17,
 			"category": "decoration",
@@ -11222,11 +11318,11 @@
 					}
 				}
 			],
-			"subcategory": "player"
+			"subcategory": "house"
 		},
 		{
 			"id": "player_house_mansion",
-			"label": "Player House Mansion",
+			"label": "House Mansion",
 			"w": 35,
 			"h": 27,
 			"category": "decoration",
@@ -11300,11 +11396,12 @@
 					}
 				}
 			],
-			"subcategory": "player"
+			"subcategory": "house",
+			"group": "mansion"
 		},
 		{
 			"id": "player_house_mansion1",
-			"label": "Player House Mansion1",
+			"label": "House Mansion1",
 			"w": 35,
 			"h": 27,
 			"category": "decoration",
@@ -11374,11 +11471,11 @@
 					}
 				}
 			],
-			"subcategory": "player"
+			"subcategory": "house"
 		},
 		{
 			"id": "player_house_mansion_slate",
-			"label": "Player House Mansion Slate",
+			"label": "House Mansion Slate",
 			"w": 35,
 			"h": 27,
 			"category": "decoration",
@@ -11462,11 +11559,12 @@
 					}
 				}
 			],
-			"subcategory": "player"
+			"subcategory": "house",
+			"group": "mansion"
 		},
 		{
 			"id": "player_house_mansion_stone",
-			"label": "Player House Mansion Stone",
+			"label": "House Mansion Stone",
 			"w": 35,
 			"h": 27,
 			"category": "decoration",
@@ -11536,11 +11634,12 @@
 					}
 				}
 			],
-			"subcategory": "player"
+			"subcategory": "house",
+			"group": "mansion"
 		},
 		{
 			"id": "player_house_multi_level",
-			"label": "Player House Multi Level",
+			"label": "House Multi Level",
 			"w": 21,
 			"h": 20,
 			"category": "decoration",
@@ -11646,11 +11745,11 @@
 					}
 				}
 			],
-			"subcategory": "player"
+			"subcategory": "house"
 		},
 		{
 			"id": "player_house_vibrantown_farmhouse",
-			"label": "Player House Vibrantown Farmhouse",
+			"label": "House Vibrantown Farmhouse",
 			"w": 16,
 			"h": 15,
 			"category": "decoration",
@@ -11760,11 +11859,11 @@
 					}
 				}
 			],
-			"subcategory": "player"
+			"subcategory": "house"
 		},
 		{
 			"id": "player_portals_diorite",
-			"label": "Player Portals Diorite",
+			"label": "Portals Diorite",
 			"w": 11,
 			"h": 12,
 			"category": "decoration",
@@ -11850,11 +11949,11 @@
 					}
 				}
 			],
-			"subcategory": "player"
+			"subcategory": "portals"
 		},
 		{
 			"id": "player_portals_embeded",
-			"label": "Player Portals Embeded",
+			"label": "Portals Embeded",
 			"w": 6,
 			"h": 7,
 			"category": "decoration",
@@ -11898,11 +11997,11 @@
 					}
 				}
 			],
-			"subcategory": "player"
+			"subcategory": "portals"
 		},
 		{
 			"id": "player_portals_freestanding",
-			"label": "Player Portals Freestanding",
+			"label": "Portals Freestanding",
 			"w": 7,
 			"h": 5,
 			"category": "decoration",
@@ -11944,11 +12043,11 @@
 					}
 				}
 			],
-			"subcategory": "player"
+			"subcategory": "portals"
 		},
 		{
 			"id": "player_portals_pillar_ruines",
-			"label": "Player Portals Pillar Ruines",
+			"label": "Portals Pillar Ruines",
 			"w": 10,
 			"h": 6,
 			"category": "decoration",
@@ -12000,11 +12099,11 @@
 					}
 				}
 			],
-			"subcategory": "player"
+			"subcategory": "portals"
 		},
 		{
 			"id": "player_portals_portal_tree",
-			"label": "Player Portals Portal Tree",
+			"label": "Portals Portal Tree",
 			"w": 20,
 			"h": 15,
 			"category": "decoration",
@@ -12094,11 +12193,11 @@
 					}
 				}
 			],
-			"subcategory": "player"
+			"subcategory": "portals"
 		},
 		{
 			"id": "player_portals_ruined",
-			"label": "Player Portals Ruined",
+			"label": "Portals Ruined",
 			"w": 10,
 			"h": 9,
 			"category": "decoration",
@@ -12164,7 +12263,7 @@
 					}
 				}
 			],
-			"subcategory": "player"
+			"subcategory": "portals"
 		},
 		{
 			"id": "basalt_avenue_long",
@@ -12198,7 +12297,8 @@
 					}
 				}
 			],
-			"subcategory": "basalt"
+			"subcategory": "basalt",
+			"group": "avenue"
 		},
 		{
 			"id": "basalt_avenue_short",
@@ -12232,7 +12332,8 @@
 					}
 				}
 			],
-			"subcategory": "basalt"
+			"subcategory": "basalt",
+			"group": "avenue"
 		},
 		{
 			"id": "basalt_bridge_end_flat_a",
@@ -12278,7 +12379,8 @@
 					}
 				}
 			],
-			"subcategory": "basalt"
+			"subcategory": "basalt",
+			"group": "bridge"
 		},
 		{
 			"id": "basalt_bridge_end_flat_b",
@@ -12334,7 +12436,8 @@
 					}
 				}
 			],
-			"subcategory": "basalt"
+			"subcategory": "basalt",
+			"group": "bridge"
 		},
 		{
 			"id": "basalt_bridge_end_up",
@@ -12382,7 +12485,8 @@
 					}
 				}
 			],
-			"subcategory": "basalt"
+			"subcategory": "basalt",
+			"group": "bridge"
 		},
 		{
 			"id": "basalt_bridge_mid_long_a",
@@ -12418,7 +12522,8 @@
 					}
 				}
 			],
-			"subcategory": "basalt"
+			"subcategory": "basalt",
+			"group": "bridge"
 		},
 		{
 			"id": "basalt_bridge_mid_long_b",
@@ -12458,7 +12563,8 @@
 					}
 				}
 			],
-			"subcategory": "basalt"
+			"subcategory": "basalt",
+			"group": "bridge"
 		},
 		{
 			"id": "basalt_bridge_mid_small",
@@ -12490,7 +12596,8 @@
 					}
 				}
 			],
-			"subcategory": "basalt"
+			"subcategory": "basalt",
+			"group": "bridge"
 		},
 		{
 			"id": "basalt_bridge_road",
@@ -12548,7 +12655,8 @@
 					}
 				}
 			],
-			"subcategory": "basalt"
+			"subcategory": "basalt",
+			"group": "bridge"
 		},
 		{
 			"id": "basalt_bridge_water",
@@ -12606,7 +12714,8 @@
 					}
 				}
 			],
-			"subcategory": "basalt"
+			"subcategory": "basalt",
+			"group": "bridge"
 		},
 		{
 			"id": "basalt_cross",
@@ -12672,7 +12781,8 @@
 					}
 				}
 			],
-			"subcategory": "basalt"
+			"subcategory": "basalt",
+			"group": "curve"
 		},
 		{
 			"id": "basalt_curve_small",
@@ -12704,7 +12814,8 @@
 					}
 				}
 			],
-			"subcategory": "basalt"
+			"subcategory": "basalt",
+			"group": "curve"
 		},
 		{
 			"id": "basalt_diagonal",
@@ -12896,7 +13007,8 @@
 					}
 				}
 			],
-			"subcategory": "basalt"
+			"subcategory": "basalt",
+			"group": "straight"
 		},
 		{
 			"id": "basalt_straight_short",
@@ -12930,7 +13042,8 @@
 					}
 				}
 			],
-			"subcategory": "basalt"
+			"subcategory": "basalt",
+			"group": "straight"
 		},
 		{
 			"id": "basalt_tee",
@@ -13002,7 +13115,8 @@
 					}
 				}
 			],
-			"subcategory": "blackstone"
+			"subcategory": "blackstone",
+			"group": "avenue"
 		},
 		{
 			"id": "blackstone_avenue_short",
@@ -13042,7 +13156,8 @@
 					}
 				}
 			],
-			"subcategory": "blackstone"
+			"subcategory": "blackstone",
+			"group": "avenue"
 		},
 		{
 			"id": "blackstone_bridge_end_flat_a",
@@ -13088,7 +13203,8 @@
 					}
 				}
 			],
-			"subcategory": "blackstone"
+			"subcategory": "blackstone",
+			"group": "bridge"
 		},
 		{
 			"id": "blackstone_bridge_end_flat_b",
@@ -13144,7 +13260,8 @@
 					}
 				}
 			],
-			"subcategory": "blackstone"
+			"subcategory": "blackstone",
+			"group": "bridge"
 		},
 		{
 			"id": "blackstone_bridge_end_up",
@@ -13192,7 +13309,8 @@
 					}
 				}
 			],
-			"subcategory": "blackstone"
+			"subcategory": "blackstone",
+			"group": "bridge"
 		},
 		{
 			"id": "blackstone_bridge_mid_long_a",
@@ -13228,7 +13346,8 @@
 					}
 				}
 			],
-			"subcategory": "blackstone"
+			"subcategory": "blackstone",
+			"group": "bridge"
 		},
 		{
 			"id": "blackstone_bridge_mid_long_b",
@@ -13274,7 +13393,8 @@
 					}
 				}
 			],
-			"subcategory": "blackstone"
+			"subcategory": "blackstone",
+			"group": "bridge"
 		},
 		{
 			"id": "blackstone_bridge_mid_small",
@@ -13306,7 +13426,8 @@
 					}
 				}
 			],
-			"subcategory": "blackstone"
+			"subcategory": "blackstone",
+			"group": "bridge"
 		},
 		{
 			"id": "blackstone_bridge_road",
@@ -13368,7 +13489,8 @@
 					}
 				}
 			],
-			"subcategory": "blackstone"
+			"subcategory": "blackstone",
+			"group": "bridge"
 		},
 		{
 			"id": "blackstone_bridge_water",
@@ -13430,7 +13552,8 @@
 					}
 				}
 			],
-			"subcategory": "blackstone"
+			"subcategory": "blackstone",
+			"group": "bridge"
 		},
 		{
 			"id": "blackstone_cross",
@@ -13498,7 +13621,8 @@
 					}
 				}
 			],
-			"subcategory": "blackstone"
+			"subcategory": "blackstone",
+			"group": "curve"
 		},
 		{
 			"id": "blackstone_curve_small",
@@ -13530,7 +13654,8 @@
 					}
 				}
 			],
-			"subcategory": "blackstone"
+			"subcategory": "blackstone",
+			"group": "curve"
 		},
 		{
 			"id": "blackstone_diagonal",
@@ -13730,7 +13855,8 @@
 					}
 				}
 			],
-			"subcategory": "blackstone"
+			"subcategory": "blackstone",
+			"group": "straight"
 		},
 		{
 			"id": "blackstone_straight_short",
@@ -13770,7 +13896,8 @@
 					}
 				}
 			],
-			"subcategory": "blackstone"
+			"subcategory": "blackstone",
+			"group": "straight"
 		},
 		{
 			"id": "blackstone_tee",
@@ -13858,7 +13985,8 @@
 					}
 				}
 			],
-			"subcategory": "bridges"
+			"subcategory": "bridges",
+			"group": "raised"
 		},
 		{
 			"id": "bridges_raised_mid",
@@ -13894,7 +14022,8 @@
 					}
 				}
 			],
-			"subcategory": "bridges"
+			"subcategory": "bridges",
+			"group": "raised"
 		},
 		{
 			"id": "bridges_roofed_end",
@@ -13956,7 +14085,8 @@
 					}
 				}
 			],
-			"subcategory": "bridges"
+			"subcategory": "bridges",
+			"group": "roofed"
 		},
 		{
 			"id": "bridges_roofed_end1",
@@ -14046,7 +14176,8 @@
 					}
 				}
 			],
-			"subcategory": "bridges"
+			"subcategory": "bridges",
+			"group": "roofed"
 		},
 		{
 			"id": "bridges_roofed_mid",
@@ -14080,7 +14211,8 @@
 					}
 				}
 			],
-			"subcategory": "bridges"
+			"subcategory": "bridges",
+			"group": "roofed"
 		},
 		{
 			"id": "bridges_roofed_mid1",
@@ -14124,7 +14256,8 @@
 					}
 				}
 			],
-			"subcategory": "bridges"
+			"subcategory": "bridges",
+			"group": "roofed"
 		},
 		{
 			"id": "cream_avenue_long",
@@ -14148,7 +14281,8 @@
 					}
 				}
 			],
-			"subcategory": "cream"
+			"subcategory": "cream",
+			"group": "avenue"
 		},
 		{
 			"id": "cream_avenue_short",
@@ -14172,7 +14306,8 @@
 					}
 				}
 			],
-			"subcategory": "cream"
+			"subcategory": "cream",
+			"group": "avenue"
 		},
 		{
 			"id": "cream_bridge_end_flat_a",
@@ -14218,7 +14353,8 @@
 					}
 				}
 			],
-			"subcategory": "cream"
+			"subcategory": "cream",
+			"group": "bridge"
 		},
 		{
 			"id": "cream_bridge_end_flat_b",
@@ -14272,7 +14408,8 @@
 					}
 				}
 			],
-			"subcategory": "cream"
+			"subcategory": "cream",
+			"group": "bridge"
 		},
 		{
 			"id": "cream_bridge_end_up",
@@ -14324,7 +14461,8 @@
 					}
 				}
 			],
-			"subcategory": "cream"
+			"subcategory": "cream",
+			"group": "bridge"
 		},
 		{
 			"id": "cream_bridge_mid_long_a",
@@ -14358,7 +14496,8 @@
 					}
 				}
 			],
-			"subcategory": "cream"
+			"subcategory": "cream",
+			"group": "bridge"
 		},
 		{
 			"id": "cream_bridge_mid_long_b",
@@ -14398,7 +14537,8 @@
 					}
 				}
 			],
-			"subcategory": "cream"
+			"subcategory": "cream",
+			"group": "bridge"
 		},
 		{
 			"id": "cream_bridge_mid_small",
@@ -14428,7 +14568,8 @@
 					}
 				}
 			],
-			"subcategory": "cream"
+			"subcategory": "cream",
+			"group": "bridge"
 		},
 		{
 			"id": "cream_bridge_road",
@@ -14482,7 +14623,8 @@
 					}
 				}
 			],
-			"subcategory": "cream"
+			"subcategory": "cream",
+			"group": "bridge"
 		},
 		{
 			"id": "cream_bridge_water",
@@ -14540,7 +14682,8 @@
 					}
 				}
 			],
-			"subcategory": "cream"
+			"subcategory": "cream",
+			"group": "bridge"
 		},
 		{
 			"id": "cream_cross",
@@ -14588,7 +14731,8 @@
 					}
 				}
 			],
-			"subcategory": "cream"
+			"subcategory": "cream",
+			"group": "curve"
 		},
 		{
 			"id": "cream_curve_small",
@@ -14612,7 +14756,8 @@
 					}
 				}
 			],
-			"subcategory": "cream"
+			"subcategory": "cream",
+			"group": "curve"
 		},
 		{
 			"id": "cream_diagonal",
@@ -14756,7 +14901,8 @@
 					}
 				}
 			],
-			"subcategory": "cream"
+			"subcategory": "cream",
+			"group": "straight"
 		},
 		{
 			"id": "cream_straight_short",
@@ -14780,7 +14926,8 @@
 					}
 				}
 			],
-			"subcategory": "cream"
+			"subcategory": "cream",
+			"group": "straight"
 		},
 		{
 			"id": "cream_tee",
@@ -14836,7 +14983,8 @@
 					}
 				}
 			],
-			"subcategory": "deepslate"
+			"subcategory": "deepslate",
+			"group": "avenue"
 		},
 		{
 			"id": "deepslate_avenue_short",
@@ -14868,7 +15016,8 @@
 					}
 				}
 			],
-			"subcategory": "deepslate"
+			"subcategory": "deepslate",
+			"group": "avenue"
 		},
 		{
 			"id": "deepslate_bridge_end_flat_a",
@@ -14912,7 +15061,8 @@
 					}
 				}
 			],
-			"subcategory": "deepslate"
+			"subcategory": "deepslate",
+			"group": "bridge"
 		},
 		{
 			"id": "deepslate_bridge_end_flat_b",
@@ -14966,7 +15116,8 @@
 					}
 				}
 			],
-			"subcategory": "deepslate"
+			"subcategory": "deepslate",
+			"group": "bridge"
 		},
 		{
 			"id": "deepslate_bridge_end_up",
@@ -15014,7 +15165,8 @@
 					}
 				}
 			],
-			"subcategory": "deepslate"
+			"subcategory": "deepslate",
+			"group": "bridge"
 		},
 		{
 			"id": "deepslate_bridge_mid_long_a",
@@ -15048,7 +15200,8 @@
 					}
 				}
 			],
-			"subcategory": "deepslate"
+			"subcategory": "deepslate",
+			"group": "bridge"
 		},
 		{
 			"id": "deepslate_bridge_mid_long_b",
@@ -15092,7 +15245,8 @@
 					}
 				}
 			],
-			"subcategory": "deepslate"
+			"subcategory": "deepslate",
+			"group": "bridge"
 		},
 		{
 			"id": "deepslate_bridge_mid_small",
@@ -15120,7 +15274,8 @@
 					}
 				}
 			],
-			"subcategory": "deepslate"
+			"subcategory": "deepslate",
+			"group": "bridge"
 		},
 		{
 			"id": "deepslate_bridge_road",
@@ -15178,7 +15333,8 @@
 					}
 				}
 			],
-			"subcategory": "deepslate"
+			"subcategory": "deepslate",
+			"group": "bridge"
 		},
 		{
 			"id": "deepslate_bridge_water",
@@ -15236,7 +15392,8 @@
 					}
 				}
 			],
-			"subcategory": "deepslate"
+			"subcategory": "deepslate",
+			"group": "bridge"
 		},
 		{
 			"id": "deepslate_cross",
@@ -15300,7 +15457,8 @@
 					}
 				}
 			],
-			"subcategory": "deepslate"
+			"subcategory": "deepslate",
+			"group": "curve"
 		},
 		{
 			"id": "deepslate_curve_small",
@@ -15332,7 +15490,8 @@
 					}
 				}
 			],
-			"subcategory": "deepslate"
+			"subcategory": "deepslate",
+			"group": "curve"
 		},
 		{
 			"id": "deepslate_diagonal",
@@ -15518,7 +15677,8 @@
 					}
 				}
 			],
-			"subcategory": "deepslate"
+			"subcategory": "deepslate",
+			"group": "straight"
 		},
 		{
 			"id": "deepslate_straight_short",
@@ -15550,7 +15710,8 @@
 					}
 				}
 			],
-			"subcategory": "deepslate"
+			"subcategory": "deepslate",
+			"group": "straight"
 		},
 		{
 			"id": "deepslate_tee",
@@ -15612,7 +15773,8 @@
 					}
 				}
 			],
-			"subcategory": "granite"
+			"subcategory": "granite",
+			"group": "avenue"
 		},
 		{
 			"id": "granite_avenue_short",
@@ -15642,7 +15804,8 @@
 					}
 				}
 			],
-			"subcategory": "granite"
+			"subcategory": "granite",
+			"group": "avenue"
 		},
 		{
 			"id": "granite_bridge_end_flat_a",
@@ -15690,7 +15853,8 @@
 					}
 				}
 			],
-			"subcategory": "granite"
+			"subcategory": "granite",
+			"group": "bridge"
 		},
 		{
 			"id": "granite_bridge_end_flat_b",
@@ -15750,7 +15914,8 @@
 					}
 				}
 			],
-			"subcategory": "granite"
+			"subcategory": "granite",
+			"group": "bridge"
 		},
 		{
 			"id": "granite_bridge_end_up",
@@ -15802,7 +15967,8 @@
 					}
 				}
 			],
-			"subcategory": "granite"
+			"subcategory": "granite",
+			"group": "bridge"
 		},
 		{
 			"id": "granite_bridge_mid_long_a",
@@ -15840,7 +16006,8 @@
 					}
 				}
 			],
-			"subcategory": "granite"
+			"subcategory": "granite",
+			"group": "bridge"
 		},
 		{
 			"id": "granite_bridge_mid_long_b",
@@ -15884,7 +16051,8 @@
 					}
 				}
 			],
-			"subcategory": "granite"
+			"subcategory": "granite",
+			"group": "bridge"
 		},
 		{
 			"id": "granite_bridge_mid_small",
@@ -15918,7 +16086,8 @@
 					}
 				}
 			],
-			"subcategory": "granite"
+			"subcategory": "granite",
+			"group": "bridge"
 		},
 		{
 			"id": "granite_bridge_road",
@@ -15978,7 +16147,8 @@
 					}
 				}
 			],
-			"subcategory": "granite"
+			"subcategory": "granite",
+			"group": "bridge"
 		},
 		{
 			"id": "granite_bridge_water",
@@ -16038,7 +16208,8 @@
 					}
 				}
 			],
-			"subcategory": "granite"
+			"subcategory": "granite",
+			"group": "bridge"
 		},
 		{
 			"id": "granite_cross",
@@ -16096,7 +16267,8 @@
 					}
 				}
 			],
-			"subcategory": "granite"
+			"subcategory": "granite",
+			"group": "curve"
 		},
 		{
 			"id": "granite_curve_b",
@@ -16126,7 +16298,8 @@
 					}
 				}
 			],
-			"subcategory": "granite"
+			"subcategory": "granite",
+			"group": "curve"
 		},
 		{
 			"id": "granite_curve_large",
@@ -16152,7 +16325,8 @@
 					}
 				}
 			],
-			"subcategory": "granite"
+			"subcategory": "granite",
+			"group": "curve"
 		},
 		{
 			"id": "granite_curve_small",
@@ -16182,7 +16356,8 @@
 					}
 				}
 			],
-			"subcategory": "granite"
+			"subcategory": "granite",
+			"group": "curve"
 		},
 		{
 			"id": "granite_diagonal",
@@ -16402,7 +16577,8 @@
 					}
 				}
 			],
-			"subcategory": "granite"
+			"subcategory": "granite",
+			"group": "straight"
 		},
 		{
 			"id": "granite_straight_short",
@@ -16432,7 +16608,8 @@
 					}
 				}
 			],
-			"subcategory": "granite"
+			"subcategory": "granite",
+			"group": "straight"
 		},
 		{
 			"id": "granite_tee",
@@ -16508,7 +16685,8 @@
 					}
 				}
 			],
-			"subcategory": "granite"
+			"subcategory": "granite",
+			"group": "uneven"
 		},
 		{
 			"id": "granite_uneven_curve",
@@ -16552,7 +16730,8 @@
 					}
 				}
 			],
-			"subcategory": "granite"
+			"subcategory": "granite",
+			"group": "uneven"
 		},
 		{
 			"id": "mossy_avenue_long",
@@ -16576,7 +16755,8 @@
 					}
 				}
 			],
-			"subcategory": "mossy"
+			"subcategory": "mossy",
+			"group": "avenue"
 		},
 		{
 			"id": "mossy_avenue_short",
@@ -16600,7 +16780,8 @@
 					}
 				}
 			],
-			"subcategory": "mossy"
+			"subcategory": "mossy",
+			"group": "avenue"
 		},
 		{
 			"id": "mossy_bridge_end_flat_a",
@@ -16642,7 +16823,8 @@
 					}
 				}
 			],
-			"subcategory": "mossy"
+			"subcategory": "mossy",
+			"group": "bridge"
 		},
 		{
 			"id": "mossy_bridge_end_flat_b",
@@ -16690,7 +16872,8 @@
 					}
 				}
 			],
-			"subcategory": "mossy"
+			"subcategory": "mossy",
+			"group": "bridge"
 		},
 		{
 			"id": "mossy_bridge_end_up",
@@ -16730,7 +16913,8 @@
 					}
 				}
 			],
-			"subcategory": "mossy"
+			"subcategory": "mossy",
+			"group": "bridge"
 		},
 		{
 			"id": "mossy_bridge_mid_long_a",
@@ -16762,7 +16946,8 @@
 					}
 				}
 			],
-			"subcategory": "mossy"
+			"subcategory": "mossy",
+			"group": "bridge"
 		},
 		{
 			"id": "mossy_bridge_mid_long_b",
@@ -16804,7 +16989,8 @@
 					}
 				}
 			],
-			"subcategory": "mossy"
+			"subcategory": "mossy",
+			"group": "bridge"
 		},
 		{
 			"id": "mossy_bridge_mid_small",
@@ -16832,7 +17018,8 @@
 					}
 				}
 			],
-			"subcategory": "mossy"
+			"subcategory": "mossy",
+			"group": "bridge"
 		},
 		{
 			"id": "mossy_bridge_road",
@@ -16876,7 +17063,8 @@
 					}
 				}
 			],
-			"subcategory": "mossy"
+			"subcategory": "mossy",
+			"group": "bridge"
 		},
 		{
 			"id": "mossy_bridge_water",
@@ -16920,7 +17108,8 @@
 					}
 				}
 			],
-			"subcategory": "mossy"
+			"subcategory": "mossy",
+			"group": "bridge"
 		},
 		{
 			"id": "mossy_curve_large",
@@ -16944,7 +17133,8 @@
 					}
 				}
 			],
-			"subcategory": "mossy"
+			"subcategory": "mossy",
+			"group": "curve"
 		},
 		{
 			"id": "mossy_curve_small",
@@ -16968,7 +17158,8 @@
 					}
 				}
 			],
-			"subcategory": "mossy"
+			"subcategory": "mossy",
+			"group": "curve"
 		},
 		{
 			"id": "mossy_diagonal",
@@ -17058,7 +17249,8 @@
 					}
 				}
 			],
-			"subcategory": "mossy"
+			"subcategory": "mossy",
+			"group": "straight"
 		},
 		{
 			"id": "mossy_straight_short",
@@ -17082,7 +17274,8 @@
 					}
 				}
 			],
-			"subcategory": "mossy"
+			"subcategory": "mossy",
+			"group": "straight"
 		},
 		{
 			"id": "muddy_avenue_long",
@@ -17106,7 +17299,8 @@
 					}
 				}
 			],
-			"subcategory": "muddy"
+			"subcategory": "muddy",
+			"group": "avenue"
 		},
 		{
 			"id": "muddy_avenue_short",
@@ -17130,7 +17324,8 @@
 					}
 				}
 			],
-			"subcategory": "muddy"
+			"subcategory": "muddy",
+			"group": "avenue"
 		},
 		{
 			"id": "muddy_bridge_end_flat_a",
@@ -17176,7 +17371,8 @@
 					}
 				}
 			],
-			"subcategory": "muddy"
+			"subcategory": "muddy",
+			"group": "bridge"
 		},
 		{
 			"id": "muddy_bridge_end_flat_b",
@@ -17228,7 +17424,8 @@
 					}
 				}
 			],
-			"subcategory": "muddy"
+			"subcategory": "muddy",
+			"group": "bridge"
 		},
 		{
 			"id": "muddy_bridge_end_up",
@@ -17266,7 +17463,8 @@
 					}
 				}
 			],
-			"subcategory": "muddy"
+			"subcategory": "muddy",
+			"group": "bridge"
 		},
 		{
 			"id": "muddy_bridge_mid_long_a",
@@ -17298,7 +17496,8 @@
 					}
 				}
 			],
-			"subcategory": "muddy"
+			"subcategory": "muddy",
+			"group": "bridge"
 		},
 		{
 			"id": "muddy_bridge_mid_long_b",
@@ -17336,7 +17535,8 @@
 					}
 				}
 			],
-			"subcategory": "muddy"
+			"subcategory": "muddy",
+			"group": "bridge"
 		},
 		{
 			"id": "muddy_bridge_mid_small",
@@ -17364,7 +17564,8 @@
 					}
 				}
 			],
-			"subcategory": "muddy"
+			"subcategory": "muddy",
+			"group": "bridge"
 		},
 		{
 			"id": "muddy_bridge_road",
@@ -17408,7 +17609,8 @@
 					}
 				}
 			],
-			"subcategory": "muddy"
+			"subcategory": "muddy",
+			"group": "bridge"
 		},
 		{
 			"id": "muddy_bridge_water",
@@ -17450,7 +17652,8 @@
 					}
 				}
 			],
-			"subcategory": "muddy"
+			"subcategory": "muddy",
+			"group": "bridge"
 		},
 		{
 			"id": "muddy_curve_a",
@@ -17474,7 +17677,8 @@
 					}
 				}
 			],
-			"subcategory": "muddy"
+			"subcategory": "muddy",
+			"group": "curve"
 		},
 		{
 			"id": "muddy_curve_b",
@@ -17498,7 +17702,8 @@
 					}
 				}
 			],
-			"subcategory": "muddy"
+			"subcategory": "muddy",
+			"group": "curve"
 		},
 		{
 			"id": "muddy_curve_large",
@@ -17522,7 +17727,8 @@
 					}
 				}
 			],
-			"subcategory": "muddy"
+			"subcategory": "muddy",
+			"group": "curve"
 		},
 		{
 			"id": "muddy_curve_small",
@@ -17546,7 +17752,8 @@
 					}
 				}
 			],
-			"subcategory": "muddy"
+			"subcategory": "muddy",
+			"group": "curve"
 		},
 		{
 			"id": "muddy_diagonal",
@@ -17722,7 +17929,8 @@
 					}
 				}
 			],
-			"subcategory": "muddy"
+			"subcategory": "muddy",
+			"group": "straight"
 		},
 		{
 			"id": "muddy_straight_short",
@@ -17746,7 +17954,8 @@
 					}
 				}
 			],
-			"subcategory": "muddy"
+			"subcategory": "muddy",
+			"group": "straight"
 		},
 		{
 			"id": "muddy_uneven",
@@ -17778,7 +17987,8 @@
 					}
 				}
 			],
-			"subcategory": "muddy"
+			"subcategory": "muddy",
+			"group": "uneven"
 		},
 		{
 			"id": "muddy_uneven_curve",
@@ -17810,7 +18020,8 @@
 					}
 				}
 			],
-			"subcategory": "muddy"
+			"subcategory": "muddy",
+			"group": "uneven"
 		},
 		{
 			"id": "old_english_narrow_bricks",
@@ -17832,7 +18043,8 @@
 					}
 				}
 			],
-			"subcategory": "old_english"
+			"subcategory": "old_english",
+			"group": "narrow"
 		},
 		{
 			"id": "old_english_narrow_long",
@@ -17860,7 +18072,8 @@
 					}
 				}
 			],
-			"subcategory": "old_english"
+			"subcategory": "old_english",
+			"group": "narrow"
 		},
 		{
 			"id": "old_english_narrow_long1",
@@ -17888,7 +18101,8 @@
 					}
 				}
 			],
-			"subcategory": "old_english"
+			"subcategory": "old_english",
+			"group": "narrow"
 		},
 		{
 			"id": "old_english_narrow_long2",
@@ -17922,7 +18136,8 @@
 					}
 				}
 			],
-			"subcategory": "old_english"
+			"subcategory": "old_english",
+			"group": "narrow"
 		},
 		{
 			"id": "old_english_wide_bricks",
@@ -17944,7 +18159,8 @@
 					}
 				}
 			],
-			"subcategory": "old_english"
+			"subcategory": "old_english",
+			"group": "wide"
 		},
 		{
 			"id": "old_english_wide_cross",
@@ -17972,7 +18188,8 @@
 					}
 				}
 			],
-			"subcategory": "old_english"
+			"subcategory": "old_english",
+			"group": "wide"
 		},
 		{
 			"id": "old_english_wide_cross1",
@@ -17998,7 +18215,8 @@
 					}
 				}
 			],
-			"subcategory": "old_english"
+			"subcategory": "old_english",
+			"group": "wide"
 		},
 		{
 			"id": "old_english_wide_cross2",
@@ -18026,7 +18244,8 @@
 					}
 				}
 			],
-			"subcategory": "old_english"
+			"subcategory": "old_english",
+			"group": "wide"
 		},
 		{
 			"id": "old_english_wide_long",
@@ -18054,7 +18273,8 @@
 					}
 				}
 			],
-			"subcategory": "old_english"
+			"subcategory": "old_english",
+			"group": "wide"
 		},
 		{
 			"id": "old_english_wide_long1",
@@ -18082,7 +18302,8 @@
 					}
 				}
 			],
-			"subcategory": "old_english"
+			"subcategory": "old_english",
+			"group": "wide"
 		},
 		{
 			"id": "old_english_wide_long2",
@@ -18116,7 +18337,8 @@
 					}
 				}
 			],
-			"subcategory": "old_english"
+			"subcategory": "old_english",
+			"group": "wide"
 		},
 		{
 			"id": "old_english_wide_t",
@@ -18144,7 +18366,8 @@
 					}
 				}
 			],
-			"subcategory": "old_english"
+			"subcategory": "old_english",
+			"group": "wide"
 		},
 		{
 			"id": "old_english_wide_t1",
@@ -18170,7 +18393,8 @@
 					}
 				}
 			],
-			"subcategory": "old_english"
+			"subcategory": "old_english",
+			"group": "wide"
 		},
 		{
 			"id": "old_english_wide_t2",
@@ -18200,7 +18424,8 @@
 					}
 				}
 			],
-			"subcategory": "old_english"
+			"subcategory": "old_english",
+			"group": "wide"
 		},
 		{
 			"id": "paths_avenue_long",
@@ -18224,7 +18449,8 @@
 					}
 				}
 			],
-			"subcategory": "paths"
+			"subcategory": "paths",
+			"group": "avenue"
 		},
 		{
 			"id": "paths_avenue_short",
@@ -18248,7 +18474,8 @@
 					}
 				}
 			],
-			"subcategory": "paths"
+			"subcategory": "paths",
+			"group": "avenue"
 		},
 		{
 			"id": "paths_bridge_end_flat_a",
@@ -18306,7 +18533,8 @@
 					}
 				}
 			],
-			"subcategory": "paths"
+			"subcategory": "paths",
+			"group": "bridge"
 		},
 		{
 			"id": "paths_bridge_end_flat_b",
@@ -18372,7 +18600,8 @@
 					}
 				}
 			],
-			"subcategory": "paths"
+			"subcategory": "paths",
+			"group": "bridge"
 		},
 		{
 			"id": "paths_bridge_end_up",
@@ -18426,7 +18655,8 @@
 					}
 				}
 			],
-			"subcategory": "paths"
+			"subcategory": "paths",
+			"group": "bridge"
 		},
 		{
 			"id": "paths_bridge_mid_long_a",
@@ -18460,7 +18690,8 @@
 					}
 				}
 			],
-			"subcategory": "paths"
+			"subcategory": "paths",
+			"group": "bridge"
 		},
 		{
 			"id": "paths_bridge_mid_long_b",
@@ -18500,7 +18731,8 @@
 					}
 				}
 			],
-			"subcategory": "paths"
+			"subcategory": "paths",
+			"group": "bridge"
 		},
 		{
 			"id": "paths_bridge_mid_small",
@@ -18530,7 +18762,8 @@
 					}
 				}
 			],
-			"subcategory": "paths"
+			"subcategory": "paths",
+			"group": "bridge"
 		},
 		{
 			"id": "paths_bridge_road",
@@ -18590,7 +18823,8 @@
 					}
 				}
 			],
-			"subcategory": "paths"
+			"subcategory": "paths",
+			"group": "bridge"
 		},
 		{
 			"id": "paths_bridge_water",
@@ -18650,7 +18884,8 @@
 					}
 				}
 			],
-			"subcategory": "paths"
+			"subcategory": "paths",
+			"group": "bridge"
 		},
 		{
 			"id": "paths_cross_a",
@@ -18706,7 +18941,8 @@
 					}
 				}
 			],
-			"subcategory": "paths"
+			"subcategory": "paths",
+			"group": "cross"
 		},
 		{
 			"id": "paths_cross_b",
@@ -18756,7 +18992,8 @@
 					}
 				}
 			],
-			"subcategory": "paths"
+			"subcategory": "paths",
+			"group": "cross"
 		},
 		{
 			"id": "paths_curve_a",
@@ -18780,7 +19017,8 @@
 					}
 				}
 			],
-			"subcategory": "paths"
+			"subcategory": "paths",
+			"group": "curve"
 		},
 		{
 			"id": "paths_curve_b",
@@ -18804,7 +19042,8 @@
 					}
 				}
 			],
-			"subcategory": "paths"
+			"subcategory": "paths",
+			"group": "curve"
 		},
 		{
 			"id": "paths_curve_large",
@@ -18828,7 +19067,8 @@
 					}
 				}
 			],
-			"subcategory": "paths"
+			"subcategory": "paths",
+			"group": "curve"
 		},
 		{
 			"id": "paths_curve_small",
@@ -18852,7 +19092,8 @@
 					}
 				}
 			],
-			"subcategory": "paths"
+			"subcategory": "paths",
+			"group": "curve"
 		},
 		{
 			"id": "paths_diagonal",
@@ -18926,7 +19167,8 @@
 					}
 				}
 			],
-			"subcategory": "paths"
+			"subcategory": "paths",
+			"group": "long"
 		},
 		{
 			"id": "paths_long_b",
@@ -18980,7 +19222,8 @@
 					}
 				}
 			],
-			"subcategory": "paths"
+			"subcategory": "paths",
+			"group": "long"
 		},
 		{
 			"id": "paths_long_c",
@@ -19030,7 +19273,8 @@
 					}
 				}
 			],
-			"subcategory": "paths"
+			"subcategory": "paths",
+			"group": "long"
 		},
 		{
 			"id": "paths_long_d",
@@ -19082,7 +19326,8 @@
 					}
 				}
 			],
-			"subcategory": "paths"
+			"subcategory": "paths",
+			"group": "long"
 		},
 		{
 			"id": "paths_mossy_u_filled",
@@ -19120,7 +19365,8 @@
 					}
 				}
 			],
-			"subcategory": "paths"
+			"subcategory": "paths",
+			"group": "mossy"
 		},
 		{
 			"id": "paths_mossy_u_stairs",
@@ -19158,7 +19404,8 @@
 					}
 				}
 			],
-			"subcategory": "paths"
+			"subcategory": "paths",
+			"group": "mossy"
 		},
 		{
 			"id": "paths_ramp_long",
@@ -19272,7 +19519,8 @@
 					}
 				}
 			],
-			"subcategory": "paths"
+			"subcategory": "paths",
+			"group": "short"
 		},
 		{
 			"id": "paths_short_b",
@@ -19314,7 +19562,8 @@
 					}
 				}
 			],
-			"subcategory": "paths"
+			"subcategory": "paths",
+			"group": "short"
 		},
 		{
 			"id": "paths_short_c",
@@ -19360,7 +19609,8 @@
 					}
 				}
 			],
-			"subcategory": "paths"
+			"subcategory": "paths",
+			"group": "short"
 		},
 		{
 			"id": "paths_short_d",
@@ -19404,7 +19654,8 @@
 					}
 				}
 			],
-			"subcategory": "paths"
+			"subcategory": "paths",
+			"group": "short"
 		},
 		{
 			"id": "paths_split",
@@ -19504,7 +19755,8 @@
 					}
 				}
 			],
-			"subcategory": "paths"
+			"subcategory": "paths",
+			"group": "stairs"
 		},
 		{
 			"id": "paths_stairs_short",
@@ -19530,7 +19782,8 @@
 					}
 				}
 			],
-			"subcategory": "paths"
+			"subcategory": "paths",
+			"group": "stairs"
 		},
 		{
 			"id": "paths_straight_long",
@@ -19554,7 +19807,8 @@
 					}
 				}
 			],
-			"subcategory": "paths"
+			"subcategory": "paths",
+			"group": "straight"
 		},
 		{
 			"id": "paths_straight_short",
@@ -19578,7 +19832,8 @@
 					}
 				}
 			],
-			"subcategory": "paths"
+			"subcategory": "paths",
+			"group": "straight"
 		},
 		{
 			"id": "paths_uneven",
@@ -19608,7 +19863,8 @@
 					}
 				}
 			],
-			"subcategory": "paths"
+			"subcategory": "paths",
+			"group": "uneven"
 		},
 		{
 			"id": "paths_uneven_curve",
@@ -19638,7 +19894,8 @@
 					}
 				}
 			],
-			"subcategory": "paths"
+			"subcategory": "paths",
+			"group": "uneven"
 		},
 		{
 			"id": "smooth_avenue_long",
@@ -19664,7 +19921,8 @@
 					}
 				}
 			],
-			"subcategory": "smooth"
+			"subcategory": "smooth",
+			"group": "avenue"
 		},
 		{
 			"id": "smooth_avenue_short",
@@ -19688,7 +19946,8 @@
 					}
 				}
 			],
-			"subcategory": "smooth"
+			"subcategory": "smooth",
+			"group": "avenue"
 		},
 		{
 			"id": "smooth_bridge_end_flat_a",
@@ -19732,7 +19991,8 @@
 					}
 				}
 			],
-			"subcategory": "smooth"
+			"subcategory": "smooth",
+			"group": "bridge"
 		},
 		{
 			"id": "smooth_bridge_end_flat_b",
@@ -19784,7 +20044,8 @@
 					}
 				}
 			],
-			"subcategory": "smooth"
+			"subcategory": "smooth",
+			"group": "bridge"
 		},
 		{
 			"id": "smooth_bridge_end_up",
@@ -19828,7 +20089,8 @@
 					}
 				}
 			],
-			"subcategory": "smooth"
+			"subcategory": "smooth",
+			"group": "bridge"
 		},
 		{
 			"id": "smooth_bridge_mid_long_a",
@@ -19862,7 +20124,8 @@
 					}
 				}
 			],
-			"subcategory": "smooth"
+			"subcategory": "smooth",
+			"group": "bridge"
 		},
 		{
 			"id": "smooth_bridge_mid_long_b",
@@ -19902,7 +20165,8 @@
 					}
 				}
 			],
-			"subcategory": "smooth"
+			"subcategory": "smooth",
+			"group": "bridge"
 		},
 		{
 			"id": "smooth_bridge_mid_small",
@@ -19932,7 +20196,8 @@
 					}
 				}
 			],
-			"subcategory": "smooth"
+			"subcategory": "smooth",
+			"group": "bridge"
 		},
 		{
 			"id": "smooth_bridge_road",
@@ -19982,7 +20247,8 @@
 					}
 				}
 			],
-			"subcategory": "smooth"
+			"subcategory": "smooth",
+			"group": "bridge"
 		},
 		{
 			"id": "smooth_bridge_water",
@@ -20032,7 +20298,8 @@
 					}
 				}
 			],
-			"subcategory": "smooth"
+			"subcategory": "smooth",
+			"group": "bridge"
 		},
 		{
 			"id": "smooth_cross",
@@ -20080,7 +20347,8 @@
 					}
 				}
 			],
-			"subcategory": "smooth"
+			"subcategory": "smooth",
+			"group": "curve"
 		},
 		{
 			"id": "smooth_curve_b",
@@ -20106,7 +20374,8 @@
 					}
 				}
 			],
-			"subcategory": "smooth"
+			"subcategory": "smooth",
+			"group": "curve"
 		},
 		{
 			"id": "smooth_curve_large",
@@ -20132,7 +20401,8 @@
 					}
 				}
 			],
-			"subcategory": "smooth"
+			"subcategory": "smooth",
+			"group": "curve"
 		},
 		{
 			"id": "smooth_curve_small",
@@ -20158,7 +20428,8 @@
 					}
 				}
 			],
-			"subcategory": "smooth"
+			"subcategory": "smooth",
+			"group": "curve"
 		},
 		{
 			"id": "smooth_diagonal",
@@ -20356,7 +20627,8 @@
 					}
 				}
 			],
-			"subcategory": "smooth"
+			"subcategory": "smooth",
+			"group": "straight"
 		},
 		{
 			"id": "smooth_straight_short",
@@ -20382,7 +20654,8 @@
 					}
 				}
 			],
-			"subcategory": "smooth"
+			"subcategory": "smooth",
+			"group": "straight"
 		},
 		{
 			"id": "smooth_tee",
@@ -20446,7 +20719,8 @@
 					}
 				}
 			],
-			"subcategory": "smooth"
+			"subcategory": "smooth",
+			"group": "uneven"
 		},
 		{
 			"id": "smooth_uneven_curve",
@@ -20482,7 +20756,8 @@
 					}
 				}
 			],
-			"subcategory": "smooth"
+			"subcategory": "smooth",
+			"group": "uneven"
 		},
 		{
 			"id": "underground_corner_large",
@@ -20512,7 +20787,8 @@
 					}
 				}
 			],
-			"subcategory": "underground"
+			"subcategory": "underground",
+			"group": "corner"
 		},
 		{
 			"id": "underground_corner_small",
@@ -20542,7 +20818,8 @@
 					}
 				}
 			],
-			"subcategory": "underground"
+			"subcategory": "underground",
+			"group": "corner"
 		},
 		{
 			"id": "underground_cross",
@@ -20606,7 +20883,8 @@
 					}
 				}
 			],
-			"subcategory": "underground"
+			"subcategory": "underground",
+			"group": "down"
 		},
 		{
 			"id": "underground_down_short",
@@ -20638,7 +20916,8 @@
 					}
 				}
 			],
-			"subcategory": "underground"
+			"subcategory": "underground",
+			"group": "down"
 		},
 		{
 			"id": "underground_straight",
@@ -20670,7 +20949,8 @@
 					}
 				}
 			],
-			"subcategory": "underground"
+			"subcategory": "underground",
+			"group": "straight"
 		},
 		{
 			"id": "underground_straight_long",
@@ -20702,7 +20982,8 @@
 					}
 				}
 			],
-			"subcategory": "underground"
+			"subcategory": "underground",
+			"group": "straight"
 		},
 		{
 			"id": "underground_straight_stairs",
@@ -20736,7 +21017,8 @@
 					}
 				}
 			],
-			"subcategory": "underground"
+			"subcategory": "underground",
+			"group": "straight"
 		},
 		{
 			"id": "underground_tee",
@@ -20806,7 +21088,8 @@
 					}
 				}
 			],
-			"subcategory": "trees"
+			"subcategory": "trees",
+			"group": "birch_gold"
 		},
 		{
 			"id": "trees_birch_gold_large",
@@ -20840,7 +21123,8 @@
 					}
 				}
 			],
-			"subcategory": "trees"
+			"subcategory": "trees",
+			"group": "birch_gold"
 		},
 		{
 			"id": "trees_birch_gold_medium",
@@ -20876,7 +21160,8 @@
 					}
 				}
 			],
-			"subcategory": "trees"
+			"subcategory": "trees",
+			"group": "birch_gold"
 		},
 		{
 			"id": "trees_birch_gold_small",
@@ -20910,7 +21195,8 @@
 					}
 				}
 			],
-			"subcategory": "trees"
+			"subcategory": "trees",
+			"group": "birch_gold"
 		},
 		{
 			"id": "trees_birch_green_extra_large",
@@ -20946,7 +21232,8 @@
 					}
 				}
 			],
-			"subcategory": "trees"
+			"subcategory": "trees",
+			"group": "birch_green"
 		},
 		{
 			"id": "trees_birch_green_extra_small",
@@ -20980,7 +21267,8 @@
 					}
 				}
 			],
-			"subcategory": "trees"
+			"subcategory": "trees",
+			"group": "birch_green"
 		},
 		{
 			"id": "trees_birch_green_large",
@@ -21012,7 +21300,8 @@
 					}
 				}
 			],
-			"subcategory": "trees"
+			"subcategory": "trees",
+			"group": "birch_green"
 		},
 		{
 			"id": "trees_birch_green_medium",
@@ -21046,7 +21335,8 @@
 					}
 				}
 			],
-			"subcategory": "trees"
+			"subcategory": "trees",
+			"group": "birch_green"
 		},
 		{
 			"id": "trees_birch_green_medium_a",
@@ -21078,7 +21368,8 @@
 					}
 				}
 			],
-			"subcategory": "trees"
+			"subcategory": "trees",
+			"group": "birch_green"
 		},
 		{
 			"id": "trees_birch_green_small",
@@ -21110,7 +21401,8 @@
 					}
 				}
 			],
-			"subcategory": "trees"
+			"subcategory": "trees",
+			"group": "birch_green"
 		},
 		{
 			"id": "trees_birch_green_small_a",
@@ -21140,7 +21432,8 @@
 					}
 				}
 			],
-			"subcategory": "trees"
+			"subcategory": "trees",
+			"group": "birch_green"
 		},
 		{
 			"id": "trees_birch_green_smaller",
@@ -21172,7 +21465,8 @@
 					}
 				}
 			],
-			"subcategory": "trees"
+			"subcategory": "trees",
+			"group": "birch_green"
 		},
 		{
 			"id": "trees_birch_pink_extra_large",
@@ -21208,7 +21502,8 @@
 					}
 				}
 			],
-			"subcategory": "trees"
+			"subcategory": "trees",
+			"group": "birch_pink"
 		},
 		{
 			"id": "trees_birch_pink_large",
@@ -21240,7 +21535,8 @@
 					}
 				}
 			],
-			"subcategory": "trees"
+			"subcategory": "trees",
+			"group": "birch_pink"
 		},
 		{
 			"id": "trees_birch_pink_medium",
@@ -21274,7 +21570,8 @@
 					}
 				}
 			],
-			"subcategory": "trees"
+			"subcategory": "trees",
+			"group": "birch_pink"
 		},
 		{
 			"id": "trees_birch_pink_small",
@@ -21306,7 +21603,8 @@
 					}
 				}
 			],
-			"subcategory": "trees"
+			"subcategory": "trees",
+			"group": "birch_pink"
 		},
 		{
 			"id": "trees_dark_oak_pink_extra_large",
@@ -21340,7 +21638,8 @@
 					}
 				}
 			],
-			"subcategory": "trees"
+			"subcategory": "trees",
+			"group": "dark_oak_pink"
 		},
 		{
 			"id": "trees_dark_oak_pink_large",
@@ -21370,7 +21669,8 @@
 					}
 				}
 			],
-			"subcategory": "trees"
+			"subcategory": "trees",
+			"group": "dark_oak_pink"
 		},
 		{
 			"id": "trees_dark_oak_pink_medium",
@@ -21402,7 +21702,8 @@
 					}
 				}
 			],
-			"subcategory": "trees"
+			"subcategory": "trees",
+			"group": "dark_oak_pink"
 		},
 		{
 			"id": "trees_dark_oak_pink_small",
@@ -21432,7 +21733,8 @@
 					}
 				}
 			],
-			"subcategory": "trees"
+			"subcategory": "trees",
+			"group": "dark_oak_pink"
 		},
 		{
 			"id": "trees_oak_extra_large",
@@ -21468,7 +21770,8 @@
 					}
 				}
 			],
-			"subcategory": "trees"
+			"subcategory": "trees",
+			"group": "oak"
 		},
 		{
 			"id": "trees_oak_extra_small",
@@ -21504,7 +21807,8 @@
 					}
 				}
 			],
-			"subcategory": "trees"
+			"subcategory": "trees",
+			"group": "oak"
 		},
 		{
 			"id": "trees_oak_large",
@@ -21536,7 +21840,8 @@
 					}
 				}
 			],
-			"subcategory": "trees"
+			"subcategory": "trees",
+			"group": "oak"
 		},
 		{
 			"id": "trees_oak_medium",
@@ -21570,7 +21875,8 @@
 					}
 				}
 			],
-			"subcategory": "trees"
+			"subcategory": "trees",
+			"group": "oak"
 		},
 		{
 			"id": "trees_oak_small",
@@ -21602,7 +21908,8 @@
 					}
 				}
 			],
-			"subcategory": "trees"
+			"subcategory": "trees",
+			"group": "oak"
 		},
 		{
 			"id": "trees_oak_smaller",
@@ -21634,7 +21941,8 @@
 					}
 				}
 			],
-			"subcategory": "trees"
+			"subcategory": "trees",
+			"group": "oak"
 		},
 		{
 			"id": "defence_cont_gate",
@@ -21674,7 +21982,8 @@
 					}
 				}
 			],
-			"subcategory": "defence"
+			"subcategory": "defence",
+			"group": "cont"
 		},
 		{
 			"id": "defence_cont_spruce",
@@ -21706,7 +22015,8 @@
 					}
 				}
 			],
-			"subcategory": "defence"
+			"subcategory": "defence",
+			"group": "cont"
 		},
 		{
 			"id": "defence_crumbeling_gate",
@@ -21760,7 +22070,8 @@
 					}
 				}
 			],
-			"subcategory": "defence"
+			"subcategory": "defence",
+			"group": "crumbling"
 		},
 		{
 			"id": "defence_crumbling",
@@ -21800,7 +22111,8 @@
 					}
 				}
 			],
-			"subcategory": "defence"
+			"subcategory": "defence",
+			"group": "crumbling"
 		},
 		{
 			"id": "defence_crumbling_bow",
@@ -21838,7 +22150,8 @@
 					}
 				}
 			],
-			"subcategory": "defence"
+			"subcategory": "defence",
+			"group": "crumbling"
 		},
 		{
 			"id": "defence_crumbling_curve",
@@ -21880,7 +22193,8 @@
 					}
 				}
 			],
-			"subcategory": "defence"
+			"subcategory": "defence",
+			"group": "crumbling"
 		},
 		{
 			"id": "defence_cute_gate",
@@ -21920,7 +22234,8 @@
 					}
 				}
 			],
-			"subcategory": "defence"
+			"subcategory": "defence",
+			"group": "cute"
 		},
 		{
 			"id": "defence_cute_long",
@@ -21956,7 +22271,8 @@
 					}
 				}
 			],
-			"subcategory": "defence"
+			"subcategory": "defence",
+			"group": "cute"
 		},
 		{
 			"id": "defence_cute_short",
@@ -21992,7 +22308,8 @@
 					}
 				}
 			],
-			"subcategory": "defence"
+			"subcategory": "defence",
+			"group": "cute"
 		},
 		{
 			"id": "defence_cyan_gate",
@@ -22038,7 +22355,8 @@
 					}
 				}
 			],
-			"subcategory": "defence"
+			"subcategory": "defence",
+			"group": "cyan"
 		},
 		{
 			"id": "defence_cyan_roof",
@@ -22082,7 +22400,8 @@
 					}
 				}
 			],
-			"subcategory": "defence"
+			"subcategory": "defence",
+			"group": "cyan"
 		},
 		{
 			"id": "defence_eroded_gate",
@@ -22120,7 +22439,8 @@
 					}
 				}
 			],
-			"subcategory": "defence"
+			"subcategory": "defence",
+			"group": "eroded"
 		},
 		{
 			"id": "defence_eroded_wall",
@@ -22154,7 +22474,8 @@
 					}
 				}
 			],
-			"subcategory": "defence"
+			"subcategory": "defence",
+			"group": "eroded"
 		},
 		{
 			"id": "defence_leaf_gate",
@@ -22182,7 +22503,8 @@
 					}
 				}
 			],
-			"subcategory": "defence"
+			"subcategory": "defence",
+			"group": "leaf"
 		},
 		{
 			"id": "defence_leaf_wall",
@@ -22208,7 +22530,8 @@
 					}
 				}
 			],
-			"subcategory": "defence"
+			"subcategory": "defence",
+			"group": "leaf"
 		},
 		{
 			"id": "defence_mix_rundown",
@@ -22280,7 +22603,8 @@
 					}
 				}
 			],
-			"subcategory": "defence"
+			"subcategory": "defence",
+			"group": "run_down"
 		},
 		{
 			"id": "defence_run_down_short",
@@ -22314,7 +22638,8 @@
 					}
 				}
 			],
-			"subcategory": "defence"
+			"subcategory": "defence",
+			"group": "run_down"
 		},
 		{
 			"id": "defence_sandstone",
@@ -22348,7 +22673,8 @@
 					}
 				}
 			],
-			"subcategory": "defence"
+			"subcategory": "defence",
+			"group": "sandstone"
 		},
 		{
 			"id": "defence_sandstone_gate",
@@ -22384,7 +22710,8 @@
 					}
 				}
 			],
-			"subcategory": "defence"
+			"subcategory": "defence",
+			"group": "sandstone"
 		},
 		{
 			"id": "defence_sandstone_tall",
@@ -22432,7 +22759,8 @@
 					}
 				}
 			],
-			"subcategory": "defence"
+			"subcategory": "defence",
+			"group": "sandstone"
 		},
 		{
 			"id": "defence_sandstone_tall_gate",
@@ -22502,7 +22830,8 @@
 					}
 				}
 			],
-			"subcategory": "defence"
+			"subcategory": "defence",
+			"group": "sandstone"
 		},
 		{
 			"id": "defence_stone_fence",
@@ -22534,7 +22863,8 @@
 					}
 				}
 			],
-			"subcategory": "defence"
+			"subcategory": "defence",
+			"group": "stone"
 		},
 		{
 			"id": "defence_stone_gate",
@@ -22570,7 +22900,8 @@
 					}
 				}
 			],
-			"subcategory": "defence"
+			"subcategory": "defence",
+			"group": "stone"
 		},
 		{
 			"id": "retaining_andesite",
@@ -22632,7 +22963,8 @@
 					}
 				}
 			],
-			"subcategory": "retaining"
+			"subcategory": "retaining",
+			"group": "andesite"
 		},
 		{
 			"id": "retaining_andesite_mid",
@@ -22660,7 +22992,8 @@
 					}
 				}
 			],
-			"subcategory": "retaining"
+			"subcategory": "retaining",
+			"group": "andesite"
 		},
 		{
 			"id": "retaining_deepslate",
@@ -22702,7 +23035,8 @@
 					}
 				}
 			],
-			"subcategory": "retaining"
+			"subcategory": "retaining",
+			"group": "deepslate"
 		},
 		{
 			"id": "retaining_deepslate_lime",
@@ -22738,7 +23072,8 @@
 					}
 				}
 			],
-			"subcategory": "retaining"
+			"subcategory": "retaining",
+			"group": "deepslate"
 		},
 		{
 			"id": "retaining_deepslate_mid",
@@ -22764,7 +23099,8 @@
 					}
 				}
 			],
-			"subcategory": "retaining"
+			"subcategory": "retaining",
+			"group": "deepslate"
 		},
 		{
 			"id": "retaining_deepslate_old",
@@ -22820,7 +23156,8 @@
 					}
 				}
 			],
-			"subcategory": "retaining"
+			"subcategory": "retaining",
+			"group": "deepslate"
 		},
 		{
 			"id": "retaining_deepslate_purple",
@@ -22856,7 +23193,8 @@
 					}
 				}
 			],
-			"subcategory": "retaining"
+			"subcategory": "retaining",
+			"group": "deepslate"
 		},
 		{
 			"id": "retaining_deepslate_red",
@@ -22892,7 +23230,8 @@
 					}
 				}
 			],
-			"subcategory": "retaining"
+			"subcategory": "retaining",
+			"group": "deepslate"
 		},
 		{
 			"id": "retaining_oak_stone_bushes",
@@ -22950,7 +23289,8 @@
 					}
 				}
 			],
-			"subcategory": "retaining"
+			"subcategory": "retaining",
+			"group": "oak"
 		},
 		{
 			"id": "retaining_oak_stone_clutter",
@@ -23014,7 +23354,8 @@
 					}
 				}
 			],
-			"subcategory": "retaining"
+			"subcategory": "retaining",
+			"group": "oak"
 		},
 		{
 			"id": "retaining_oak_stone_plain",
@@ -23068,7 +23409,8 @@
 					}
 				}
 			],
-			"subcategory": "retaining"
+			"subcategory": "retaining",
+			"group": "oak"
 		},
 		{
 			"id": "retaining_spruce",
@@ -23106,7 +23448,8 @@
 					}
 				}
 			],
-			"subcategory": "retaining"
+			"subcategory": "retaining",
+			"group": "spruce"
 		},
 		{
 			"id": "retaining_spruce_stairs",
@@ -23158,7 +23501,8 @@
 					}
 				}
 			],
-			"subcategory": "retaining"
+			"subcategory": "retaining",
+			"group": "spruce"
 		},
 		{
 			"id": "retaining_stone_brick",

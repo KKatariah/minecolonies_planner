@@ -252,7 +252,7 @@ test("material-icons.json maps ids to existing image files", () => {
 });
 
 // Only the hand-sourced styles came with photos; the rest show their render.
-test("preview images are all named <name>_front.jpg", () => {
+test("preview images are all named <name>_front.jpg or <name>_back.jpg", () => {
 	for (const styleId of ["caledonia", "medievalspruce"]) {
 		assert.ok(fs.existsSync(path.join(REPO_ROOT, "images", styleId)), `images/${styleId}/ missing`);
 	}
@@ -262,7 +262,7 @@ test("preview images are all named <name>_front.jpg", () => {
 		if (!fs.existsSync(dir)) continue;
 		const files = fs.readdirSync(dir).filter((f) => !f.startsWith("."));
 		assert.ok(files.length > 0);
-		for (const f of files) assert.match(f, /^[a-z0-9_]+_front\.jpg$/, `images/${styleId}/${f}`);
+		for (const f of files) assert.match(f, /^[a-z0-9_]+_(front|back)\.jpg$/, `images/${styleId}/${f}`);
 	}
 });
 
@@ -362,4 +362,20 @@ test("rooftop data packs to a palette and expands back to the same grid", () => 
 	// Files in the old one-object-per-cell form still load.
 	const legacy = { size_x: 3, size_z: 2, grid };
 	assert.equal(expandRooftopData(legacy), legacy);
+});
+
+test("isometric renders point at real shapes and have both views", () => {
+	const manifest = readJson("iso-renders/manifest.json");
+	const shapeIdsByFile = new Map(styles.map(({ file, data }) => [file, new Set(data.shapes.map((s) => s.id))]));
+	const problems = [];
+	for (const [key, base] of Object.entries(manifest)) {
+		const [styleFile, shapeId] = key.split("::");
+		if (!shapeIdsByFile.get(styleFile)?.has(shapeId)) problems.push(`${key}: no such shape`);
+		for (const view of ["front", "back"]) {
+			const file = `${base}_${view}.webp`;
+			if (!exists(file)) problems.push(`${file}: missing`);
+			else if (fs.readFileSync(path.join(REPO_ROOT, file)).subarray(8, 12).toString() !== "WEBP") problems.push(`${file}: not a WebP`);
+		}
+	}
+	assert.deepEqual(problems, []);
 });

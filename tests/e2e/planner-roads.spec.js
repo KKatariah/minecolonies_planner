@@ -430,6 +430,8 @@ test.describe("path rendering", () => {
 	});
 
 	test("switching theme redraws paths in the new theme's colors", async ({ page }) => {
+		// Flat colors (textured paths look the same in either theme).
+		await page.getByLabel("Show top-down renders").uncheck();
 		await page.evaluate(() => {
 			const cells = [];
 			for (let x = 20; x <= 60; x++) for (let y = 28; y <= 32; y++) cells.push({ x, y });

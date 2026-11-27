@@ -8,6 +8,7 @@ import { activeStyleFile } from "./catalog.js";
 import { rotateFootprintPoint } from "./cell-geometry.js";
 import { cellSize } from "./config.js";
 import { emit } from "./events.js";
+import { getIsoRender, isoRendersLoaded } from "./iso-renders.js";
 
 // "<styleFile>::<shapeId>" -> data file path.
 export let rooftopManifest = {};
@@ -19,6 +20,9 @@ export async function loadRooftopManifest() {
 	} catch {
 		// No manifest (e.g. the generator hasn't been run) just means no renders.
 	}
+	// The top-down pictures come from the 3D renders' list too: announced
+	// once both are in.
+	await isoRendersLoaded;
 	emit("rooftop-manifest-loaded");
 }
 
@@ -66,6 +70,52 @@ export function getRenderedRooftopImage(gridData, dataPath) {
 		);
 	}
 	return renderedImageCache.get(dataPath);
+}
+
+// The grid draws 3D top-down pictures at this many pixels a block (they're
+// made at 16; half keeps big plans light on memory).
+const TOP_PIXELS = 8;
+const topImageCache = new Map(); // picture url -> Promise<HTMLCanvasElement|null>
+
+function loadTopPicture(url) {
+	if (!topImageCache.has(url)) {
+		const request = new Promise((resolve) => {
+			const img = new Image();
+			img.onload = () => {
+				const canvas = document.createElement("canvas");
+				canvas.width = Math.round((img.naturalWidth / 16) * TOP_PIXELS);
+				canvas.height = Math.round((img.naturalHeight / 16) * TOP_PIXELS);
+				const ctx = canvas.getContext("2d");
+				ctx.imageSmoothingQuality = "high";
+				ctx.drawImage(img, 0, 0, canvas.width, canvas.height);
+				resolve(Object.assign(canvas, { size_x: Math.round(img.naturalWidth / 16), size_z: Math.round(img.naturalHeight / 16) }));
+			};
+			img.onerror = () => {
+				topImageCache.delete(url);
+				resolve(null);
+			};
+			img.src = url;
+		});
+		topImageCache.set(url, request);
+	}
+	return topImageCache.get(url);
+}
+
+// A building's top-down picture, unrotated: the 3D render from above
+// (iso-renders/) when it has one, else the flat one drawn from its top-down
+// data. -> canvas with size_x/size_z (its footprint in blocks), or null.
+export async function getTopDownImage(shape, gridData, dataPath) {
+	const url = getIsoRender(shape, "top");
+	const picture = url && (await loadTopPicture(url));
+	if (picture) return picture;
+	if (!gridData) return null;
+	const canvas = await getRenderedRooftopImage(gridData, dataPath);
+	return Object.assign(canvas, { size_x: gridData.size_x, size_z: gridData.size_z });
+}
+
+// Whether a shape has any top-down picture (3D render or top-down data).
+export function hasTopDown(shape) {
+	return Boolean(getIsoRender(shape, "top") || getRooftopDataPath(shape));
 }
 
 // A render's exterior doors, as the planner marks them: the middle of each

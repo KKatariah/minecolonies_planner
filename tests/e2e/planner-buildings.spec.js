@@ -30,7 +30,8 @@ test.describe("shape tray", () => {
 			await planner.openTab(tab);
 			const ids = await page.locator(".shape-option").evaluateAll((els) => els.map((e) => e.dataset.shapeId));
 			const expected = await page.evaluate((t) => __planner.shapes.filter((s) => s.category === t).map((s) => s.id), tab);
-			expect(ids, tab).toEqual(expected);
+			// (Sorted: under "All" the tray groups them by sub-tab.)
+			expect([...ids].sort(), tab).toEqual([...expected].sort());
 			expect(ids.length, tab).toBeGreaterThan(0);
 		}
 	});
@@ -76,17 +77,20 @@ test.describe("shape tray", () => {
 		const option = page.locator(`.shape-option[data-shape-id="${FARMER}"]`);
 		await option.click();
 		await expect(option).toHaveClass(/is-selected/);
-		await expect(page.locator("[data-preview-name]")).toHaveText("Farmer");
+		await expect(page.locator("[data-preview-name]")).toContainText("Farmer");
+		// The style it's from, under the name.
+		await expect(page.locator("[data-preview-style]")).toHaveText("Caledonia");
 		const cost = page.locator("[data-cost-card]");
 		await expect(cost).toBeVisible();
 		await expect(cost.locator(".cost-card__level-button")).toHaveText(["Lvl 1", "Lvl 2", "Lvl 3", "Lvl 4", "Lvl 5"]);
 		await expect(cost.locator(".cost-card__level-button.is-active")).toHaveText("Lvl 1");
-		await expect(cost).toContainText("Total to reach Level 1");
-		await expect(cost).toContainText("Upgrade cost to Level 2");
+		await expect(cost).toContainText("Cost to build Level 1");
+		await expect(cost).not.toContainText("Total");
 
 		await cost.locator(".cost-card__level-button", { hasText: "Lvl 5" }).click();
 		await expect(cost.locator(".cost-card__level-button.is-active")).toHaveText("Lvl 5");
-		await expect(cost).toContainText("Max level reached");
+		await expect(cost).toContainText("Upgrade cost from Level 4 to 5");
+		await expect(cost.locator(".cost-card__section")).toHaveCount(1);
 
 		await option.click();
 		await expect(option).not.toHaveClass(/is-selected/);
@@ -282,7 +286,7 @@ test.describe("selecting and editing", () => {
 	test("clicking a building selects it and previews it; clicking empty grid deselects", async ({ page, planner }) => {
 		await planner.clickCell(15, 15);
 		await expect(page.locator(".placed-square.is-selected")).toHaveCount(1);
-		await expect(page.locator("[data-preview-name]")).toHaveText("Farmer");
+		await expect(page.locator("[data-preview-name]")).toContainText("Farmer");
 		await planner.clickCell(60, 60);
 		await expect(page.locator(".placed-square.is-selected")).toHaveCount(0);
 	});
@@ -633,7 +637,7 @@ test.describe("styles", () => {
 		// Selecting the Caledonia building previews Caledonia data, not the
 		// same-id Medieval Spruce shape (which is 21x23).
 		await planner.clickCell(15, 15);
-		await expect(page.locator("[data-preview-name]")).toHaveText("Farmer");
+		await expect(page.locator("[data-preview-name]")).toContainText("Farmer");
 		const previewed = await page.evaluate(() => {
 			const s = __planner.getPreviewedShape();
 			return { w: s.w, h: s.h };

@@ -4,7 +4,7 @@
 // per-level materials and upgrade costs.
 //
 // Run before generate_rooftop_renders.js, which adds each shape's hut
-// positions to these files:
+// positions to these files (a rerun keeps the ones already there):
 //
 //   python3 scripts/extract_jars.py blueprints /tmp/bp <mods>/*.jar
 //   MINECOLONIES_BLUEPRINTS=/tmp/bp node scripts/generate_style_catalogs.js [style ids...]
@@ -23,6 +23,11 @@ for (const pack of PACKS) {
 	const started = Date.now();
 	const { catalog } = buildCatalog(pack, root);
 	const file = path.join(REPO_ROOT, "styles", `${pack.id}.json`);
+	// Hut positions come from generate_rooftop_renders.js, not the
+	// blueprints' catalog: keep the ones already written.
+	const previous = fs.existsSync(file) ? JSON.parse(fs.readFileSync(file, "utf8")).shapes : [];
+	const huts = new Map(previous.filter((shape) => shape.huts).map((shape) => [shape.id, shape.huts]));
+	for (const shape of catalog.shapes) if (huts.has(shape.id)) shape.huts = huts.get(shape.id);
 	fs.writeFileSync(file, JSON.stringify(catalog, null, "\t") + "\n");
 	const byCategory = {};
 	for (const shape of catalog.shapes) byCategory[shape.category] = (byCategory[shape.category] || 0) + 1;

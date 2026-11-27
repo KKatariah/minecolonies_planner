@@ -210,13 +210,15 @@ export const previewSidebar = create(
 	<div class="preview-card">
 		<div class="preview-card__name" data-preview-name>Select a building</div>
 		<div class="preview-card__view-toggle" data-preview-view-toggle hidden>
-			<button type="button" class="preview-card__view-btn is-active" data-preview-view="front">Front</button>
-			<button type="button" class="preview-card__view-btn" data-preview-view="top">Top-down</button>
+			<button type="button" class="preview-card__view-btn" data-preview-view="photo-front" hidden>Front</button>
+			<button type="button" class="preview-card__view-btn" data-preview-view="photo-back" hidden>Back</button>
+			<button type="button" class="preview-card__view-btn" data-preview-view="front" hidden>Front</button>
+			<button type="button" class="preview-card__view-btn" data-preview-view="back" hidden>Back</button>
+			<button type="button" class="preview-card__view-btn" data-preview-view="top" hidden>Top-down</button>
 		</div>
 		<div class="preview-card__image-wrap">
 			<img class="preview-card__image" data-preview-image alt="Selected building preview" />
 			<canvas class="preview-card__canvas" data-preview-canvas hidden></canvas>
-			<div class="preview-card__topdown-label" data-preview-topdown-label hidden></div>
 			<div class="preview-card__empty" data-preview-empty>
 				Select a building from the tray to see its front view.
 			</div>
@@ -241,7 +243,6 @@ export const previewName = query(previewSidebar, "[data-preview-name]");
 export const previewViewToggle = query(previewSidebar, "[data-preview-view-toggle]");
 export const previewImage = query(previewSidebar, "[data-preview-image]");
 export const previewCanvas = query(previewSidebar, "[data-preview-canvas]");
-export const previewTopDownLabel = query(previewSidebar, "[data-preview-topdown-label]");
 export const previewEmpty = query(previewSidebar, "[data-preview-empty]");
 export const costCard = query(previewSidebar, "[data-cost-card]");
 export const costLevelsEl = query(previewSidebar, "[data-cost-levels]");

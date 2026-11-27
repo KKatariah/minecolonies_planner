@@ -444,11 +444,11 @@ test.describe("preferences", () => {
 			names: page.locator("[data-names-toggle]"),
 			gridLines: page.locator("[data-grid-lines-toggle]"),
 		};
-		await expect(boxes.rooftop).not.toBeChecked();
+		await expect(boxes.rooftop).toBeChecked();
 		await expect(boxes.names).toBeChecked();
 		await expect(boxes.gridLines).toBeChecked();
 
-		await boxes.rooftop.check();
+		await boxes.rooftop.uncheck();
 		await boxes.doors.setChecked(false);
 		await boxes.names.uncheck();
 		await boxes.gridLines.uncheck();
@@ -456,7 +456,7 @@ test.describe("preferences", () => {
 		await expect(page.locator(".grid")).toHaveClass(/hide-grid-lines/);
 
 		await planner.reload();
-		await expect(boxes.rooftop).toBeChecked();
+		await expect(boxes.rooftop).not.toBeChecked();
 		await expect(boxes.doors).not.toBeChecked();
 		await expect(boxes.names).not.toBeChecked();
 		await expect(boxes.gridLines).not.toBeChecked();

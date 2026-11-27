@@ -8,7 +8,9 @@ resolve_material_icons.js) read plain folders, not jars, so run this first:
     python3 scripts/extract_jars.py assets     OUT_DIR minecraft-1.21.1.jar mods/*.jar
 
 `blueprints` copies each jar's blueprints/ tree to OUT_DIR/<namespace>/<pack>/;
-`assets` copies assets/*/{blockstates,models,textures}/ to OUT_DIR/<namespace>/.
+`assets` copies assets/*/{blockstates,models,textures}/ to OUT_DIR/<namespace>/
+(block, item, entity and painting textures: the iso renders draw code-drawn
+blocks, item frames and paintings with the last two).
 Jars without that folder are skipped, so a whole mods folder can be passed.
 
 Some packs (Cyan Ancient City, Sword and Kingdom) name folders in Chinese
@@ -20,7 +22,7 @@ import os
 import sys
 import zipfile
 
-ASSET_KINDS = ("blockstates/", "models/", "textures/block/", "textures/item/")
+ASSET_KINDS = ("blockstates/", "models/", "textures/block/", "textures/item/", "textures/entity/", "textures/painting/")
 
 
 def entry_name(info):

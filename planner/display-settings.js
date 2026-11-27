@@ -22,7 +22,7 @@ export function initDisplaySettings() {
 	// of flat colors.
 	settings.topDownRenders = persistedToggle({
 		key: "minecolonies.rooftopRenders.v1",
-		defaultValue: false,
+		defaultValue: true,
 		checkbox: rooftopToggleCheckbox,
 		applyInitial: false,
 		onChange: () => emit("display-changed", "topDownRenders"),

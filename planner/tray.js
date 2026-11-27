@@ -10,11 +10,13 @@ import {
 	formatSubcategoryLabel,
 	getCategory,
 	getFrontImageCandidates,
+	getGroup,
 	getSubcategory,
 	setActiveStyleFile,
 	shapes,
 } from "./catalog.js";
 import { emit, on } from "./events.js";
+import { getIsoRender, isoRendersLoaded } from "./iso-renders.js";
 import { pathControls, shapeSearchInput, shapeTray, styleSelect, subTabBar, tabBar } from "./layout.js";
 import { pathToolActive, renderPathControls, setPathToolActive } from "./path-tool.js";
 
@@ -154,7 +156,10 @@ function renderSubTabs() {
 	const inTab = shapes.filter((shape) => getCategory(shape) === activeTab);
 	const present = new Set(inTab.map(getSubcategory).filter(Boolean));
 	const known = SUBCATEGORIES[activeTab] || [];
-	const subcategories = [...known.filter((sub) => present.has(sub)), ...[...present].filter((sub) => !known.includes(sub))];
+	// "Misc" always comes last.
+	const subcategories = [...known.filter((sub) => present.has(sub)), ...[...present].filter((sub) => !known.includes(sub))].sort(
+		(a, b) => (a === "misc") - (b === "misc"),
+	);
 	if (subcategories.length <= 1) {
 		subTabBar.replaceChildren();
 		subTabBar.classList.add("is-hidden");
@@ -183,19 +188,53 @@ function setActiveSubcategory(sub) {
 }
 
 // Shows the shape's front photo as its thumbnail, trying each candidate
-// name in turn; with no photo the flat category color and label stay.
+// name in turn, else its front render; with neither the flat category color
+// and label stay.
 function loadThumbnail(img, badge, shape) {
-	const candidates = getFrontImageCandidates(shape);
+	const render = getIsoRender(shape);
+	const candidates = [...getFrontImageCandidates(shape), ...(render ? [render] : [])];
 	let index = 0;
 	const tryNext = () => {
 		if (index < candidates.length) img.src = candidates[index++];
 	};
 	img.onload = () => {
+		img.classList.toggle("is-render", img.src.endsWith(".webp"));
 		img.hidden = false;
 		badge.hidden = true;
 	};
 	img.onerror = tryNext;
 	tryNext();
+}
+
+// The tray's shapes with section labels between groups: in a sub-tab, its
+// groups (Raised and Roofed bridges), with ungrouped shapes last under
+// "Other"; under "All", its sub-tabs. Only when there are two or more
+// sections, and never for a search. -> [shape | { section: label }]
+function inSections(visible) {
+	if (searchQuery) return visible;
+	const keyOf = activeSubcategory === "all" ? getSubcategory : getGroup;
+	const order = [];
+	const members = new Map();
+	for (const shape of visible) {
+		const key = keyOf(shape);
+		if (!members.has(key)) {
+			members.set(key, []);
+			order.push(key);
+		}
+		members.get(key).push(shape);
+	}
+	if (order.length < 2) return visible;
+	// Ungrouped ("" key) and Misc go last.
+	order.sort((a, b) => (a === "" || a === "misc") - (b === "" || b === "misc"));
+	return order.flatMap((key) => [{ section: key ? formatSubcategoryLabel(key) : "Other" }, ...members.get(key)]);
+}
+
+// A thin label slot at the start of a section of the tray.
+function sectionLabel(text) {
+	const label = document.createElement("div");
+	label.className = "shape-tray__section";
+	label.textContent = text;
+	return label;
 }
 
 // A search query looks across every category (that's the point of it),
@@ -213,7 +252,11 @@ export function renderShapeTray() {
 		if (getCategory(shape) !== activeTab) return false;
 		return activeSubcategory === "all" || getSubcategory(shape) === activeSubcategory;
 	});
-	for (const shape of visible) {
+	for (const shape of inSections(visible)) {
+		if (shape.section) {
+			shapeTray.appendChild(sectionLabel(shape.section));
+			continue;
+		}
 		const rotated = shape.id === selectedShapeId && pendingRotated;
 		const { w, h } = rotated ? { w: shape.h, h: shape.w } : shape;
 		const label = escapeHtml(shape.label);
@@ -279,4 +322,7 @@ export function initTray() {
 			updateShapeSelectionClasses();
 		}
 	});
+	// Thumbnails of buildings with no photo use their render, once the list
+	// of renders is in.
+	isoRendersLoaded.then(renderShapeTray);
 }

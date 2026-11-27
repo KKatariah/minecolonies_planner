@@ -129,7 +129,24 @@ export function getSubcategory(shape) {
 	return "";
 }
 
+// Folder names that read badly as a tab or group name.
+const SUBCATEGORY_LABELS = {
+	beach: "Sun Shades",
+	gazebo: "Gazebos",
+	ghast_dock: "Ghast Docks",
+	house: "Houses",
+	trellis: "Trellises",
+	tree_farm: "Tree Farms",
+};
+
 // "horticulture" -> "Horticulture", "some_key" -> "Some Key".
 export function formatSubcategoryLabel(key) {
-	return key.replace(/_/g, " ").replace(/\b\w/g, (char) => char.toUpperCase());
+	return SUBCATEGORY_LABELS[key] || key.replace(/_/g, " ").replace(/\b\w/g, (char) => char.toUpperCase());
+}
+
+// The group a shape sits in within its sub-tab (Bits and Bobs' bridges are
+// Raised or Roofed, its defence walls go by style), or "" when it has none.
+// Set by the catalog script (scripts/style-packs.js).
+export function getGroup(shape) {
+	return shape.group || "";
 }

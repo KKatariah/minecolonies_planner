@@ -10,7 +10,7 @@ import { drawRenderTurned } from "./buildings.js";
 import { cellSize } from "./config.js";
 import { settings } from "./display-settings.js";
 import { grid } from "./layout.js";
-import { fetchRooftopData, getRenderedRooftopImage, getRooftopDataPath } from "./rooftop.js";
+import { fetchRooftopData, getRooftopDataPath, getTopDownImage, hasTopDown } from "./rooftop.js";
 
 const container = document.createElement("div");
 container.className = "placement-ghosts";
@@ -27,10 +27,10 @@ const ghostEls = [];
 // The rotation the render needs for a w x h footprint: the shape's own, or
 // one more for a catalog footprint that's the blueprint turned a quarter (as
 // applyBuildingVisualMode corrects placed buildings). null if neither fits.
-function renderRotation(gridData, w, h, rotation) {
+function renderRotation({ size_x, size_z }, w, h, rotation) {
 	for (const turns of [rotation, rotation + 1]) {
 		const odd = turns % 2 === 1;
-		if (w === (odd ? gridData.size_z : gridData.size_x) && h === (odd ? gridData.size_x : gridData.size_z)) {
+		if (w === (odd ? size_z : size_x) && h === (odd ? size_x : size_z)) {
 			return turns % 4;
 		}
 	}
@@ -39,13 +39,14 @@ function renderRotation(gridData, w, h, rotation) {
 
 async function drawGhostRender(el, shape, w, h, rotation, key) {
 	const canvas = el.querySelector("canvas");
-	const dataPath = settings.topDownRenders.get() ? getRooftopDataPath(shape) : null;
-	if (!dataPath) return;
+	if (!settings.topDownRenders.get() || !hasTopDown(shape)) return;
 	try {
-		const gridData = await fetchRooftopData(dataPath);
-		const turns = renderRotation(gridData, w, h, rotation);
+		const dataPath = getRooftopDataPath(shape);
+		const gridData = dataPath ? await fetchRooftopData(dataPath) : null;
+		const source = await getTopDownImage(shape, gridData, dataPath);
+		if (!source) return;
+		const turns = renderRotation(source, w, h, rotation);
 		if (turns === null) return;
-		const source = await getRenderedRooftopImage(gridData, dataPath);
 		// The ghost may show something else by now.
 		if (el.dataset.renderKey !== key) return;
 		drawRenderTurned(canvas, source, w, h, turns);

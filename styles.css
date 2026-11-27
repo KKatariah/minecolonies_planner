@@ -336,8 +336,7 @@ code {
 .shape-label,
 .shape-dimensions,
 .placed-badge,
-.preview-badge,
-.preview-card__topdown-label {
+.preview-badge {
 	font-family: var(--font-pixel);
 }
 
@@ -1345,8 +1344,23 @@ body.preview-collapsed #root {
 	word-break: break-word;
 }
 
+/* The style the building is from, on its own line under the name. */
+.preview-card__style {
+	display: block;
+	margin-top: 2px;
+	font-size: 12px;
+	color: var(--ink-muted);
+}
+
+.preview-card__style:empty {
+	display: none;
+}
+
 .preview-card__view-toggle {
 	display: flex;
+	/* Up to five views (old photos, renders, top-down) - wrap rather than
+	   run off the pane. */
+	flex-wrap: wrap;
 	/* Keeps the buttons at their natural height when the mobile layout
 	   turns .preview-card into a row and stretches this toggle to full height. */
 	align-items: flex-start;
@@ -1356,6 +1370,7 @@ body.preview-collapsed #root {
 .preview-card__view-btn {
 	font-size: 12px;
 	padding: 4px 10px;
+	white-space: nowrap;
 	cursor: pointer;
 }
 
@@ -1375,43 +1390,26 @@ body.preview-collapsed #root {
 	display: none;
 }
 
+/* An isometric render: pixel art, so scaled up whole and sharp to fill the
+   box (small pieces are drawn small). */
+.preview-card__image.is-render {
+	width: 100%;
+	height: 100%;
+	min-width: 0;
+	min-height: 0;
+	image-rendering: pixelated;
+}
+
 .preview-card__canvas {
 	max-width: 100%;
 	max-height: 100%;
+	/* If the pane shrinks after a render, scale it down whole rather than
+	   squashing it (see the re-render on resize in planner/preview.js). */
+	object-fit: contain;
 	/* Same reasoning as World Viewer's canvas - a top-down building render is
 	   made of crisp per-block icons, and smooth scaling would blur the exact
 	   pixel edges that make fence/wall/stair shapes readable. */
 	image-rendering: pixelated;
-}
-
-/* Category class (category-farming etc.) is set on this element in JS
-   (showPreviewView) so --category-color/--category-border resolve the same
-   way they do for a placed building's own badge - same tint, same source. */
-.preview-card__topdown-label {
-	position: absolute;
-	top: 50%;
-	left: 50%;
-	transform: translate(-50%, -50%);
-	width: max-content;
-	max-width: calc(100% - 16px);
-	padding: 5px 9px;
-	font-size: 16px;
-	font-weight: 700;
-	line-height: 1.3;
-	text-align: center;
-	/* Same name tag as a top-down building on the grid (see
-	   .placed-square.has-topdown .placed-badge) - fixed colors, not theme
-	   tokens, since it sits over a render rather than over UI chrome. */
-	background: rgba(0, 0, 0, 0.6);
-	color: #ffffff;
-	border: none;
-	white-space: normal;
-	overflow: visible;
-	pointer-events: none;
-}
-
-body.hide-topdown-overlay .preview-card__topdown-label {
-	display: none;
 }
 
 .preview-card__empty {
@@ -1979,6 +1977,27 @@ body.preview-collapsed .map-compass {
 	min-width: max-content;
 }
 
+/* Starts a section of the tray (a sub-tab's groups, or the sub-tabs under
+   "All"): its name read bottom to top beside a divider, like a creative
+   inventory's tab label, as tall as the cards. */
+.shape-tray__section {
+	align-self: stretch;
+	writing-mode: vertical-rl;
+	transform: rotate(180deg);
+	padding: 4px 6px 4px 0;
+	border-right: 2px solid var(--panel-lo);
+	box-shadow: 2px 0 0 var(--panel-hi);
+	color: var(--ink-title);
+	font-size: 12px;
+	line-height: 14px;
+	white-space: nowrap;
+	text-align: end;
+}
+
+.shape-tray__section:not(:first-child) {
+	margin-left: 6px;
+}
+
 /* Fixed-size card: an 88px square slot, then a two-line name, then the
    footprint. Every card is identical in size whatever the building. The
    6px padding covers the well's 2px edge plus the 4px selection frame
@@ -2010,6 +2029,10 @@ body.preview-collapsed .map-compass {
 	width: calc(100% - 8px);
 	height: calc(100% - 8px);
 	object-fit: contain;
+}
+
+.shape-preview__image.is-render {
+	image-rendering: pixelated;
 }
 
 .preview-badge {
@@ -2654,8 +2677,18 @@ body.hide-topdown-overlay .placed-square.has-topdown {
 		font-size: 12px;
 	}
 
+	/* Up to five view buttons: they wrap within a share of the strip instead
+	   of squeezing the picture out of it. */
+	.preview-card__view-toggle {
+		flex: 0 1 auto;
+		min-width: 0;
+		max-width: 40%;
+		align-content: flex-start;
+	}
+
 	.preview-card__image-wrap {
 		flex: 1;
+		min-width: 96px;
 		aspect-ratio: auto;
 	}
 }

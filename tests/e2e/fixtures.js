@@ -16,7 +16,7 @@ const { expect } = base;
 // The tray/preview look up a front photo by trying several candidate
 // filenames in turn (getFrontImageCandidates in planner/catalog.js), so 404s for
 // those are normal - not every building has a photo.
-const EXPECTED_MISSES = [/\/images\/[a-z]+\/[a-z0-9_]+_front\.jpg$/, /\/favicon\.ico$/];
+const EXPECTED_MISSES = [/\/images\/[a-z]+\/[a-z0-9_]+_(front|back)\.jpg$/, /\/favicon\.ico$/];
 const isExpectedMiss = (url) => EXPECTED_MISSES.some((re) => re.test(url));
 
 const test = base.test.extend({

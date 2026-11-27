@@ -90,7 +90,18 @@ const PACKS = [
 	{ id: "qinglingcity", label: "New Qingling City (新青岭城)", dir: "cyan_ancient_city/新青岭城", group: "Cyan Ancient City" },
 	{ id: "qinglingmarket", label: "Qingling Market Town (青岭市井)", dir: "cyan_ancient_city/青岭市井", group: "Cyan Ancient City" },
 	{ id: "qinglinggardens", label: "Qingling Gardens (青岭园林)", dir: "cyan_ancient_city/青岭园林", group: "Cyan Ancient City" },
-	{ id: "bitsandbobs", label: "Hog's Bits and Bobs", dir: "bitsandbobs/Bits-n-bobs", group: "Other packs" },
+	{
+		id: "bitsandbobs",
+		label: "Hog's Bits and Bobs",
+		dir: "bitsandbobs/Bits-n-bobs",
+		group: "Other packs",
+		// Folders that hold several kinds of piece: their subfolders are the
+		// tray's sub-tabs instead (landscaping/ -> Sun Shades, Parks, ...).
+		splitFolders: ["landscaping", "markets", "player"],
+		// Within a sub-tab, pieces are grouped by their first word (Defence
+		// "cyan_gate" and "cyan_roof" -> Cyan), with these spellings merged.
+		familyGroups: { crumbeling: "crumbling", run: "run_down", rundown: "run_down" },
+	},
 	{ id: "rustic", label: "Rustic", dir: "rustic/rustic", group: "Other packs" },
 	{ id: "swordandkingdom", label: "Sword and Kingdom", dir: "sword_and_kingdom_schematic/sword_and_kingdom", group: "Other packs" },
 ];
@@ -360,28 +371,75 @@ function groupBlueprints(packDir) {
 	return shapes;
 }
 
-// Category, subcategory, id stem for one grouped shape.
-function classify(folder, hut) {
+// Category, subcategory, id stem for one grouped shape, and `depth`: how
+// many folders the category and subcategory used up (the rest, if any, say
+// which group within the sub-tab it's in).
+function classify(folder, hut, pack = {}) {
 	const top = folder[0] || "";
 	const folderCategory = FOLDER_CATEGORIES[folderKey(top)];
 	if (folderCategory) {
 		const sub = folder[1] && isAscii(folder[1]) ? slug(folder[1]) : "";
-		return { category: folderCategory, subcategory: sub, idPrefix: [sub || folderCategory, ...folder.slice(2)] };
+		return { category: folderCategory, subcategory: sub, idPrefix: [sub || folderCategory, ...folder.slice(2)], depth: 2 };
 	}
 	if (hut && HUTS[hut]) {
 		const [, category, sub] = HUTS[hut];
-		return { category, subcategory: sub, idPrefix: [sub || category] };
+		return { category, subcategory: sub, idPrefix: [sub || category], depth: folder.length };
 	}
 	const sub = top && isAscii(top) ? slug(top) : "";
-	return { category: "decoration", subcategory: sub, idPrefix: [sub || "decoration", ...folder.slice(1)] };
+	// (The id keeps the whole path, so ids don't change with the split.)
+	const idPrefix = [sub || "decoration", ...folder.slice(1)];
+	if (pack.splitFolders?.includes(sub) && folder[1] && isAscii(folder[1])) {
+		return { category: "decoration", subcategory: slug(folder[1]), idPrefix, depth: 2, split: true };
+	}
+	return { category: "decoration", subcategory: sub, idPrefix, depth: 1 };
+}
+
+// The group a piece sits in within its sub-tab: the next folder down
+// (lighting/organic/), or for packs with familyGroups the first word of its
+// name after the sub-tab's own (defence/defence_cyan_gate -> "cyan").
+function trayGroup(pack, folder, depth, stem) {
+	if (folder[depth] && isAscii(folder[depth])) return slug(folder[depth]);
+	if (!pack.familyGroups || !isAscii(stem)) return "";
+	const words = slug(stem).split("_");
+	const own = slug(folder[depth - 1] || "").split("_");
+	while (words.length > 1 && words[0] === own[0]) {
+		words.shift();
+		own.shift();
+	}
+	const first = words[0] || "";
+	return pack.familyGroups[first] || first;
+}
+
+// Groups worth showing: a sub-tab's pieces are grouped only when at least
+// two groups have two or more pieces; a lone piece goes ungrouped (shown
+// under "Other"). A split-out sub-tab with a single piece moves to "misc".
+function tidyGroups(shapes) {
+	const bySub = new Map();
+	for (const shape of shapes) {
+		const key = `${shape.category}/${shape.subcategory || ""}`;
+		if (!bySub.has(key)) bySub.set(key, []);
+		bySub.get(key).push(shape);
+	}
+	for (const members of bySub.values()) {
+		if (members.length === 1 && members[0].splitOut) members[0].subcategory = "misc";
+		const counts = new Map();
+		for (const { group } of members) if (group) counts.set(group, (counts.get(group) || 0) + 1);
+		const real = [...counts].filter(([, n]) => n >= 2).map(([g]) => g);
+		for (const shape of members) {
+			if (real.length < 2 || !real.includes(shape.group)) delete shape.group;
+		}
+	}
+	for (const shape of shapes) delete shape.splitOut;
 }
 
 // The folders that say what a non-hut piece is ("Granite Ramp Long", not
 // just "Ramp Long"): those under its category folder, or all of them when
-// the top one isn't a category.
-function labelFolders(folder) {
+// the top one isn't a category (less a split folder, which the tray no
+// longer shows: "Parks Hedge Maze", not "Landscaping Parks Hedge Maze").
+function labelFolders(folder, pack = {}) {
 	const top = folder[0] || "";
-	const parts = FOLDER_CATEGORIES[folderKey(top)] ? folder.slice(1) : folder;
+	let parts = FOLDER_CATEGORIES[folderKey(top)] ? folder.slice(1) : folder;
+	if (parts === folder && folder[1] && pack.splitFolders?.includes(slug(top))) parts = folder.slice(1);
 	return parts.filter(isAscii);
 }
 
@@ -407,7 +465,7 @@ function buildCatalog(pack, root = blueprintRoot()) {
 		});
 		const top = loaded[loaded.length - 1];
 		const hut = primaryHut(top.bp, top.idx);
-		const { category, subcategory, idPrefix } = classify(group.folder, hut);
+		const { category, subcategory, idPrefix, depth, split } = classify(group.folder, hut, pack);
 
 		let id = slug([...idPrefix, group.stem].filter(isAscii).join("_"));
 		if (!isAscii(group.stem) || !id) id = `${slug(idPrefix.filter(isAscii).join("_")) || category}_${shortHash(top.rel)}`;
@@ -430,7 +488,8 @@ function buildCatalog(pack, root = blueprintRoot()) {
 		}
 		const shape = {
 			id,
-			label: hut ? shapeLabel(group.stem, hut) : titleCase([...labelFolders(group.folder), group.stem].join(" ")),
+			// (A folder named like the piece in it says it once: "Lighthouse".)
+			label: hut ? shapeLabel(group.stem, hut) : titleCase([...labelFolders(group.folder, pack), group.stem].join(" ")).replace(/\b(\w+)(?: \1\b)+/g, "$1"),
 			w: top.bp.size_x,
 			h: top.bp.size_z,
 			category,
@@ -438,11 +497,15 @@ function buildCatalog(pack, root = blueprintRoot()) {
 			levels,
 		};
 		if (subcategory) shape.subcategory = subcategory;
+		const trayGroupName = hut ? "" : trayGroup(pack, group.folder, depth, group.stem);
+		if (trayGroupName) shape.group = trayGroupName;
+		if (split) shape.splitOut = true;
 		shapes.push(shape);
 		blueprints.set(id, top.rel);
 		folders.set(shape, group.folder);
 	}
 	disambiguateLabels(shapes, folders);
+	tidyGroups(shapes);
 	return { catalog: { name: pack.label, shapes }, blueprints };
 }
 

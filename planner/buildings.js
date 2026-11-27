@@ -13,7 +13,7 @@ import { cellSize } from "./config.js";
 import { settings } from "./display-settings.js";
 import { emit, on } from "./events.js";
 import { grid } from "./layout.js";
-import { fetchRooftopData, getExteriorDoors, getRenderedRooftopImage, getRooftopDataPath } from "./rooftop.js";
+import { fetchRooftopData, getExteriorDoors, getRooftopDataPath, getTopDownImage, hasTopDown } from "./rooftop.js";
 
 export const placedSquares = [];
 const entriesByElement = new WeakMap();
@@ -169,54 +169,57 @@ function showFlat(entry) {
 
 // Shows the building's top-down render if renders are on and it has one,
 // otherwise its flat category color.
+// The picture is the 3D render from above where there is one; the top-down
+// data (where there is some) still gives the exterior doors.
 export async function applyBuildingVisualMode(entry) {
-	const dataPath = settings.topDownRenders.get() ? getRooftopDataPath(entry) : null;
-	if (!dataPath) {
+	if (!settings.topDownRenders.get() || !hasTopDown(entry)) {
 		showFlat(entry);
 		return;
 	}
+	const dataPath = getRooftopDataPath(entry);
 	// Renders are async; the building may have been removed, or renders
 	// turned off, by the time each step finishes.
 	const stillWanted = () => settings.topDownRenders.get() && placedSquares.includes(entry);
 	try {
-		const gridData = await fetchRooftopData(dataPath);
+		const gridData = dataPath ? await fetchRooftopData(dataPath) : null;
 		if (!stillWanted()) return;
+		const sourceCanvas = await getTopDownImage(entry, gridData, dataPath);
+		if (!stillWanted()) return;
+		if (!sourceCanvas) {
+			showFlat(entry);
+			return;
+		}
+		const { size_x: sizeX, size_z: sizeZ } = sourceCanvas;
 		// Repair: a non-square footprint matching the other orientation can
 		// only be the blueprint turned a quarter with the flag missing (plans
 		// saved before walls recorded it).
-		if (
-			gridData.size_x !== gridData.size_z &&
-			entry.w === (entry.rotated ? gridData.size_x : gridData.size_z) &&
-			entry.h === (entry.rotated ? gridData.size_z : gridData.size_x)
-		) {
+		if (sizeX !== sizeZ && entry.w === (entry.rotated ? sizeX : sizeZ) && entry.h === (entry.rotated ? sizeZ : sizeX)) {
 			setRotation(entry, (entry.rotation + 1) % 4);
 			emit("plan-changed");
 		}
 		// A footprint that doesn't match the blueprint (corrupt or hand-edited
 		// data) stays flat rather than drawing a distorted render.
-		const expectedW = entry.rotated ? gridData.size_z : gridData.size_x;
-		const expectedH = entry.rotated ? gridData.size_x : gridData.size_z;
-		if (entry.w !== expectedW || entry.h !== expectedH) {
+		if (entry.w !== (entry.rotated ? sizeZ : sizeX) || entry.h !== (entry.rotated ? sizeX : sizeZ)) {
 			showFlat(entry);
 			return;
 		}
-		const sourceCanvas = await getRenderedRooftopImage(gridData, dataPath);
-		if (!stillWanted()) return;
 		drawRenderTurned(entry.rooftopCanvas, sourceCanvas, entry.w, entry.h, entry.rotation);
 		entry.rooftopCanvas.hidden = false;
-		showDoorMarkers(entry, settings.doorLabels.get() ? getExteriorDoors(gridData, entry.rotation) : []);
+		showDoorMarkers(entry, gridData && settings.doorLabels.get() ? getExteriorDoors(gridData, entry.rotation) : []);
 		setBuildingTopDownMode(entry, true);
 	} catch {
 		// Keep the flat look if the data can't be fetched.
 	}
 }
 
-// Draws a building's top-down render (made unrotated) into `canvas`, sized
-// to a w x h footprint and turned `rotation` quarter turns clockwise. The
-// render turned about its center exactly fills the turned footprint.
+// Draws a building's top-down render (made unrotated, at any pixels per
+// block) into `canvas`, sized to a w x h footprint and turned `rotation`
+// quarter turns clockwise. The render turned about its center exactly fills
+// the turned footprint.
 export function drawRenderTurned(canvas, sourceCanvas, w, h, rotation) {
-	canvas.width = w * cellSize;
-	canvas.height = h * cellSize;
+	const perBlock = sourceCanvas.width / (rotation % 2 ? h : w);
+	canvas.width = Math.round(w * perBlock);
+	canvas.height = Math.round(h * perBlock);
 	const ctx = canvas.getContext("2d");
 	ctx.imageSmoothingEnabled = false;
 	if (rotation) {

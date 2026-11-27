@@ -16,39 +16,28 @@ test.beforeEach(async ({ planner }) => {
 });
 
 test.describe("building preview pane", () => {
-	test("shows Front/Top-down toggle only for buildings with rooftop data", async ({ page, planner }) => {
-		const withoutData = await page.evaluate(
-			() => __planner.shapes.find((s) => !__planner.rooftopManifest[`${__planner.styleSelect.value}::${s.id}`] && s.category === "farming")?.id,
-		);
+	test("Top-down shows the 3D render from above", async ({ page, planner }) => {
 		await planner.armShape(FARMER);
 		const toggle = page.locator("[data-preview-view-toggle]");
+		const image = page.locator("[data-preview-image]");
 		await expect(toggle).toBeVisible();
 
 		await toggle.locator('[data-preview-view="top"]').click();
-		await expect(page.locator("[data-preview-canvas]")).toBeVisible();
 		await expect(toggle.locator('[data-preview-view="top"]')).toHaveClass(/is-active/);
-		const drawn = await page.evaluate(() => {
-			const c = __planner.previewCanvas;
-			const data = c.getContext("2d").getImageData(0, 0, c.width, c.height).data;
-			for (let i = 3; i < data.length; i += 4) if (data[i] > 0) return true;
-			return false;
-		});
-		expect(drawn, "top-down preview canvas should have pixels").toBe(true);
+		await expect(image).toHaveAttribute("src", /_top\.webp$/);
+		await expect(image).toBeVisible();
+		await expect(page.locator("[data-preview-canvas]")).toBeHidden();
+		expect(await image.evaluate((img) => img.naturalWidth)).toBeGreaterThan(0);
 
 		await toggle.locator('[data-preview-view="front"]').click();
-		await expect(page.locator("[data-preview-canvas]")).toBeHidden();
-
-		if (withoutData) {
-			await planner.page.locator(`.shape-option[data-shape-id="${withoutData}"]`).click();
-			await expect(toggle).toBeHidden();
-		}
+		await expect(image).toHaveAttribute("src", /_front\.webp$/);
 	});
 
-	test("shows the front photo when one exists", async ({ page, planner }) => {
+	test("shows the render's front, loaded", async ({ page, planner }) => {
 		await planner.armShape(FARMER);
 		const img = page.locator("[data-preview-image]");
 		await expect(img).toBeVisible();
-		await expect(img).toHaveAttribute("src", /images\/caledonia\/.+_front\.jpg$/);
+		await expect(img).toHaveAttribute("src", /iso-renders\/caledonia\/.+_front\.webp$/);
 		expect(await img.evaluate((el) => el.naturalWidth)).toBeGreaterThan(0);
 	});
 
@@ -77,9 +66,13 @@ test.describe("building preview pane", () => {
 });
 
 test.describe("top-down renders on the grid", () => {
-	test("toggling on swaps a placed building's flat block for its render, and back", async ({ page, planner }) => {
+	test("toggling swaps a placed building's flat block for its render, and back", async ({ page, planner }) => {
 		await planner.place(FARMER, 10, 10);
 		const el = page.locator(".placed-square");
+		// On by default.
+		await expect(page.locator("[data-rooftop-toggle]")).toBeChecked();
+		await expect(el).toHaveClass(/has-topdown/);
+		await page.locator("[data-rooftop-toggle]").uncheck();
 		await expect(el).not.toHaveClass(/has-topdown/);
 		await page.locator("[data-rooftop-toggle]").check();
 		await expect(el).toHaveClass(/has-topdown/);
@@ -418,4 +411,54 @@ test("guard coverage circles each guard building's patrol range and marks what i
 	await page.locator("[data-guard-coverage-toggle]").uncheck();
 	await expect(layer).toBeHidden();
 	await expect(page.locator(".placed-square.is-unguarded")).toHaveCount(0);
+});
+
+// Buildings with no front photo show an isometric render instead
+// (iso-renders/), with a Back view from the opposite corner.
+test("a building with no photo previews as an isometric view with a back", async ({ page }) => {
+	await page.locator(".style-select").selectOption("styles/rustic.json");
+	await page.locator(".shape-tray .shape-option").first().click();
+	const image = page.locator("[data-preview-image]");
+	const back = page.locator('[data-preview-view="back"]');
+	await expect(image).toBeVisible();
+	await expect(image).toHaveAttribute("src", /^iso-renders\/rustic\/.+_front\.webp$/);
+	await expect(page.locator('[data-preview-view="photo-front"]')).toBeHidden();
+	await back.click();
+	await expect(back).toHaveClass(/is-active/);
+	await expect(image).toHaveAttribute("src", /_back\.webp$/);
+	await page.locator('[data-preview-view="front"]').click();
+	await expect(image).toHaveAttribute("src", /_front\.webp$/);
+	// Its tray thumbnail is the render too.
+	await expect(page.locator(".shape-tray .shape-option").first().locator(".shape-preview__image")).toHaveAttribute("src", /_front\.webp$/);
+});
+
+// A building with photos and a render shows only the render (the photos
+// are older than the blueprint), and Top-down.
+test("a building with a render shows it instead of its photos, and top-down", async ({ page }) => {
+	await page.locator(".shape-tray .shape-option").nth(1).click();
+	const image = page.locator("[data-preview-image]");
+	const button = (view) => page.locator(`[data-preview-view="${view}"]`);
+	await expect(image).toHaveAttribute("src", /_front\.webp$/);
+	await expect(button("front")).toHaveClass(/is-active/);
+	await expect(button("photo-front")).toBeHidden();
+	await expect(button("photo-back")).toBeHidden();
+	await button("back").click();
+	await expect(image).toHaveAttribute("src", /_back\.webp$/);
+	await button("top").click();
+	await expect(image).toHaveAttribute("src", /_top\.webp$/);
+	await expect(page.locator("[data-preview-canvas]")).toBeHidden();
+});
+
+// With no render, a building's photos are its Front and Back.
+test("a building with no render shows its front and back photos", async ({ page }) => {
+	await page.route("**/iso-renders/manifest.json", (route) => route.fulfill({ json: {} }));
+	await page.reload();
+	await page.locator(".style-select").selectOption("styles/medievalspruce.json");
+	await page.locator(".shape-tray .shape-option").first().click();
+	const image = page.locator("[data-preview-image]");
+	await expect(image).toHaveAttribute("src", /_front\.jpg$/);
+	await expect(page.locator('[data-preview-view="photo-front"]')).toHaveText("Front");
+	await page.locator('[data-preview-view="photo-back"]').click();
+	await expect(image).toHaveAttribute("src", /_back\.jpg$/);
+	await expect(page.locator('[data-preview-view="front"]')).toBeHidden();
 });

@@ -1,12 +1,16 @@
-// The right pane's Building Preview (front photo or top-down render) and
+// The right pane's Building Preview (the isometric render's front and back,
+// or the style's photos for a building with no render, and the top-down
+// render) and
 // the cost panel (materials per level). It follows the selected building on
 // the grid, or else the shape armed in the tray.
 
 import { escapeHtml } from "../lib/dom.js";
 import { renderGrid } from "../lib/rooftop-render.js";
-import { getFrontImageCandidates, getStyleShapes } from "./catalog.js";
+import { activeStyleFile, getFrontImageCandidates, getStyleShapes } from "./catalog.js";
+import { STYLE_FILES } from "./config.js";
 import { settings } from "./display-settings.js";
 import { on } from "./events.js";
+import { getIsoRender, isoRendersLoaded } from "./iso-renders.js";
 import {
 	costBodyEl,
 	costCard,
@@ -15,19 +19,22 @@ import {
 	previewEmpty,
 	previewImage,
 	previewName,
-	previewTopDownLabel,
 	previewViewToggle,
 } from "./layout.js";
 import { formatMaterialName, getMaterialBaseId, getMaterialShapeClass } from "./materials.js";
-import { fetchRooftopData, getRooftopDataPath } from "./rooftop.js";
+import { fetchRooftopData, getRooftopDataPath, hasTopDown } from "./rooftop.js";
 import { selectedPrimary } from "./selection.js";
 import { getSelectedShape } from "./tray.js";
 
 let materialIcons = {}; // block id -> icon path
-let viewMode = "front"; // "front" | "top"
+// "photo-front" | "photo-back" (the style's photos), "front" | "back" (the
+// isometric renders), or "top".
+let viewMode = "front";
 let selectedCostLevel = 1;
 // Bumped per preview; async loads for an older preview are dropped.
 let previewRequestId = 0;
+// This preview's photos, once found: { front, back } image URLs.
+let photos = {};
 
 // A selected building wins over the tray. It's resolved against the style it
 // was placed from, which may not be the one the tray shows.
@@ -48,83 +55,112 @@ function setViewButtons(mode) {
 	}
 }
 
-// Shows the front photo, trying each candidate filename in turn.
-function updatePreviewSidebar() {
+function viewButton(mode) {
+	return previewViewToggle.querySelector(`[data-preview-view="${mode}"]`);
+}
+
+// The first of `urls` that loads, or null.
+function firstLoading(urls) {
+	return new Promise((resolve) => {
+		const tryAt = (i) => {
+			if (i >= urls.length) return resolve(null);
+			const img = new Image();
+			img.onload = () => resolve(urls[i]);
+			img.onerror = () => tryAt(i + 1);
+			img.src = urls[i];
+		};
+		tryAt(0);
+	});
+}
+
+// Shows/hides the view buttons for what this building has: its render's
+// Front and Back, or for a building with no render its photos', and
+// Top-down. With a single view there's no toggle.
+function updateViewButtons({ hasIso, hasRooftopData }) {
+	viewButton("photo-front").hidden = hasIso || !photos.front;
+	viewButton("photo-back").hidden = hasIso || !photos.back;
+	viewButton("front").hidden = !hasIso;
+	viewButton("back").hidden = !hasIso;
+	viewButton("top").hidden = !hasRooftopData;
+	const shown = [...previewViewToggle.querySelectorAll("[data-preview-view]")].filter((button) => !button.hidden);
+	previewViewToggle.hidden = shown.length < 2;
+}
+
+// Picks the views this building has and opens the best: the render's Front,
+// else (no render) the front photo, else the top-down render.
+async function updatePreviewSidebar() {
 	const shape = getPreviewedShape();
 	const requestId = ++previewRequestId;
 	previewCanvas.hidden = true;
-	previewTopDownLabel.hidden = true;
-	viewMode = "front";
+	previewImage.style.display = "none";
+	photos = {};
 
 	if (!shape) {
 		previewName.textContent = "Select a building";
 		previewImage.removeAttribute("src");
-		previewImage.style.display = "none";
 		previewViewToggle.hidden = true;
 		previewEmpty.textContent = "Select a building from the tray to see its front view.";
 		previewEmpty.style.display = "flex";
 		return;
 	}
 
-	previewName.textContent = shape.label || "Selected Building";
-	previewImage.style.display = "none";
+	// The building's name, and under it the style it's from.
+	const styleFile = shape.styleFile || activeStyleFile;
+	const style = document.createElement("span");
+	style.className = "preview-card__style";
+	style.dataset.previewStyle = "";
+	style.textContent = STYLE_FILES.find((entry) => entry.file === styleFile)?.label || "";
+	previewName.replaceChildren(shape.label || "Selected Building", style);
 	previewEmpty.style.display = "flex";
 	previewEmpty.textContent = "Loading preview...";
-	const hasRooftopData = Boolean(getRooftopDataPath(shape));
-	previewViewToggle.hidden = !hasRooftopData;
-	if (hasRooftopData) setViewButtons("front");
-
-	const candidates = getFrontImageCandidates(shape);
-	// No photos for this style: its render is the preview.
-	if (!candidates.length && hasRooftopData) {
-		previewViewToggle.hidden = true;
-		previewImage.removeAttribute("src");
-		showPreviewView("top");
+	const views = { hasIso: Boolean(getIsoRender(shape)), hasRooftopData: hasTopDown(shape) };
+	updateViewButtons(views);
+	// The render shows the blueprint as it is now; the style's photos are
+	// only for buildings without one.
+	if (views.hasIso) {
+		showPreviewView("front");
 		return;
 	}
-	let index = 0;
-	const tryNext = () => {
-		if (requestId !== previewRequestId) return;
-		if (index >= candidates.length) {
-			previewImage.removeAttribute("src");
-			// No photo of this one: its render is the preview.
-			if (hasRooftopData) {
-				previewViewToggle.hidden = true;
-				showPreviewView("top");
-				return;
-			}
-			previewImage.style.display = "none";
-			previewEmpty.style.display = "flex";
-			previewEmpty.textContent = "No preview image found. Expected: images/<building>_front.jpg";
-			return;
-		}
-		previewImage.src = candidates[index++];
-	};
-	previewImage.onload = () => {
-		if (requestId !== previewRequestId) return;
-		previewEmpty.style.display = "none";
-		previewImage.style.display = "block";
-	};
-	previewImage.onerror = tryNext;
-	tryNext();
+
+	const front = await firstLoading(getFrontImageCandidates(shape));
+	if (requestId !== previewRequestId) return;
+	const back = front && (await firstLoading([front.replace(/_front\.jpg$/, "_back.jpg")]));
+	if (requestId !== previewRequestId) return;
+	photos = { front, back };
+	updateViewButtons(views);
+	if (front) showPreviewView("photo-front");
+	else if (views.hasRooftopData) showPreviewView("top");
+	else previewEmpty.textContent = "No preview image found. Expected: images/<building>_front.jpg";
 }
 
 async function showPreviewView(mode) {
 	viewMode = mode;
 	setViewButtons(mode);
-	if (mode === "front") {
+	// Top-down: the 3D render from above, as a picture like Front and Back,
+	// where there is one; else drawn from the top-down data below.
+	const topPicture = mode === "top" && getIsoRender(getPreviewedShape(), "top");
+	if (topPicture || mode === "front" || mode === "back" || mode === "photo-front" || mode === "photo-back") {
+		const render = Boolean(topPicture) || mode === "front" || mode === "back";
+		const src = topPicture || (render ? getIsoRender(getPreviewedShape(), mode) : mode === "photo-back" ? photos.back : photos.front);
+		if (!src) return;
+		// Renders are pixel art, scaled up sharp to fill the box.
+		previewImage.classList.toggle("is-render", render);
 		previewCanvas.hidden = true;
-		previewTopDownLabel.hidden = true;
-		if (previewImage.getAttribute("src")) previewImage.style.display = "block";
+			previewImage.onload = () => {
+			if (viewMode !== mode) return;
+			previewEmpty.style.display = "none";
+			previewImage.style.display = "block";
+		};
+		previewImage.src = src;
+		if (previewImage.complete && previewImage.naturalWidth) previewImage.onload();
 		return;
 	}
+	previewImage.style.display = "none";
 	const shape = getPreviewedShape();
 	const dataPath = getRooftopDataPath(shape);
 	if (!dataPath) return;
 	const requestId = previewRequestId;
 	const stillCurrent = () => requestId === previewRequestId && viewMode === "top";
-	previewImage.style.display = "none";
-	previewTopDownLabel.hidden = true;
 	try {
 		const gridData = await fetchRooftopData(dataPath);
 		if (!stillCurrent()) return;
@@ -132,9 +168,6 @@ async function showPreviewView(mode) {
 		if (!stillCurrent()) return;
 		previewCanvas.hidden = false;
 		previewEmpty.style.display = "none";
-		previewTopDownLabel.textContent = shape.label || "";
-		previewTopDownLabel.className = `preview-card__topdown-label category-${shape.category || "farming"}`;
-		previewTopDownLabel.hidden = false;
 	} catch {
 		// Leave whatever was showing.
 	}
@@ -163,8 +196,9 @@ function renderMaterialsList(materials) {
 	return `<ul class="cost-card__materials">${items.join("")}</ul>`;
 }
 
-// Level buttons, then the total materials to reach the chosen level and the
-// cost of the next upgrade. Hidden for shapes without level data.
+// Level buttons, then what the chosen level costs: the build for Level 1,
+// else the upgrade from the level before. Hidden for shapes without level
+// data.
 function updateCostPanel() {
 	const levels = getPreviewedShape()?.levels;
 	if (!Array.isArray(levels) || !levels.length) {
@@ -191,16 +225,13 @@ function updateCostPanel() {
 		}),
 	);
 
+	// Level 1's cost is the whole build.
 	const current = levels.find((l) => l.level === selectedCostLevel);
-	const next = levels.find((l) => l.level === selectedCostLevel + 1);
+	const title = selectedCostLevel === 1 ? "Cost to build Level 1" : `Upgrade cost from Level ${selectedCostLevel - 1} to ${selectedCostLevel}`;
 	costBodyEl.innerHTML = `
 		<div class="cost-card__section">
-			<h4 class="cost-card__section-title">Total to reach Level ${selectedCostLevel}</h4>
-			${renderMaterialsList(current?.materials)}
-		</div>
-		<div class="cost-card__section">
-			<h4 class="cost-card__section-title">${next ? `Upgrade cost to Level ${next.level}` : "Max level reached"}</h4>
-			${next ? renderMaterialsList(next.upgradeCost) : ""}
+			<h4 class="cost-card__section-title">${title}</h4>
+			${renderMaterialsList(current?.upgradeCost || (selectedCostLevel === 1 ? current?.materials : null))}
 		</div>
 	`;
 }
@@ -231,4 +262,5 @@ export function initPreview() {
 	});
 	updatePreviewSidebar();
 	loadMaterialIcons();
+	isoRendersLoaded.then(updatePreviewSidebar);
 }
