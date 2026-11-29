@@ -22,6 +22,7 @@ module.exports = defineConfig({
 		command: "node tests/server.js",
 		url: `http://localhost:${PORT}/index.html`,
 		reuseExistingServer: !process.env.CI,
-		env: { PORT: String(PORT) },
+		// SITE_ROOT: test a built copy of the site (see tests/server.js).
+		env: { PORT: String(PORT), SITE_ROOT: process.env.SITE_ROOT || "" },
 	},
 });

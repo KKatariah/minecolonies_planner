@@ -213,11 +213,11 @@ test("display settings show their descriptions in a tooltip on hover, not under 
 	await expect(page.locator("[data-door-toggle]")).toHaveAttribute("aria-describedby", "sidebar-tooltip");
 });
 
-test("a failed rooftop-data request is retried, not cached", async ({ page, planner, pageErrors }) => {
+test("a failed top-down picture request is retried, not cached", async ({ page, planner, pageErrors }) => {
 	pageErrors.allow(/503/);
-	const dataPath = await page.evaluate((id) => __planner.getRooftopDataPath({ id }), FARMER);
+	const picture = await page.evaluate((id) => __planner.getIsoRender({ id }, "top"), FARMER);
 	let failNext = true;
-	await page.route(`**/${dataPath}`, async (route) => {
+	await page.route(`**/${picture}`, async (route) => {
 		if (failNext) {
 			failNext = false;
 			await route.fulfill({ status: 503, body: "unavailable" });
@@ -232,6 +232,21 @@ test("a failed rooftop-data request is retried, not cached", async ({ page, plan
 	await rooftop.uncheck();
 	await rooftop.check(); // retried, and now succeeds
 	await expect(page.locator(".placed-square")).toHaveClass(/has-topdown/);
+});
+
+// A building with a 3D render shows its picture from above and its doors
+// (from the catalog) without fetching its top-down data.
+test("placing rendered buildings fetches no top-down data", async ({ page, planner }) => {
+	const dataRequests = [];
+	page.on("request", (request) => request.url().includes("/rooftop-data/") && dataRequests.push(request.url()));
+	await page.locator("[data-rooftop-toggle]").check();
+	await page.locator("[data-door-toggle]").check();
+	await planner.place(FARMER, 10, 10);
+	await planner.place(DOORS, 40, 10);
+	await expect(page.locator(".placed-square.has-topdown")).toHaveCount(2);
+	await expect(page.locator(".placed-square .door-marker")).not.toHaveCount(0);
+	await page.waitForLoadState("networkidle");
+	expect(dataRequests).toEqual([]);
 });
 
 test.describe("world background", () => {

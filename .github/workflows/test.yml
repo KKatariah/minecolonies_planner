@@ -35,8 +35,10 @@ jobs:
           retention-days: 7
 
   # Publishes the site to GitHub Pages once the tests pass on main: only the
-  # files the pages use (scripts/build_site.js), not the whole repo. Needs
-  # the repo's Settings -> Pages -> Source set to "GitHub Actions".
+  # files the pages use, with each page's scripts bundled and minified
+  # (scripts/build_site.js --bundle), not the whole repo. The e2e suite runs
+  # again against that exact build first. Needs the repo's Settings ->
+  # Pages -> Source set to "GitHub Actions".
   deploy:
     needs: test
     if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
@@ -53,7 +55,22 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 24
-      - run: node scripts/build_site.js _site
+          cache: npm
+      - run: npm ci
+      - run: node scripts/build_site.js --bundle _site
+      # The bundled build is what visitors get, so test it as served.
+      - run: npx playwright install --with-deps chromium
+      - name: Test the built site
+        run: npx playwright test
+        env:
+          CI: "true"
+          SITE_ROOT: _site
+      - uses: actions/upload-artifact@v4
+        if: failure()
+        with:
+          name: playwright-results-built-site
+          path: test-results/
+          retention-days: 7
       # GitHub Pages refuses sites over 1 GB; fail here, with the size, a
       # little before that.
       - name: Check site size

@@ -4,7 +4,7 @@
 
 import { expandRooftopData } from "../lib/rooftop-data.js";
 import { renderGrid } from "../lib/rooftop-render.js";
-import { getRooftopDataFile } from "./catalog.js";
+import { getCatalogShape, getRooftopDataFile } from "./catalog.js";
 import { rotateFootprintPoint } from "./cell-geometry.js";
 import { cellSize } from "./config.js";
 import { getIsoRender } from "./iso-renders.js";
@@ -103,15 +103,22 @@ export function hasTopDown(shape) {
 // A render's exterior doors, as the planner marks them: the middle of each
 // door cell in blocks, turned `rotation` quarter turns clockwise with the
 // building, and whether the doorway runs across (horizontal) or down.
-export function getExteriorDoors(gridData, rotation) {
-	const doors = [];
-	gridData.grid.forEach((row, z) =>
-		row.forEach((cell, x) => {
-			if (!cell?.hasDoor || !cell.doorIsExterior) return;
-			const point = rotateFootprintPoint({ x: x + 0.5, y: z + 0.5 }, gridData.size_x, gridData.size_z, rotation);
-			const horizontal = (cell.doorOrientation === "horizontal") === (rotation % 2 === 0);
-			doors.push({ ...point, horizontal });
-		}),
-	);
-	return doors;
+// From the shape's catalog `doors` (lib/rooftop-data.js exteriorDoors) - no
+// render data needed.
+export function getExteriorDoors(shape, rotation) {
+	const doors = getCatalogShape(shape)?.doors;
+	if (!doors) return [];
+	return doors.cells.map(({ x, z, horizontal }) => ({
+		...rotateFootprintPoint({ x: x + 0.5, y: z + 0.5 }, doors.size_x, doors.size_z, rotation),
+		horizontal: horizontal === (rotation % 2 === 0),
+	}));
+}
+
+// The top-down data a building's grid picture needs: none when the 3D
+// render from above stands in for it (doors come from the catalog), else
+// its data file's, or null. -> Promise
+export function fetchTopDownFallbackData(shape) {
+	if (getIsoRender(shape, "top")) return Promise.resolve(null);
+	const dataPath = getRooftopDataPath(shape);
+	return dataPath ? fetchRooftopData(dataPath) : Promise.resolve(null);
 }

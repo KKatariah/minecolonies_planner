@@ -18,6 +18,7 @@ import * as gridPointer from "./grid-pointer.js";
 import * as gridView from "./grid-view.js";
 import * as guardCoverage from "./guard-coverage.js";
 import * as history from "./history.js";
+import * as isoRenders from "./iso-renders.js";
 import * as keyboard from "./keyboard.js";
 import * as layout from "./layout.js";
 import * as namedPlans from "./named-plans.js";
@@ -68,6 +69,7 @@ const testHandle = exposeForTests({
 	gridPointer,
 	gridView,
 	history,
+	isoRenders,
 	keyboard,
 	layout,
 	namedPlans,

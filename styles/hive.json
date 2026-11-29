@@ -252,6 +252,32 @@
 					}
 				]
 			},
+			"doors": {
+				"size_x": 18,
+				"size_z": 31,
+				"cells": [
+					{
+						"x": 12,
+						"z": 1,
+						"horizontal": true
+					},
+					{
+						"x": 5,
+						"z": 6,
+						"horizontal": true
+					},
+					{
+						"x": 5,
+						"z": 24,
+						"horizontal": true
+					},
+					{
+						"x": 12,
+						"z": 29,
+						"horizontal": true
+					}
+				]
+			},
 			"render": true,
 			"rooftop": true
 		},
@@ -525,6 +551,17 @@
 					}
 				]
 			},
+			"doors": {
+				"size_x": 11,
+				"size_z": 11,
+				"cells": [
+					{
+						"x": 6,
+						"z": 5,
+						"horizontal": false
+					}
+				]
+			},
 			"render": true,
 			"rooftop": true
 		},
@@ -690,6 +727,22 @@
 					{
 						"x": 9,
 						"z": 5
+					}
+				]
+			},
+			"doors": {
+				"size_x": 11,
+				"size_z": 11,
+				"cells": [
+					{
+						"x": 2,
+						"z": 6,
+						"horizontal": true
+					},
+					{
+						"x": 3,
+						"z": 6,
+						"horizontal": false
 					}
 				]
 			},
@@ -912,6 +965,22 @@
 			"category": "decoration",
 			"emoji": "🌿",
 			"subcategory": "supplies",
+			"doors": {
+				"size_x": 11,
+				"size_z": 11,
+				"cells": [
+					{
+						"x": 0,
+						"z": 5,
+						"horizontal": false
+					},
+					{
+						"x": 10,
+						"z": 5,
+						"horizontal": false
+					}
+				]
+			},
 			"render": true,
 			"rooftop": true
 		},
@@ -1152,6 +1221,32 @@
 					}
 				]
 			},
+			"doors": {
+				"size_x": 26,
+				"size_z": 18,
+				"cells": [
+					{
+						"x": 1,
+						"z": 5,
+						"horizontal": false
+					},
+					{
+						"x": 19,
+						"z": 5,
+						"horizontal": false
+					},
+					{
+						"x": 9,
+						"z": 7,
+						"horizontal": false
+					},
+					{
+						"x": 11,
+						"z": 7,
+						"horizontal": false
+					}
+				]
+			},
 			"render": true,
 			"rooftop": true
 		},
@@ -1169,6 +1264,32 @@
 					{
 						"x": 16,
 						"z": 15
+					}
+				]
+			},
+			"doors": {
+				"size_x": 18,
+				"size_z": 31,
+				"cells": [
+					{
+						"x": 12,
+						"z": 1,
+						"horizontal": true
+					},
+					{
+						"x": 11,
+						"z": 10,
+						"horizontal": true
+					},
+					{
+						"x": 11,
+						"z": 20,
+						"horizontal": true
+					},
+					{
+						"x": 12,
+						"z": 29,
+						"horizontal": true
 					}
 				]
 			},

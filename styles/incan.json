@@ -19,6 +19,32 @@
 					}
 				]
 			},
+			"doors": {
+				"size_x": 16,
+				"size_z": 15,
+				"cells": [
+					{
+						"x": 4,
+						"z": 2,
+						"horizontal": false
+					},
+					{
+						"x": 4,
+						"z": 3,
+						"horizontal": false
+					},
+					{
+						"x": 7,
+						"z": 12,
+						"horizontal": false
+					},
+					{
+						"x": 7,
+						"z": 13,
+						"horizontal": false
+					}
+				]
+			},
 			"render": true,
 			"rooftop": true
 		},
@@ -37,6 +63,17 @@
 					{
 						"x": 7,
 						"z": 13
+					}
+				]
+			},
+			"doors": {
+				"size_x": 13,
+				"size_z": 17,
+				"cells": [
+					{
+						"x": 3,
+						"z": 14,
+						"horizontal": false
 					}
 				]
 			},
@@ -61,6 +98,27 @@
 					}
 				]
 			},
+			"doors": {
+				"size_x": 14,
+				"size_z": 12,
+				"cells": [
+					{
+						"x": 8,
+						"z": 6,
+						"horizontal": true
+					},
+					{
+						"x": 11,
+						"z": 6,
+						"horizontal": true
+					},
+					{
+						"x": 6,
+						"z": 8,
+						"horizontal": false
+					}
+				]
+			},
 			"render": true,
 			"rooftop": true
 		},
@@ -79,6 +137,32 @@
 					{
 						"x": 7,
 						"z": 2
+					}
+				]
+			},
+			"doors": {
+				"size_x": 15,
+				"size_z": 15,
+				"cells": [
+					{
+						"x": 5,
+						"z": 3,
+						"horizontal": false
+					},
+					{
+						"x": 9,
+						"z": 3,
+						"horizontal": false
+					},
+					{
+						"x": 6,
+						"z": 4,
+						"horizontal": true
+					},
+					{
+						"x": 8,
+						"z": 4,
+						"horizontal": true
 					}
 				]
 			},
@@ -103,6 +187,32 @@
 					}
 				]
 			},
+			"doors": {
+				"size_x": 10,
+				"size_z": 12,
+				"cells": [
+					{
+						"x": 4,
+						"z": 6,
+						"horizontal": true
+					},
+					{
+						"x": 5,
+						"z": 6,
+						"horizontal": true
+					},
+					{
+						"x": 1,
+						"z": 8,
+						"horizontal": false
+					},
+					{
+						"x": 4,
+						"z": 10,
+						"horizontal": true
+					}
+				]
+			},
 			"render": true,
 			"rooftop": true
 		},
@@ -121,6 +231,27 @@
 					{
 						"x": 2,
 						"z": 11
+					}
+				]
+			},
+			"doors": {
+				"size_x": 11,
+				"size_z": 14,
+				"cells": [
+					{
+						"x": 5,
+						"z": 4,
+						"horizontal": false
+					},
+					{
+						"x": 1,
+						"z": 7,
+						"horizontal": false
+					},
+					{
+						"x": 1,
+						"z": 8,
+						"horizontal": false
 					}
 				]
 			},
@@ -145,6 +276,27 @@
 					}
 				]
 			},
+			"doors": {
+				"size_x": 13,
+				"size_z": 14,
+				"cells": [
+					{
+						"x": 4,
+						"z": 7,
+						"horizontal": false
+					},
+					{
+						"x": 1,
+						"z": 8,
+						"horizontal": false
+					},
+					{
+						"x": 4,
+						"z": 8,
+						"horizontal": false
+					}
+				]
+			},
 			"render": true,
 			"rooftop": true
 		},
@@ -163,6 +315,22 @@
 					{
 						"x": 3,
 						"z": 5
+					}
+				]
+			},
+			"doors": {
+				"size_x": 11,
+				"size_z": 11,
+				"cells": [
+					{
+						"x": 2,
+						"z": 7,
+						"horizontal": true
+					},
+					{
+						"x": 3,
+						"z": 7,
+						"horizontal": true
 					}
 				]
 			},
@@ -187,6 +355,17 @@
 					}
 				]
 			},
+			"doors": {
+				"size_x": 9,
+				"size_z": 10,
+				"cells": [
+					{
+						"x": 1,
+						"z": 6,
+						"horizontal": false
+					}
+				]
+			},
 			"render": true,
 			"rooftop": true
 		},
@@ -208,6 +387,22 @@
 					}
 				]
 			},
+			"doors": {
+				"size_x": 13,
+				"size_z": 14,
+				"cells": [
+					{
+						"x": 3,
+						"z": 5,
+						"horizontal": true
+					},
+					{
+						"x": 1,
+						"z": 8,
+						"horizontal": false
+					}
+				]
+			},
 			"render": true,
 			"rooftop": true
 		},
@@ -226,6 +421,27 @@
 					{
 						"x": 2,
 						"z": 11
+					}
+				]
+			},
+			"doors": {
+				"size_x": 13,
+				"size_z": 14,
+				"cells": [
+					{
+						"x": 4,
+						"z": 7,
+						"horizontal": false
+					},
+					{
+						"x": 1,
+						"z": 8,
+						"horizontal": false
+					},
+					{
+						"x": 4,
+						"z": 8,
+						"horizontal": false
 					}
 				]
 			},
@@ -268,6 +484,22 @@
 					{
 						"x": 6,
 						"z": 8
+					}
+				]
+			},
+			"doors": {
+				"size_x": 15,
+				"size_z": 12,
+				"cells": [
+					{
+						"x": 2,
+						"z": 2,
+						"horizontal": true
+					},
+					{
+						"x": 9,
+						"z": 6,
+						"horizontal": true
 					}
 				]
 			},
@@ -376,6 +608,22 @@
 					}
 				]
 			},
+			"doors": {
+				"size_x": 18,
+				"size_z": 19,
+				"cells": [
+					{
+						"x": 4,
+						"z": 6,
+						"horizontal": true
+					},
+					{
+						"x": 7,
+						"z": 9,
+						"horizontal": false
+					}
+				]
+			},
 			"render": true,
 			"rooftop": true
 		},
@@ -418,6 +666,17 @@
 					}
 				]
 			},
+			"doors": {
+				"size_x": 13,
+				"size_z": 9,
+				"cells": [
+					{
+						"x": 1,
+						"z": 4,
+						"horizontal": false
+					}
+				]
+			},
 			"render": true,
 			"rooftop": true
 		},
@@ -457,6 +716,27 @@
 					{
 						"x": 6,
 						"z": 13
+					}
+				]
+			},
+			"doors": {
+				"size_x": 14,
+				"size_z": 18,
+				"cells": [
+					{
+						"x": 9,
+						"z": 9,
+						"horizontal": false
+					},
+					{
+						"x": 2,
+						"z": 10,
+						"horizontal": true
+					},
+					{
+						"x": 3,
+						"z": 10,
+						"horizontal": true
 					}
 				]
 			},
@@ -523,6 +803,22 @@
 					}
 				]
 			},
+			"doors": {
+				"size_x": 13,
+				"size_z": 15,
+				"cells": [
+					{
+						"x": 3,
+						"z": 5,
+						"horizontal": true
+					},
+					{
+						"x": 9,
+						"z": 5,
+						"horizontal": true
+					}
+				]
+			},
 			"render": true,
 			"rooftop": true
 		},
@@ -541,6 +837,17 @@
 					{
 						"x": 7,
 						"z": 8
+					}
+				]
+			},
+			"doors": {
+				"size_x": 15,
+				"size_z": 12,
+				"cells": [
+					{
+						"x": 7,
+						"z": 10,
+						"horizontal": true
 					}
 				]
 			},
@@ -583,6 +890,17 @@
 					{
 						"x": 4,
 						"z": 5
+					}
+				]
+			},
+			"doors": {
+				"size_x": 22,
+				"size_z": 27,
+				"cells": [
+					{
+						"x": 11,
+						"z": 3,
+						"horizontal": true
 					}
 				]
 			},
@@ -928,6 +1246,32 @@
 					}
 				]
 			},
+			"doors": {
+				"size_x": 16,
+				"size_z": 21,
+				"cells": [
+					{
+						"x": 3,
+						"z": 14,
+						"horizontal": true
+					},
+					{
+						"x": 4,
+						"z": 14,
+						"horizontal": true
+					},
+					{
+						"x": 7,
+						"z": 14,
+						"horizontal": false
+					},
+					{
+						"x": 14,
+						"z": 16,
+						"horizontal": false
+					}
+				]
+			},
 			"render": true,
 			"rooftop": true
 		},
@@ -988,6 +1332,17 @@
 					}
 				]
 			},
+			"doors": {
+				"size_x": 12,
+				"size_z": 17,
+				"cells": [
+					{
+						"x": 3,
+						"z": 10,
+						"horizontal": true
+					}
+				]
+			},
 			"render": true,
 			"rooftop": true
 		},
@@ -1005,6 +1360,32 @@
 					{
 						"x": 5,
 						"z": 13
+					}
+				]
+			},
+			"doors": {
+				"size_x": 11,
+				"size_z": 16,
+				"cells": [
+					{
+						"x": 1,
+						"z": 12,
+						"horizontal": false
+					},
+					{
+						"x": 9,
+						"z": 12,
+						"horizontal": false
+					},
+					{
+						"x": 1,
+						"z": 13,
+						"horizontal": false
+					},
+					{
+						"x": 9,
+						"z": 13,
+						"horizontal": false
 					}
 				]
 			},
@@ -1045,6 +1426,27 @@
 					{
 						"x": 6,
 						"z": 6
+					}
+				]
+			},
+			"doors": {
+				"size_x": 15,
+				"size_z": 11,
+				"cells": [
+					{
+						"x": 9,
+						"z": 6,
+						"horizontal": false
+					},
+					{
+						"x": 4,
+						"z": 9,
+						"horizontal": true
+					},
+					{
+						"x": 8,
+						"z": 9,
+						"horizontal": true
 					}
 				]
 			},
@@ -1578,6 +1980,62 @@
 					}
 				]
 			},
+			"doors": {
+				"size_x": 30,
+				"size_z": 12,
+				"cells": [
+					{
+						"x": 4,
+						"z": 2,
+						"horizontal": false
+					},
+					{
+						"x": 25,
+						"z": 2,
+						"horizontal": false
+					},
+					{
+						"x": 12,
+						"z": 4,
+						"horizontal": true
+					},
+					{
+						"x": 18,
+						"z": 4,
+						"horizontal": true
+					},
+					{
+						"x": 10,
+						"z": 7,
+						"horizontal": true
+					},
+					{
+						"x": 20,
+						"z": 7,
+						"horizontal": true
+					},
+					{
+						"x": 12,
+						"z": 8,
+						"horizontal": false
+					},
+					{
+						"x": 18,
+						"z": 8,
+						"horizontal": false
+					},
+					{
+						"x": 4,
+						"z": 9,
+						"horizontal": false
+					},
+					{
+						"x": 26,
+						"z": 9,
+						"horizontal": false
+					}
+				]
+			},
 			"render": true,
 			"rooftop": true
 		},
@@ -1638,6 +2096,22 @@
 					}
 				]
 			},
+			"doors": {
+				"size_x": 16,
+				"size_z": 8,
+				"cells": [
+					{
+						"x": 3,
+						"z": 6,
+						"horizontal": true
+					},
+					{
+						"x": 12,
+						"z": 6,
+						"horizontal": true
+					}
+				]
+			},
 			"render": true,
 			"rooftop": true
 		},
@@ -1658,6 +2132,17 @@
 					}
 				]
 			},
+			"doors": {
+				"size_x": 7,
+				"size_z": 8,
+				"cells": [
+					{
+						"x": 3,
+						"z": 6,
+						"horizontal": true
+					}
+				]
+			},
 			"render": true,
 			"rooftop": true
 		},
@@ -1675,6 +2160,22 @@
 					{
 						"x": 1,
 						"z": 6
+					}
+				]
+			},
+			"doors": {
+				"size_x": 8,
+				"size_z": 11,
+				"cells": [
+					{
+						"x": 2,
+						"z": 8,
+						"horizontal": false
+					},
+					{
+						"x": 5,
+						"z": 8,
+						"horizontal": false
 					}
 				]
 			},
@@ -1901,6 +2402,22 @@
 			"category": "walls",
 			"emoji": "🧱",
 			"subcategory": "cobble",
+			"doors": {
+				"size_x": 6,
+				"size_z": 8,
+				"cells": [
+					{
+						"x": 2,
+						"z": 3,
+						"horizontal": false
+					},
+					{
+						"x": 2,
+						"z": 4,
+						"horizontal": false
+					}
+				]
+			},
 			"render": true,
 			"rooftop": true
 		},

@@ -2,48 +2,91 @@
    (extracted from the game by minecraft-library/font-generator; "Copyright
    Mojang AB"); Unifont is the fallback the game itself uses for characters
    its font lacks (SIL OFL 1.1 / GPLv2+ with font embedding exception).
-   Converted to woff2 from the .otf originals - same glyphs, ~5x smaller.
-   Browsers only download a face when the page actually uses it, so italic
-   and the full Unifont are usually never fetched (see "Unifont UI"). */
+   Converted to woff2 from the .otf originals and split by
+   scripts/subset_fonts.py. */
+/* fonts:start - written by scripts/subset_fonts.py; edit that, not this */
+/* Each font is split by unicode-range so a visit downloads only the parts
+   whose characters the page shows: the Minecraft font's core (Latin and
+   the site's own characters) and ext (the rest), then Unifont - the
+   game's own fallback - for what the Minecraft font lacks: Unifont UI for
+   the site's own text, the full font for anything users type. */
+/* In neither font (left to the system's fonts): U+FE0F, U+1F309, U+1F319, U+1F334, U+1F338, U+1F33E-1F33F, U+1F373, U+1F37A, U+1F393, U+1F3A8, U+1F3D7, U+1F3DB, U+1F3DF-1F3E0, U+1F3E5, U+1F3EB, U+1F404, U+1F407, U+1F411, U+1F414, U+1F416, U+1F41D, U+1F434, U+1F4A7, U+1F4DA, U+1F4E6, U+1F52E, U+1F688, U+1F697, U+1F69D, U+1F6B6, U+1F6D2, U+1F6E0, U+1F6E3, U+1FA96, U+1FAA8 */
 @font-face {
 	font-family: "Minecraft";
-	src: url("fonts/minecraft-regular.woff2") format("woff2");
+	src: url("fonts/minecraft-regular-core.woff2") format("woff2");
 	font-weight: 400;
 	font-style: normal;
+	unicode-range: U+0001-007F, U+00A0-017F, U+2000-2070, U+2074-2075, U+2080-2082, U+2084, U+20AA, U+2139, U+2191, U+21BB, U+2212, U+2229, U+2317-2318, U+248A, U+248C, U+2490, U+2492, U+2494, U+2496, U+2501, U+254B, U+2571-2572, U+25A0-25A1, U+25B2, U+2600, U+2640, U+2642, U+267B, U+2692-2693, U+2697, U+26A0, U+26CF, U+26FA, U+2705, U+2753, U+2922, U+2AE5, U+2AED, U+FF08-FF09, U+FF0B, U+FF1A, U+1F3A3, U+1F3F9, U+1F525, U+1F6E1, U+1F956, U+1F9EA, U+1F9F1, U+1F9FA, U+1FA93;
 	font-display: swap;
 }
 
 @font-face {
 	font-family: "Minecraft";
-	src: url("fonts/minecraft-bold.woff2") format("woff2");
+	src: url("fonts/minecraft-regular-ext.woff2") format("woff2");
+	font-weight: 400;
+	font-style: normal;
+	unicode-range: U+0080-009F, U+0180-07FF, U+0900-097F, U+0D00-0E7F, U+0F00-0FFF, U+10A0-137F, U+15E1, U+15FA, U+1614, U+16A0-16F8, U+1800-18AF, U+1D00-1FFF, U+2071-2073, U+2076-207F, U+2083, U+2085-20A9, U+20AB-2138, U+213A-2190, U+2192-21BA, U+21BC-2211, U+2213-2228, U+222A-2316, U+2319-2489, U+248B, U+248D-248F, U+2491, U+2493, U+2495, U+2497-2500, U+2502-254A, U+254C-2570, U+2573-259F, U+25A2-25B1, U+25B3-25FF, U+2601-263F, U+2641, U+2643-267A, U+267C-2691, U+2694-2696, U+2698-269F, U+26A1-26CE, U+26D0-26F9, U+26FB-2704, U+2706-2752, U+2754-2921, U+2923-2AE4, U+2AE6-2AEC, U+2AEE-2D25, U+2E00-2E7F, U+3012, U+3125, U+A000-A4CF, U+A500-A63F, U+A680-A697, U+A720-A7FF, U+AA00-AA5F, U+AB30-AB6F, U+FB00-FB4F, U+FE20-FE2F, U+FE50-FE6F, U+FF00-FF07, U+FF0A, U+FF0C-FF19, U+FF1B-FFFD, U+10330-1034A, U+1F30A, U+1F327, U+1F356, U+1F514, U+1F531, U+1F5E1, U+1F900-1F955, U+1F957-1F9E9, U+1F9EB-1F9F0, U+1F9F2-1F9F9, U+1F9FB-1F9FF, U+1FAA3;
+	font-display: swap;
+}
+
+@font-face {
+	font-family: "Minecraft";
+	src: url("fonts/minecraft-bold-core.woff2") format("woff2");
 	font-weight: 700;
 	font-style: normal;
+	unicode-range: U+0001-007F, U+00A0-017F, U+2000-2070, U+2074-2075, U+2080-2082, U+2084, U+20AA, U+2139, U+2191, U+21BB, U+2212, U+2229, U+2317-2318, U+248A, U+248C, U+2490, U+2492, U+2494, U+2496, U+2501, U+254B, U+2571-2572, U+25A0-25A1, U+25B2, U+2600, U+2640, U+2642, U+267B, U+2692-2693, U+2697, U+26A0, U+26CF, U+26FA, U+2705, U+2753, U+2922, U+2AE5, U+2AED, U+FF08-FF09, U+FF0B, U+FF1A, U+1F3A3, U+1F3F9, U+1F525, U+1F6E1, U+1F956, U+1F9EA, U+1F9F1, U+1F9FA, U+1FA93;
 	font-display: swap;
 }
 
 @font-face {
 	font-family: "Minecraft";
-	src: url("fonts/minecraft-italic.woff2") format("woff2");
+	src: url("fonts/minecraft-bold-ext.woff2") format("woff2");
+	font-weight: 700;
+	font-style: normal;
+	unicode-range: U+0080-009F, U+0180-07FF, U+0900-097F, U+0D00-0E7F, U+0F00-0FFF, U+10A0-137F, U+15E1, U+15FA, U+1614, U+16A0-16F8, U+1800-18AF, U+1D00-1FFF, U+2071-2073, U+2076-207F, U+2083, U+2085-20A9, U+20AB-2138, U+213A-2190, U+2192-21BA, U+21BC-2211, U+2213-2228, U+222A-2316, U+2319-2489, U+248B, U+248D-248F, U+2491, U+2493, U+2495, U+2497-2500, U+2502-254A, U+254C-2570, U+2573-259F, U+25A2-25B1, U+25B3-25FF, U+2601-263F, U+2641, U+2643-267A, U+267C-2691, U+2694-2696, U+2698-269F, U+26A1-26CE, U+26D0-26F9, U+26FB-2704, U+2706-2752, U+2754-2921, U+2923-2AE4, U+2AE6-2AEC, U+2AEE-2D25, U+2E00-2E7F, U+3012, U+3125, U+A000-A4CF, U+A500-A63F, U+A680-A697, U+A720-A7FF, U+AA00-AA5F, U+AB30-AB6F, U+FB00-FB4F, U+FE20-FE2F, U+FE50-FE6F, U+FF00-FF07, U+FF0A, U+FF0C-FF19, U+FF1B-FFFD, U+10330-1034A, U+1F30A, U+1F327, U+1F356, U+1F514, U+1F531, U+1F5E1, U+1F900-1F955, U+1F957-1F9E9, U+1F9EB-1F9F0, U+1F9F2-1F9F9, U+1F9FB-1F9FF, U+1FAA3;
+	font-display: swap;
+}
+
+@font-face {
+	font-family: "Minecraft";
+	src: url("fonts/minecraft-italic-core.woff2") format("woff2");
 	font-weight: 400;
 	font-style: italic;
+	unicode-range: U+0001-007F, U+00A0-017F, U+2000-2070, U+2074-2075, U+2080-2082, U+2084, U+20AA, U+2139, U+2191, U+21BB, U+2212, U+2229, U+2317-2318, U+248A, U+248C, U+2490, U+2492, U+2494, U+2496, U+2501, U+254B, U+2571-2572, U+25A0-25A1, U+25B2, U+2600, U+2640, U+2642, U+267B, U+2692-2693, U+2697, U+26A0, U+26CF, U+26FA, U+2705, U+2753, U+2922, U+2AE5, U+2AED, U+FF08-FF09, U+FF0B, U+FF1A, U+1F3A3, U+1F3F9, U+1F525, U+1F6E1, U+1F956, U+1F9EA, U+1F9F1, U+1F9FA, U+1FA93;
 	font-display: swap;
 }
 
 @font-face {
 	font-family: "Minecraft";
-	src: url("fonts/minecraft-bold-italic.woff2") format("woff2");
-	font-weight: 700;
+	src: url("fonts/minecraft-italic-ext.woff2") format("woff2");
+	font-weight: 400;
 	font-style: italic;
+	unicode-range: U+0080-009F, U+0180-07FF, U+0900-097F, U+0D00-0E7F, U+0F00-0FFF, U+10A0-137F, U+15E1, U+15FA, U+1614, U+16A0-16F8, U+1800-18AF, U+1D00-1FFF, U+2071-2073, U+2076-207F, U+2083, U+2085-20A9, U+20AB-2138, U+213A-2190, U+2192-21BA, U+21BC-2211, U+2213-2228, U+222A-2316, U+2319-2489, U+248B, U+248D-248F, U+2491, U+2493, U+2495, U+2497-2500, U+2502-254A, U+254C-2570, U+2573-259F, U+25A2-25B1, U+25B3-25FF, U+2601-263F, U+2641, U+2643-267A, U+267C-2691, U+2694-2696, U+2698-269F, U+26A1-26CE, U+26D0-26F9, U+26FB-2704, U+2706-2752, U+2754-2921, U+2923-2AE4, U+2AE6-2AEC, U+2AEE-2D25, U+2E00-2E7F, U+3012, U+3125, U+A000-A4CF, U+A500-A63F, U+A680-A697, U+A720-A7FF, U+AA00-AA5F, U+AB30-AB6F, U+FB00-FB4F, U+FE20-FE2F, U+FE50-FE6F, U+FF00-FF07, U+FF0A, U+FF0C-FF19, U+FF1B-FFFD, U+10330-1034A, U+1F30A, U+1F327, U+1F356, U+1F514, U+1F531, U+1F5E1, U+1F900-1F955, U+1F957-1F9E9, U+1F9EB-1F9F0, U+1F9F2-1F9F9, U+1F9FB-1F9FF, U+1FAA3;
 	font-display: swap;
 }
 
-/* Just the Unifont glyphs the planner's own text needs (the Chinese in some
-   style names) - a few KB, so showing the style picker doesn't fetch all of
-   Unifont. Made, with this unicode-range, by scripts/subset_ui_font.py. */
+@font-face {
+	font-family: "Minecraft";
+	src: url("fonts/minecraft-bold-italic-core.woff2") format("woff2");
+	font-weight: 700;
+	font-style: italic;
+	unicode-range: U+0001-007F, U+00A0-017F, U+2000-2070, U+2074-2075, U+2080-2082, U+2084, U+20AA, U+2139, U+2191, U+21BB, U+2212, U+2229, U+2317-2318, U+248A, U+248C, U+2490, U+2492, U+2494, U+2496, U+2501, U+254B, U+2571-2572, U+25A0-25A1, U+25B2, U+2600, U+2640, U+2642, U+267B, U+2692-2693, U+2697, U+26A0, U+26CF, U+26FA, U+2705, U+2753, U+2922, U+2AE5, U+2AED, U+FF08-FF09, U+FF0B, U+FF1A, U+1F3A3, U+1F3F9, U+1F525, U+1F6E1, U+1F956, U+1F9EA, U+1F9F1, U+1F9FA, U+1FA93;
+	font-display: swap;
+}
+
+@font-face {
+	font-family: "Minecraft";
+	src: url("fonts/minecraft-bold-italic-ext.woff2") format("woff2");
+	font-weight: 700;
+	font-style: italic;
+	unicode-range: U+0080-009F, U+0180-07FF, U+0900-097F, U+0D00-0E7F, U+0F00-0FFF, U+10A0-137F, U+15E1, U+15FA, U+1614, U+16A0-16F8, U+1800-18AF, U+1D00-1FFF, U+2071-2073, U+2076-207F, U+2083, U+2085-20A9, U+20AB-2138, U+213A-2190, U+2192-21BA, U+21BC-2211, U+2213-2228, U+222A-2316, U+2319-2489, U+248B, U+248D-248F, U+2491, U+2493, U+2495, U+2497-2500, U+2502-254A, U+254C-2570, U+2573-259F, U+25A2-25B1, U+25B3-25FF, U+2601-263F, U+2641, U+2643-267A, U+267C-2691, U+2694-2696, U+2698-269F, U+26A1-26CE, U+26D0-26F9, U+26FB-2704, U+2706-2752, U+2754-2921, U+2923-2AE4, U+2AE6-2AEC, U+2AEE-2D25, U+2E00-2E7F, U+3012, U+3125, U+A000-A4CF, U+A500-A63F, U+A680-A697, U+A720-A7FF, U+AA00-AA5F, U+AB30-AB6F, U+FB00-FB4F, U+FE20-FE2F, U+FE50-FE6F, U+FF00-FF07, U+FF0A, U+FF0C-FF19, U+FF1B-FFFD, U+10330-1034A, U+1F30A, U+1F327, U+1F356, U+1F514, U+1F531, U+1F5E1, U+1F900-1F955, U+1F957-1F9E9, U+1F9EB-1F9F0, U+1F9F2-1F9F9, U+1F9FB-1F9FF, U+1FAA3;
+	font-display: swap;
+}
+
 @font-face {
 	font-family: "Unifont UI";
 	src: url("fonts/unifont-ui.woff2") format("woff2");
-	unicode-range: U+4E95, U+56ED, U+57CE, U+5CAD, U+5E02, U+65B0, U+6797, U+9752;
+	unicode-range: U+3010-3011, U+3112, U+3127, U+31D5, U+31D7, U+4E00, U+4E0B, U+4E0E, U+4E19, U+4E2D, U+4E30, U+4E34, U+4E39, U+4E59, U+4E66, U+4E8C, U+4E94-4E95, U+4EAD-4EAE, U+4EBA, U+4ED3, U+4ED9, U+4F4E-4F4F, U+4F53, U+4F5C, U+4FBF, U+503E, U+5047, U+50CF, U+5149, U+5154, U+5168, U+516B, U+516D, U+5175, U+5185, U+519C, U+51B6, U+51DD, U+51F8, U+5305, U+5320, U+533B, U+5341, U+534A, U+5355, U+5367, U+536B, U+5385, U+53A8, U+53CC, U+53D1, U+53EF-53F0, U+53F3, U+53F8, U+5411, U+541F, U+54E8, U+5668, U+56DB, U+56ED, U+56F4, U+56FE, U+5708, U+571F, U+5730, U+573A, U+574A, U+5757, U+5782, U+578B, U+57CE, U+57F9, U+5806, U+5854, U+5893, U+5899, U+58F0, U+5916, U+5927, U+592A, U+5934, U+5947, U+5B50, U+5B57, U+5B66, U+5B85, U+5B98, U+5B9D, U+5BA4, U+5C0F, U+5C16, U+5C40, U+5C42, U+5C4B, U+5C5E, U+5C71, U+5CAD, U+5CB8, U+5CED, U+5CF0, U+5DE5-5DE6, U+5DE8, U+5E02, U+5E06, U+5E08, U+5E26, U+5E76, U+5E7B, U+5E7F, U+5E84, U+5E93, U+5E97, U+5E9C, U+5EA6, U+5ECA, U+5EFA, U+5F02, U+5F0F, U+5F62, U+5FEB, U+6028, U+60AC, U+6218, U+6237, U+623F, U+624B, U+626D, U+6284, U+6295, U+62A4, U+62F1, U+638C, U+6392, U+63A8, U+6512, U+653F, U+6597, U+659C, U+65B0, U+65B9, U+65E0, U+660E, U+666E, U+66FC, U+6708-6709, U+6728, U+672F, U+673A, U+677E, U+6781, U+6797, U+679C, U+67B6, U+67CF, U+67D3, U+67F1, U+67FF, U+6811, U+6821, U+683C, U+683E, U+6842-6843, U+6865, U+6885, U+68AF-68B0, U+690D, U+697C, U+6995, U+6A90, U+6B47, U+6C11, U+6C34, U+6C99, U+6CB3, U+6CE1, U+6CE5, U+6CEA, U+6D46, U+6D77, U+6DF7, U+6E14, U+6E29, U+6E38, U+6EE1, U+706B, U+706F, U+7075, U+7089, U+70BC, U+70D8, U+70E7, U+70F9, U+70FD, U+7248, U+724C, U+725B, U+72EE, U+732A, U+738B, U+73BB, U+7483, U+7518, U+7530-7533, U+754C, U+767D, U+7684, U+76F4, U+77F3, U+77FF, U+7801, U+7816, U+788E, U+795E, U+79CD, U+7A3F, U+7A7A, U+7AD9, U+7AF9, U+7B14, U+7B51, U+7B5B, U+7C89, U+7EA2, U+7EA7, U+7EBA, U+7EC7, U+7EDF, U+7EEF, U+7F20, U+7F3A, U+7F8A, U+80A5, U+822B, U+8239, U+827A, U+82B1, U+82D1, U+8336, U+8349, U+8350, U+83CC, U+83DC, U+8425, U+84B8, U+8513, U+8517, U+85E4, U+8702, U+8857, U+8865, U+88C5, U+89C2, U+89D2, U+8BD7, U+8BE1, U+8C46, U+8DEF, U+8F66, U+8F69, U+8F6C, U+8FD1, U+8FDE, U+9012, U+901A, U+9053, U+9152, U+91CD, U+91D1, U+949F, U+94C1, U+9523, U+9542, U+95E8, U+9644, U+9661-9662, U+9675, U+9752, U+9762, U+9776, U+9910, U+996A, U+996D, U+9970, U+9986, U+9A6C, U+9AD8, U+9B54, U+9C7C, U+9E21, U+9E3F, U+9F0E, U+9F13;
 	font-display: swap;
 }
 
@@ -52,6 +95,7 @@
 	src: url("fonts/unifont.woff2") format("woff2");
 	font-display: swap;
 }
+/* fonts:end */
 
 /* ====================================================================== */
 /* Minecraft UI kit                                                       */

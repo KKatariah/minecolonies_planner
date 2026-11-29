@@ -89,7 +89,7 @@ export function getRooftopDataFile(shape) {
 // ---------- per-level materials ----------
 
 // Each style's levels file (styles/<id>.levels.json, written by
-// scripts/style-levels.js): { "<shape id>": [{ level, materials,
+// scripts/style-files.js): { "<shape id>": [{ level, materials,
 // upgradeCost }, ...] }. Only the cost panel needs it and it's most of a
 // style's data, so it's fetched the first time it's asked for.
 const levelsCache = new Map(); // style id -> Promise<object>

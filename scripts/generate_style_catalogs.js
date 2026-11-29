@@ -15,7 +15,7 @@
 const fs = require("fs");
 const path = require("path");
 const { PACKS, REPO_ROOT, blueprintRoot, buildCatalog } = require("./style-packs.js");
-const { writeLevelsFile } = require("./style-levels.js");
+const { writeLevelsFile, writeStyleFile } = require("./style-files.js");
 
 const root = blueprintRoot();
 const only = new Set(process.argv.slice(2));
@@ -31,11 +31,11 @@ for (const pack of PACKS) {
 	const previous = new Map((fs.existsSync(file) ? JSON.parse(fs.readFileSync(file, "utf8")).shapes : []).map((shape) => [shape.id, shape]));
 	for (const shape of catalog.shapes) {
 		const before = previous.get(shape.id);
-		for (const key of ["huts", "render", "rooftop"]) if (before?.[key] !== undefined) shape[key] = before[key];
+		for (const key of ["huts", "doors", "render", "rooftop"]) if (before?.[key] !== undefined) shape[key] = before[key];
 	}
-	// Per-level materials go to styles/<id>.levels.json (scripts/style-levels.js).
+	// Per-level materials go to styles/<id>.levels.json (scripts/style-files.js).
 	writeLevelsFile(pack.id, catalog.shapes);
-	fs.writeFileSync(file, JSON.stringify(catalog, null, "\t") + "\n");
+	writeStyleFile(`styles/${pack.id}.json`, catalog);
 	const byCategory = {};
 	for (const shape of catalog.shapes) byCategory[shape.category] = (byCategory[shape.category] || 0) + 1;
 	console.log(

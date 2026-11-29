@@ -1022,6 +1022,32 @@
 					}
 				]
 			},
+			"doors": {
+				"size_x": 32,
+				"size_z": 24,
+				"cells": [
+					{
+						"x": 19,
+						"z": 4,
+						"horizontal": true
+					},
+					{
+						"x": 20,
+						"z": 4,
+						"horizontal": true
+					},
+					{
+						"x": 19,
+						"z": 19,
+						"horizontal": true
+					},
+					{
+						"x": 20,
+						"z": 19,
+						"horizontal": true
+					}
+				]
+			},
 			"render": true,
 			"rooftop": true
 		},
@@ -1119,6 +1145,17 @@
 					{
 						"x": 7,
 						"z": 10
+					}
+				]
+			},
+			"doors": {
+				"size_x": 14,
+				"size_z": 18,
+				"cells": [
+					{
+						"x": 10,
+						"z": 13,
+						"horizontal": false
 					}
 				]
 			},
@@ -1437,6 +1474,37 @@
 					}
 				]
 			},
+			"doors": {
+				"size_x": 25,
+				"size_z": 27,
+				"cells": [
+					{
+						"x": 4,
+						"z": 8,
+						"horizontal": true
+					},
+					{
+						"x": 8,
+						"z": 8,
+						"horizontal": true
+					},
+					{
+						"x": 12,
+						"z": 8,
+						"horizontal": true
+					},
+					{
+						"x": 16,
+						"z": 8,
+						"horizontal": true
+					},
+					{
+						"x": 20,
+						"z": 8,
+						"horizontal": true
+					}
+				]
+			},
 			"render": true,
 			"rooftop": true
 		},
@@ -1454,6 +1522,102 @@
 					{
 						"x": 21,
 						"z": 24
+					}
+				]
+			},
+			"doors": {
+				"size_x": 38,
+				"size_z": 38,
+				"cells": [
+					{
+						"x": 13,
+						"z": 10,
+						"horizontal": true
+					},
+					{
+						"x": 18,
+						"z": 10,
+						"horizontal": true
+					},
+					{
+						"x": 19,
+						"z": 10,
+						"horizontal": true
+					},
+					{
+						"x": 24,
+						"z": 10,
+						"horizontal": true
+					},
+					{
+						"x": 10,
+						"z": 13,
+						"horizontal": false
+					},
+					{
+						"x": 27,
+						"z": 13,
+						"horizontal": false
+					},
+					{
+						"x": 18,
+						"z": 14,
+						"horizontal": true
+					},
+					{
+						"x": 19,
+						"z": 14,
+						"horizontal": true
+					},
+					{
+						"x": 14,
+						"z": 18,
+						"horizontal": false
+					},
+					{
+						"x": 23,
+						"z": 18,
+						"horizontal": false
+					},
+					{
+						"x": 14,
+						"z": 19,
+						"horizontal": false
+					},
+					{
+						"x": 23,
+						"z": 19,
+						"horizontal": false
+					},
+					{
+						"x": 18,
+						"z": 23,
+						"horizontal": true
+					},
+					{
+						"x": 19,
+						"z": 23,
+						"horizontal": true
+					},
+					{
+						"x": 10,
+						"z": 24,
+						"horizontal": false
+					},
+					{
+						"x": 27,
+						"z": 24,
+						"horizontal": false
+					},
+					{
+						"x": 13,
+						"z": 27,
+						"horizontal": true
+					},
+					{
+						"x": 24,
+						"z": 27,
+						"horizontal": true
 					}
 				]
 			},
@@ -1497,6 +1661,37 @@
 					}
 				]
 			},
+			"doors": {
+				"size_x": 26,
+				"size_z": 27,
+				"cells": [
+					{
+						"x": 18,
+						"z": 4,
+						"horizontal": false
+					},
+					{
+						"x": 18,
+						"z": 8,
+						"horizontal": false
+					},
+					{
+						"x": 18,
+						"z": 12,
+						"horizontal": false
+					},
+					{
+						"x": 18,
+						"z": 16,
+						"horizontal": false
+					},
+					{
+						"x": 18,
+						"z": 20,
+						"horizontal": false
+					}
+				]
+			},
 			"render": true,
 			"rooftop": true
 		},
@@ -1517,6 +1712,32 @@
 					}
 				]
 			},
+			"doors": {
+				"size_x": 11,
+				"size_z": 11,
+				"cells": [
+					{
+						"x": 5,
+						"z": 1,
+						"horizontal": true
+					},
+					{
+						"x": 1,
+						"z": 5,
+						"horizontal": false
+					},
+					{
+						"x": 9,
+						"z": 5,
+						"horizontal": false
+					},
+					{
+						"x": 5,
+						"z": 9,
+						"horizontal": true
+					}
+				]
+			},
 			"render": true,
 			"rooftop": true
 		},
@@ -1534,6 +1755,52 @@
 					{
 						"x": 2,
 						"z": 5
+					}
+				]
+			},
+			"doors": {
+				"size_x": 12,
+				"size_z": 12,
+				"cells": [
+					{
+						"x": 5,
+						"z": 1,
+						"horizontal": true
+					},
+					{
+						"x": 6,
+						"z": 1,
+						"horizontal": true
+					},
+					{
+						"x": 1,
+						"z": 5,
+						"horizontal": false
+					},
+					{
+						"x": 10,
+						"z": 5,
+						"horizontal": false
+					},
+					{
+						"x": 1,
+						"z": 6,
+						"horizontal": false
+					},
+					{
+						"x": 10,
+						"z": 6,
+						"horizontal": false
+					},
+					{
+						"x": 5,
+						"z": 10,
+						"horizontal": true
+					},
+					{
+						"x": 6,
+						"z": 10,
+						"horizontal": true
 					}
 				]
 			},

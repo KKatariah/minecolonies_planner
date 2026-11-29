@@ -7,7 +7,9 @@ const http = require("http");
 const fs = require("fs");
 const path = require("path");
 
-const ROOT = path.join(__dirname, "..");
+// SITE_ROOT serves another folder instead, e.g. the bundled site the
+// deploy builds (scripts/build_site.js), to test that.
+const ROOT = process.env.SITE_ROOT ? path.resolve(process.env.SITE_ROOT) : path.join(__dirname, "..");
 const PORT = Number(process.env.PORT) || 4173;
 
 const MIME_TYPES = {
@@ -17,6 +19,8 @@ const MIME_TYPES = {
 	".json": "application/json; charset=utf-8",
 	".png": "image/png",
 	".jpg": "image/jpeg",
+	".webp": "image/webp",
+	".map": "application/json; charset=utf-8",
 	".jpeg": "image/jpeg",
 	".svg": "image/svg+xml",
 	".woff2": "font/woff2",

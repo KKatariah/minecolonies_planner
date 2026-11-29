@@ -1,7 +1,13 @@
 // Assembles the published site: copies just the files the pages use into
 // an output folder, for the deploy job in .github/workflows/test.yml.
 //
-//   node scripts/build_site.js _site
+//   node scripts/build_site.js [--bundle] _site
+//
+// --bundle also replaces each page's entry script with one minified file of
+// it and everything it imports (esbuild, a dev dependency): one request
+// instead of ~50, about a third the size. Locally the pages still run
+// straight from source; only the deployed copy is bundled. The unbundled
+// modules stay published too (the terrain worker loads its own).
 //
 // The repo root is the site (no build step), but it also holds tests,
 // scripts and tooling that needn't be public, and GitHub Pages caps a site
@@ -65,14 +71,57 @@ function buildSite(outDir) {
 	return { files: files.length, bytes };
 }
 
-if (require.main === module) {
-	const outDir = process.argv[2];
-	if (!outDir) {
-		console.error("Usage: node scripts/build_site.js <output folder>");
-		process.exit(1);
-	}
-	const { files, bytes } = buildSite(path.resolve(outDir));
-	console.log(`${files} files, ${(bytes / 1024 / 1024).toFixed(1)} MB -> ${outDir}`);
+// Each root page's entry module (its one <script type="module" src>).
+function pageEntries() {
+	return fs
+		.readdirSync(REPO_ROOT)
+		.filter((f) => f.endsWith(".html"))
+		.map((page) => /<script[^>]*type="module"[^>]*src="([^"]+)"/.exec(fs.readFileSync(path.join(REPO_ROOT, page), "utf8"))?.[1])
+		.filter(Boolean);
 }
 
-module.exports = { siteFiles, buildSite };
+// Overwrites each page's entry script in outDir with a minified bundle of
+// it, with a source map beside it. -> { [entry]: bytes }
+async function bundlePages(outDir) {
+	const esbuild = require("esbuild");
+	const sizes = {};
+	for (const entry of [...new Set(pageEntries())]) {
+		const outfile = path.join(outDir, entry);
+		await esbuild.build({
+			entryPoints: [path.join(REPO_ROOT, entry)],
+			outfile,
+			bundle: true,
+			format: "esm",
+			minify: true,
+			sourcemap: "linked",
+			target: "es2022",
+			logLevel: "warning",
+			allowOverwrite: true,
+		});
+		sizes[entry] = fs.statSync(outfile).size;
+	}
+	return sizes;
+}
+
+if (require.main === module) {
+	const args = process.argv.slice(2);
+	const outDir = args.find((arg) => !arg.startsWith("--"));
+	if (!outDir) {
+		console.error("Usage: node scripts/build_site.js [--bundle] <output folder>");
+		process.exit(1);
+	}
+	(async () => {
+		const { files, bytes } = buildSite(path.resolve(outDir));
+		console.log(`${files} files, ${(bytes / 1024 / 1024).toFixed(1)} MB -> ${outDir}`);
+		if (args.includes("--bundle")) {
+			for (const [entry, size] of Object.entries(await bundlePages(path.resolve(outDir)))) {
+				console.log(`bundled ${entry}: ${(size / 1024).toFixed(0)} KB`);
+			}
+		}
+	})().catch((error) => {
+		console.error(error);
+		process.exit(1);
+	});
+}
+
+module.exports = { siteFiles, buildSite, bundlePages };

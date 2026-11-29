@@ -19,6 +19,17 @@
 					}
 				]
 			},
+			"doors": {
+				"size_x": 15,
+				"size_z": 13,
+				"cells": [
+					{
+						"x": 6,
+						"z": 8,
+						"horizontal": false
+					}
+				]
+			},
 			"render": true,
 			"rooftop": true
 		},
@@ -61,6 +72,22 @@
 					}
 				]
 			},
+			"doors": {
+				"size_x": 19,
+				"size_z": 19,
+				"cells": [
+					{
+						"x": 4,
+						"z": 8,
+						"horizontal": true
+					},
+					{
+						"x": 6,
+						"z": 14,
+						"horizontal": false
+					}
+				]
+			},
 			"render": true,
 			"rooftop": true
 		},
@@ -79,6 +106,17 @@
 					{
 						"x": 5,
 						"z": 11
+					}
+				]
+			},
+			"doors": {
+				"size_x": 15,
+				"size_z": 17,
+				"cells": [
+					{
+						"x": 8,
+						"z": 11,
+						"horizontal": false
 					}
 				]
 			},
@@ -103,6 +141,22 @@
 					}
 				]
 			},
+			"doors": {
+				"size_x": 17,
+				"size_z": 21,
+				"cells": [
+					{
+						"x": 11,
+						"z": 13,
+						"horizontal": true
+					},
+					{
+						"x": 6,
+						"z": 16,
+						"horizontal": false
+					}
+				]
+			},
 			"render": true,
 			"rooftop": true
 		},
@@ -121,6 +175,22 @@
 					{
 						"x": 3,
 						"z": 8
+					}
+				]
+			},
+			"doors": {
+				"size_x": 15,
+				"size_z": 22,
+				"cells": [
+					{
+						"x": 4,
+						"z": 7,
+						"horizontal": true
+					},
+					{
+						"x": 8,
+						"z": 17,
+						"horizontal": false
 					}
 				]
 			},
@@ -145,6 +215,17 @@
 					}
 				]
 			},
+			"doors": {
+				"size_x": 17,
+				"size_z": 19,
+				"cells": [
+					{
+						"x": 6,
+						"z": 14,
+						"horizontal": false
+					}
+				]
+			},
 			"render": true,
 			"rooftop": true
 		},
@@ -163,6 +244,22 @@
 					{
 						"x": 12,
 						"z": 9
+					}
+				]
+			},
+			"doors": {
+				"size_x": 17,
+				"size_z": 21,
+				"cells": [
+					{
+						"x": 11,
+						"z": 13,
+						"horizontal": true
+					},
+					{
+						"x": 6,
+						"z": 16,
+						"horizontal": false
 					}
 				]
 			},
@@ -187,6 +284,22 @@
 					}
 				]
 			},
+			"doors": {
+				"size_x": 15,
+				"size_z": 22,
+				"cells": [
+					{
+						"x": 4,
+						"z": 7,
+						"horizontal": true
+					},
+					{
+						"x": 8,
+						"z": 17,
+						"horizontal": false
+					}
+				]
+			},
 			"render": true,
 			"rooftop": true
 		},
@@ -205,6 +318,22 @@
 					{
 						"x": 3,
 						"z": 8
+					}
+				]
+			},
+			"doors": {
+				"size_x": 15,
+				"size_z": 22,
+				"cells": [
+					{
+						"x": 4,
+						"z": 7,
+						"horizontal": true
+					},
+					{
+						"x": 8,
+						"z": 17,
+						"horizontal": false
 					}
 				]
 			},
@@ -229,6 +358,17 @@
 					}
 				]
 			},
+			"doors": {
+				"size_x": 13,
+				"size_z": 13,
+				"cells": [
+					{
+						"x": 6,
+						"z": 8,
+						"horizontal": false
+					}
+				]
+			},
 			"render": true,
 			"rooftop": true
 		},
@@ -247,6 +387,22 @@
 					{
 						"x": 3,
 						"z": 9
+					}
+				]
+			},
+			"doors": {
+				"size_x": 15,
+				"size_z": 14,
+				"cells": [
+					{
+						"x": 10,
+						"z": 6,
+						"horizontal": true
+					},
+					{
+						"x": 6,
+						"z": 9,
+						"horizontal": false
 					}
 				]
 			},
@@ -271,6 +427,17 @@
 					}
 				]
 			},
+			"doors": {
+				"size_x": 21,
+				"size_z": 19,
+				"cells": [
+					{
+						"x": 12,
+						"z": 9,
+						"horizontal": false
+					}
+				]
+			},
 			"render": true,
 			"rooftop": true
 		},
@@ -289,6 +456,17 @@
 					{
 						"x": 4,
 						"z": 12
+					}
+				]
+			},
+			"doors": {
+				"size_x": 18,
+				"size_z": 20,
+				"cells": [
+					{
+						"x": 9,
+						"z": 14,
+						"horizontal": false
 					}
 				]
 			},
@@ -313,6 +491,17 @@
 					}
 				]
 			},
+			"doors": {
+				"size_x": 15,
+				"size_z": 13,
+				"cells": [
+					{
+						"x": 6,
+						"z": 8,
+						"horizontal": false
+					}
+				]
+			},
 			"render": true,
 			"rooftop": true
 		},
@@ -331,6 +520,17 @@
 					{
 						"x": 3,
 						"z": 8
+					}
+				]
+			},
+			"doors": {
+				"size_x": 13,
+				"size_z": 13,
+				"cells": [
+					{
+						"x": 6,
+						"z": 8,
+						"horizontal": false
 					}
 				]
 			},
@@ -355,6 +555,17 @@
 					}
 				]
 			},
+			"doors": {
+				"size_x": 17,
+				"size_z": 15,
+				"cells": [
+					{
+						"x": 8,
+						"z": 9,
+						"horizontal": false
+					}
+				]
+			},
 			"render": true,
 			"rooftop": true
 		},
@@ -373,6 +584,17 @@
 					{
 						"x": 3,
 						"z": 8
+					}
+				]
+			},
+			"doors": {
+				"size_x": 17,
+				"size_z": 13,
+				"cells": [
+					{
+						"x": 6,
+						"z": 8,
+						"horizontal": false
 					}
 				]
 			},
@@ -397,6 +619,17 @@
 					}
 				]
 			},
+			"doors": {
+				"size_x": 16,
+				"size_z": 13,
+				"cells": [
+					{
+						"x": 6,
+						"z": 8,
+						"horizontal": false
+					}
+				]
+			},
 			"render": true,
 			"rooftop": true
 		},
@@ -415,6 +648,17 @@
 					{
 						"x": 3,
 						"z": 8
+					}
+				]
+			},
+			"doors": {
+				"size_x": 16,
+				"size_z": 13,
+				"cells": [
+					{
+						"x": 6,
+						"z": 8,
+						"horizontal": false
 					}
 				]
 			},
@@ -439,6 +683,17 @@
 					}
 				]
 			},
+			"doors": {
+				"size_x": 15,
+				"size_z": 13,
+				"cells": [
+					{
+						"x": 6,
+						"z": 8,
+						"horizontal": false
+					}
+				]
+			},
 			"render": true,
 			"rooftop": true
 		},
@@ -457,6 +712,17 @@
 					{
 						"x": 3,
 						"z": 8
+					}
+				]
+			},
+			"doors": {
+				"size_x": 15,
+				"size_z": 13,
+				"cells": [
+					{
+						"x": 6,
+						"z": 8,
+						"horizontal": false
 					}
 				]
 			},
@@ -481,6 +747,17 @@
 					}
 				]
 			},
+			"doors": {
+				"size_x": 16,
+				"size_z": 13,
+				"cells": [
+					{
+						"x": 6,
+						"z": 8,
+						"horizontal": false
+					}
+				]
+			},
 			"render": true,
 			"rooftop": true
 		},
@@ -499,6 +776,17 @@
 					{
 						"x": 3,
 						"z": 8
+					}
+				]
+			},
+			"doors": {
+				"size_x": 13,
+				"size_z": 13,
+				"cells": [
+					{
+						"x": 6,
+						"z": 8,
+						"horizontal": false
 					}
 				]
 			},
@@ -523,6 +811,17 @@
 					}
 				]
 			},
+			"doors": {
+				"size_x": 15,
+				"size_z": 13,
+				"cells": [
+					{
+						"x": 6,
+						"z": 8,
+						"horizontal": false
+					}
+				]
+			},
 			"render": true,
 			"rooftop": true
 		},
@@ -544,6 +843,17 @@
 					}
 				]
 			},
+			"doors": {
+				"size_x": 13,
+				"size_z": 13,
+				"cells": [
+					{
+						"x": 6,
+						"z": 8,
+						"horizontal": false
+					}
+				]
+			},
 			"render": true,
 			"rooftop": true
 		},
@@ -562,6 +872,22 @@
 					{
 						"x": 5,
 						"z": 17
+					}
+				]
+			},
+			"doors": {
+				"size_x": 29,
+				"size_z": 23,
+				"cells": [
+					{
+						"x": 8,
+						"z": 18,
+						"horizontal": false
+					},
+					{
+						"x": 8,
+						"z": 19,
+						"horizontal": false
 					}
 				]
 			},
@@ -598,6 +924,22 @@
 			"category": "decoration",
 			"emoji": "🌿",
 			"subcategory": "misc",
+			"doors": {
+				"size_x": 13,
+				"size_z": 17,
+				"cells": [
+					{
+						"x": 4,
+						"z": 13,
+						"horizontal": false
+					},
+					{
+						"x": 4,
+						"z": 15,
+						"horizontal": false
+					}
+				]
+			},
 			"render": true,
 			"rooftop": true
 		},
@@ -620,6 +962,22 @@
 			"category": "decoration",
 			"emoji": "🌿",
 			"subcategory": "misc",
+			"doors": {
+				"size_x": 72,
+				"size_z": 106,
+				"cells": [
+					{
+						"x": 33,
+						"z": 103,
+						"horizontal": false
+					},
+					{
+						"x": 38,
+						"z": 103,
+						"horizontal": false
+					}
+				]
+			},
 			"render": true,
 			"rooftop": true
 		},
@@ -686,6 +1044,72 @@
 			"category": "decoration",
 			"emoji": "🌿",
 			"subcategory": "misc",
+			"doors": {
+				"size_x": 13,
+				"size_z": 13,
+				"cells": [
+					{
+						"x": 4,
+						"z": 1,
+						"horizontal": false
+					},
+					{
+						"x": 8,
+						"z": 1,
+						"horizontal": false
+					},
+					{
+						"x": 4,
+						"z": 3,
+						"horizontal": false
+					},
+					{
+						"x": 8,
+						"z": 3,
+						"horizontal": false
+					},
+					{
+						"x": 4,
+						"z": 5,
+						"horizontal": false
+					},
+					{
+						"x": 8,
+						"z": 5,
+						"horizontal": false
+					},
+					{
+						"x": 4,
+						"z": 7,
+						"horizontal": false
+					},
+					{
+						"x": 8,
+						"z": 7,
+						"horizontal": false
+					},
+					{
+						"x": 4,
+						"z": 9,
+						"horizontal": false
+					},
+					{
+						"x": 8,
+						"z": 9,
+						"horizontal": false
+					},
+					{
+						"x": 4,
+						"z": 11,
+						"horizontal": false
+					},
+					{
+						"x": 8,
+						"z": 11,
+						"horizontal": false
+					}
+				]
+			},
 			"render": true,
 			"rooftop": true
 		},
@@ -840,6 +1264,17 @@
 			"category": "decoration",
 			"emoji": "🌿",
 			"subcategory": "supplies",
+			"doors": {
+				"size_x": 16,
+				"size_z": 17,
+				"cells": [
+					{
+						"x": 5,
+						"z": 11,
+						"horizontal": true
+					}
+				]
+			},
 			"render": true,
 			"rooftop": true
 		},
@@ -871,6 +1306,22 @@
 					}
 				]
 			},
+			"doors": {
+				"size_x": 17,
+				"size_z": 23,
+				"cells": [
+					{
+						"x": 8,
+						"z": 18,
+						"horizontal": false
+					},
+					{
+						"x": 8,
+						"z": 19,
+						"horizontal": false
+					}
+				]
+			},
 			"render": true,
 			"rooftop": true
 		},
@@ -888,6 +1339,22 @@
 					{
 						"x": 3,
 						"z": 5
+					}
+				]
+			},
+			"doors": {
+				"size_x": 16,
+				"size_z": 17,
+				"cells": [
+					{
+						"x": 8,
+						"z": 12,
+						"horizontal": false
+					},
+					{
+						"x": 8,
+						"z": 13,
+						"horizontal": false
 					}
 				]
 			},
@@ -911,6 +1378,87 @@
 					}
 				]
 			},
+			"doors": {
+				"size_x": 60,
+				"size_z": 41,
+				"cells": [
+					{
+						"x": 12,
+						"z": 5,
+						"horizontal": true
+					},
+					{
+						"x": 18,
+						"z": 5,
+						"horizontal": true
+					},
+					{
+						"x": 11,
+						"z": 8,
+						"horizontal": false
+					},
+					{
+						"x": 12,
+						"z": 13,
+						"horizontal": false
+					},
+					{
+						"x": 18,
+						"z": 13,
+						"horizontal": false
+					},
+					{
+						"x": 34,
+						"z": 14,
+						"horizontal": true
+					},
+					{
+						"x": 12,
+						"z": 19,
+						"horizontal": false
+					},
+					{
+						"x": 18,
+						"z": 19,
+						"horizontal": false
+					},
+					{
+						"x": 36,
+						"z": 20,
+						"horizontal": false
+					},
+					{
+						"x": 37,
+						"z": 20,
+						"horizontal": false
+					},
+					{
+						"x": 34,
+						"z": 22,
+						"horizontal": true
+					},
+					{
+						"x": 12,
+						"z": 25,
+						"horizontal": false
+					},
+					{
+						"x": 18,
+						"z": 25,
+						"horizontal": false
+					},
+					{
+						"x": 12,
+						"z": 31,
+						"horizontal": false
+					},
+					{
+						"x": 18,
+						"z": 31,
+						"horizontal": false
+					}
+				]
+			},
 			"render": true,
 			"rooftop": true
 		},
@@ -928,6 +1476,17 @@
 					{
 						"x": 3,
 						"z": 10
+					}
+				]
+			},
+			"doors": {
+				"size_x": 23,
+				"size_z": 21,
+				"cells": [
+					{
+						"x": 8,
+						"z": 10,
+						"horizontal": false
 					}
 				]
 			},
@@ -951,6 +1510,22 @@
 					}
 				]
 			},
+			"doors": {
+				"size_x": 19,
+				"size_z": 26,
+				"cells": [
+					{
+						"x": 12,
+						"z": 8,
+						"horizontal": true
+					},
+					{
+						"x": 8,
+						"z": 15,
+						"horizontal": false
+					}
+				]
+			},
 			"render": true,
 			"rooftop": true
 		},
@@ -968,6 +1543,22 @@
 					{
 						"x": 4,
 						"z": 20
+					}
+				]
+			},
+			"doors": {
+				"size_x": 20,
+				"size_z": 24,
+				"cells": [
+					{
+						"x": 9,
+						"z": 19,
+						"horizontal": false
+					},
+					{
+						"x": 9,
+						"z": 20,
+						"horizontal": false
 					}
 				]
 			},
@@ -991,6 +1582,17 @@
 					}
 				]
 			},
+			"doors": {
+				"size_x": 17,
+				"size_z": 17,
+				"cells": [
+					{
+						"x": 8,
+						"z": 11,
+						"horizontal": false
+					}
+				]
+			},
 			"render": true,
 			"rooftop": true
 		},
@@ -1008,6 +1610,17 @@
 					{
 						"x": 3,
 						"z": 12
+					}
+				]
+			},
+			"doors": {
+				"size_x": 13,
+				"size_z": 17,
+				"cells": [
+					{
+						"x": 6,
+						"z": 12,
+						"horizontal": false
 					}
 				]
 			},
@@ -1031,6 +1644,22 @@
 					}
 				]
 			},
+			"doors": {
+				"size_x": 17,
+				"size_z": 17,
+				"cells": [
+					{
+						"x": 4,
+						"z": 10,
+						"horizontal": true
+					},
+					{
+						"x": 6,
+						"z": 12,
+						"horizontal": false
+					}
+				]
+			},
 			"render": true,
 			"rooftop": true
 		},
@@ -1048,6 +1677,22 @@
 					{
 						"x": 4,
 						"z": 20
+					}
+				]
+			},
+			"doors": {
+				"size_x": 24,
+				"size_z": 26,
+				"cells": [
+					{
+						"x": 11,
+						"z": 21,
+						"horizontal": false
+					},
+					{
+						"x": 11,
+						"z": 22,
+						"horizontal": false
 					}
 				]
 			},
@@ -1124,6 +1769,17 @@
 			"category": "infrastructure",
 			"emoji": "🛣️",
 			"subcategory": "mineshafts",
+			"doors": {
+				"size_x": 34,
+				"size_z": 41,
+				"cells": [
+					{
+						"x": 14,
+						"z": 39,
+						"horizontal": true
+					}
+				]
+			},
 			"render": true,
 			"rooftop": true
 		},
@@ -1234,6 +1890,22 @@
 			"category": "infrastructure",
 			"emoji": "🛣️",
 			"subcategory": "mineshafts",
+			"doors": {
+				"size_x": 18,
+				"size_z": 23,
+				"cells": [
+					{
+						"x": 8,
+						"z": 21,
+						"horizontal": true
+					},
+					{
+						"x": 9,
+						"z": 21,
+						"horizontal": true
+					}
+				]
+			},
 			"render": true,
 			"rooftop": true
 		},
@@ -1441,6 +2113,17 @@
 					}
 				]
 			},
+			"doors": {
+				"size_x": 15,
+				"size_z": 22,
+				"cells": [
+					{
+						"x": 8,
+						"z": 16,
+						"horizontal": false
+					}
+				]
+			},
 			"render": true,
 			"rooftop": true
 		},
@@ -1458,6 +2141,57 @@
 					{
 						"x": 11,
 						"z": 11
+					}
+				]
+			},
+			"doors": {
+				"size_x": 23,
+				"size_z": 23,
+				"cells": [
+					{
+						"x": 8,
+						"z": 2,
+						"horizontal": true
+					},
+					{
+						"x": 14,
+						"z": 2,
+						"horizontal": true
+					},
+					{
+						"x": 11,
+						"z": 8,
+						"horizontal": true
+					},
+					{
+						"x": 2,
+						"z": 11,
+						"horizontal": false
+					},
+					{
+						"x": 8,
+						"z": 11,
+						"horizontal": false
+					},
+					{
+						"x": 14,
+						"z": 11,
+						"horizontal": false
+					},
+					{
+						"x": 20,
+						"z": 11,
+						"horizontal": false
+					},
+					{
+						"x": 11,
+						"z": 14,
+						"horizontal": true
+					},
+					{
+						"x": 11,
+						"z": 20,
+						"horizontal": true
 					}
 				]
 			},
@@ -1501,6 +2235,17 @@
 					}
 				]
 			},
+			"doors": {
+				"size_x": 19,
+				"size_z": 15,
+				"cells": [
+					{
+						"x": 8,
+						"z": 9,
+						"horizontal": false
+					}
+				]
+			},
 			"render": true,
 			"rooftop": true
 		},
@@ -1521,6 +2266,17 @@
 					}
 				]
 			},
+			"doors": {
+				"size_x": 13,
+				"size_z": 9,
+				"cells": [
+					{
+						"x": 6,
+						"z": 4,
+						"horizontal": false
+					}
+				]
+			},
 			"render": true,
 			"rooftop": true
 		},
@@ -1538,6 +2294,17 @@
 					{
 						"x": 5,
 						"z": 10
+					}
+				]
+			},
+			"doors": {
+				"size_x": 19,
+				"size_z": 23,
+				"cells": [
+					{
+						"x": 5,
+						"z": 15,
+						"horizontal": true
 					}
 				]
 			},
@@ -1601,6 +2368,17 @@
 					}
 				]
 			},
+			"doors": {
+				"size_x": 16,
+				"size_z": 17,
+				"cells": [
+					{
+						"x": 8,
+						"z": 11,
+						"horizontal": false
+					}
+				]
+			},
 			"render": true,
 			"rooftop": true
 		},
@@ -1623,6 +2401,22 @@
 			"category": "walls",
 			"emoji": "🧱",
 			"subcategory": "calcite",
+			"doors": {
+				"size_x": 5,
+				"size_z": 5,
+				"cells": [
+					{
+						"x": 4,
+						"z": 2,
+						"horizontal": false
+					},
+					{
+						"x": 2,
+						"z": 4,
+						"horizontal": true
+					}
+				]
+			},
 			"render": true,
 			"rooftop": true
 		},
@@ -1634,6 +2428,22 @@
 			"category": "walls",
 			"emoji": "🧱",
 			"subcategory": "calcite",
+			"doors": {
+				"size_x": 9,
+				"size_z": 9,
+				"cells": [
+					{
+						"x": 4,
+						"z": 2,
+						"horizontal": false
+					},
+					{
+						"x": 2,
+						"z": 4,
+						"horizontal": true
+					}
+				]
+			},
 			"render": true,
 			"rooftop": true
 		},
@@ -1667,6 +2477,32 @@
 			"category": "walls",
 			"emoji": "🧱",
 			"subcategory": "calcite",
+			"doors": {
+				"size_x": 5,
+				"size_z": 5,
+				"cells": [
+					{
+						"x": 2,
+						"z": 0,
+						"horizontal": true
+					},
+					{
+						"x": 0,
+						"z": 2,
+						"horizontal": false
+					},
+					{
+						"x": 4,
+						"z": 2,
+						"horizontal": false
+					},
+					{
+						"x": 2,
+						"z": 4,
+						"horizontal": true
+					}
+				]
+			},
 			"render": true,
 			"rooftop": true
 		},
@@ -1678,6 +2514,32 @@
 			"category": "walls",
 			"emoji": "🧱",
 			"subcategory": "calcite",
+			"doors": {
+				"size_x": 13,
+				"size_z": 13,
+				"cells": [
+					{
+						"x": 6,
+						"z": 4,
+						"horizontal": true
+					},
+					{
+						"x": 4,
+						"z": 6,
+						"horizontal": false
+					},
+					{
+						"x": 8,
+						"z": 6,
+						"horizontal": false
+					},
+					{
+						"x": 6,
+						"z": 8,
+						"horizontal": true
+					}
+				]
+			},
 			"render": true,
 			"rooftop": true
 		},
@@ -1700,6 +2562,22 @@
 			"category": "walls",
 			"emoji": "🧱",
 			"subcategory": "calcite",
+			"doors": {
+				"size_x": 5,
+				"size_z": 5,
+				"cells": [
+					{
+						"x": 2,
+						"z": 0,
+						"horizontal": true
+					},
+					{
+						"x": 2,
+						"z": 4,
+						"horizontal": true
+					}
+				]
+			},
 			"render": true,
 			"rooftop": true
 		},
@@ -1711,6 +2589,22 @@
 			"category": "walls",
 			"emoji": "🧱",
 			"subcategory": "calcite",
+			"doors": {
+				"size_x": 5,
+				"size_z": 13,
+				"cells": [
+					{
+						"x": 2,
+						"z": 4,
+						"horizontal": true
+					},
+					{
+						"x": 2,
+						"z": 8,
+						"horizontal": true
+					}
+				]
+			},
 			"render": true,
 			"rooftop": true
 		},
@@ -1766,6 +2660,27 @@
 			"category": "walls",
 			"emoji": "🧱",
 			"subcategory": "calcite",
+			"doors": {
+				"size_x": 5,
+				"size_z": 5,
+				"cells": [
+					{
+						"x": 2,
+						"z": 0,
+						"horizontal": true
+					},
+					{
+						"x": 4,
+						"z": 2,
+						"horizontal": false
+					},
+					{
+						"x": 2,
+						"z": 4,
+						"horizontal": true
+					}
+				]
+			},
 			"render": true,
 			"rooftop": true
 		},
@@ -1777,6 +2692,27 @@
 			"category": "walls",
 			"emoji": "🧱",
 			"subcategory": "calcite",
+			"doors": {
+				"size_x": 5,
+				"size_z": 13,
+				"cells": [
+					{
+						"x": 2,
+						"z": 4,
+						"horizontal": true
+					},
+					{
+						"x": 4,
+						"z": 6,
+						"horizontal": false
+					},
+					{
+						"x": 2,
+						"z": 8,
+						"horizontal": true
+					}
+				]
+			},
 			"render": true,
 			"rooftop": true
 		},
@@ -1799,6 +2735,27 @@
 			"category": "walls",
 			"emoji": "🧱",
 			"subcategory": "calcite",
+			"doors": {
+				"size_x": 5,
+				"size_z": 5,
+				"cells": [
+					{
+						"x": 2,
+						"z": 0,
+						"horizontal": true
+					},
+					{
+						"x": 4,
+						"z": 2,
+						"horizontal": false
+					},
+					{
+						"x": 2,
+						"z": 4,
+						"horizontal": true
+					}
+				]
+			},
 			"render": true,
 			"rooftop": true
 		},
@@ -1810,6 +2767,27 @@
 			"category": "walls",
 			"emoji": "🧱",
 			"subcategory": "calcite",
+			"doors": {
+				"size_x": 9,
+				"size_z": 13,
+				"cells": [
+					{
+						"x": 2,
+						"z": 4,
+						"horizontal": true
+					},
+					{
+						"x": 4,
+						"z": 6,
+						"horizontal": false
+					},
+					{
+						"x": 2,
+						"z": 8,
+						"horizontal": true
+					}
+				]
+			},
 			"render": true,
 			"rooftop": true
 		},
@@ -1843,6 +2821,22 @@
 			"category": "walls",
 			"emoji": "🧱",
 			"subcategory": "stone",
+			"doors": {
+				"size_x": 5,
+				"size_z": 5,
+				"cells": [
+					{
+						"x": 4,
+						"z": 2,
+						"horizontal": false
+					},
+					{
+						"x": 2,
+						"z": 4,
+						"horizontal": true
+					}
+				]
+			},
 			"render": true,
 			"rooftop": true
 		},
@@ -1854,6 +2848,22 @@
 			"category": "walls",
 			"emoji": "🧱",
 			"subcategory": "stone",
+			"doors": {
+				"size_x": 9,
+				"size_z": 9,
+				"cells": [
+					{
+						"x": 4,
+						"z": 2,
+						"horizontal": false
+					},
+					{
+						"x": 2,
+						"z": 4,
+						"horizontal": true
+					}
+				]
+			},
 			"render": true,
 			"rooftop": true
 		},
@@ -1887,6 +2897,32 @@
 			"category": "walls",
 			"emoji": "🧱",
 			"subcategory": "stone",
+			"doors": {
+				"size_x": 5,
+				"size_z": 5,
+				"cells": [
+					{
+						"x": 2,
+						"z": 0,
+						"horizontal": true
+					},
+					{
+						"x": 0,
+						"z": 2,
+						"horizontal": false
+					},
+					{
+						"x": 4,
+						"z": 2,
+						"horizontal": false
+					},
+					{
+						"x": 2,
+						"z": 4,
+						"horizontal": true
+					}
+				]
+			},
 			"render": true,
 			"rooftop": true
 		},
@@ -1898,6 +2934,32 @@
 			"category": "walls",
 			"emoji": "🧱",
 			"subcategory": "stone",
+			"doors": {
+				"size_x": 13,
+				"size_z": 13,
+				"cells": [
+					{
+						"x": 6,
+						"z": 4,
+						"horizontal": true
+					},
+					{
+						"x": 4,
+						"z": 6,
+						"horizontal": false
+					},
+					{
+						"x": 8,
+						"z": 6,
+						"horizontal": false
+					},
+					{
+						"x": 6,
+						"z": 8,
+						"horizontal": true
+					}
+				]
+			},
 			"render": true,
 			"rooftop": true
 		},
@@ -1920,6 +2982,22 @@
 			"category": "walls",
 			"emoji": "🧱",
 			"subcategory": "stone",
+			"doors": {
+				"size_x": 5,
+				"size_z": 5,
+				"cells": [
+					{
+						"x": 2,
+						"z": 0,
+						"horizontal": true
+					},
+					{
+						"x": 2,
+						"z": 4,
+						"horizontal": true
+					}
+				]
+			},
 			"render": true,
 			"rooftop": true
 		},
@@ -1931,6 +3009,22 @@
 			"category": "walls",
 			"emoji": "🧱",
 			"subcategory": "stone",
+			"doors": {
+				"size_x": 5,
+				"size_z": 13,
+				"cells": [
+					{
+						"x": 2,
+						"z": 4,
+						"horizontal": true
+					},
+					{
+						"x": 2,
+						"z": 8,
+						"horizontal": true
+					}
+				]
+			},
 			"render": true,
 			"rooftop": true
 		},
@@ -1986,6 +3080,22 @@
 			"category": "walls",
 			"emoji": "🧱",
 			"subcategory": "stone",
+			"doors": {
+				"size_x": 5,
+				"size_z": 5,
+				"cells": [
+					{
+						"x": 2,
+						"z": 0,
+						"horizontal": true
+					},
+					{
+						"x": 2,
+						"z": 4,
+						"horizontal": true
+					}
+				]
+			},
 			"render": true,
 			"rooftop": true
 		},
@@ -1997,6 +3107,27 @@
 			"category": "walls",
 			"emoji": "🧱",
 			"subcategory": "stone",
+			"doors": {
+				"size_x": 5,
+				"size_z": 13,
+				"cells": [
+					{
+						"x": 2,
+						"z": 4,
+						"horizontal": true
+					},
+					{
+						"x": 4,
+						"z": 6,
+						"horizontal": false
+					},
+					{
+						"x": 2,
+						"z": 8,
+						"horizontal": true
+					}
+				]
+			},
 			"render": true,
 			"rooftop": true
 		},
@@ -2019,6 +3150,27 @@
 			"category": "walls",
 			"emoji": "🧱",
 			"subcategory": "stone",
+			"doors": {
+				"size_x": 5,
+				"size_z": 5,
+				"cells": [
+					{
+						"x": 2,
+						"z": 0,
+						"horizontal": true
+					},
+					{
+						"x": 4,
+						"z": 2,
+						"horizontal": false
+					},
+					{
+						"x": 2,
+						"z": 4,
+						"horizontal": true
+					}
+				]
+			},
 			"render": true,
 			"rooftop": true
 		},
@@ -2030,6 +3182,27 @@
 			"category": "walls",
 			"emoji": "🧱",
 			"subcategory": "stone",
+			"doors": {
+				"size_x": 9,
+				"size_z": 13,
+				"cells": [
+					{
+						"x": 2,
+						"z": 4,
+						"horizontal": true
+					},
+					{
+						"x": 4,
+						"z": 6,
+						"horizontal": false
+					},
+					{
+						"x": 2,
+						"z": 8,
+						"horizontal": true
+					}
+				]
+			},
 			"render": true,
 			"rooftop": true
 		},
@@ -2052,6 +3225,17 @@
 			"category": "walls",
 			"emoji": "🧱",
 			"subcategory": "trojan",
+			"doors": {
+				"size_x": 7,
+				"size_z": 3,
+				"cells": [
+					{
+						"x": 1,
+						"z": 1,
+						"horizontal": false
+					}
+				]
+			},
 			"render": true,
 			"rooftop": true
 		},
@@ -2063,6 +3247,22 @@
 			"category": "walls",
 			"emoji": "🧱",
 			"subcategory": "trojan",
+			"doors": {
+				"size_x": 7,
+				"size_z": 12,
+				"cells": [
+					{
+						"x": 5,
+						"z": 2,
+						"horizontal": false
+					},
+					{
+						"x": 5,
+						"z": 9,
+						"horizontal": false
+					}
+				]
+			},
 			"render": true,
 			"rooftop": true
 		},
@@ -2140,6 +3340,22 @@
 			"category": "walls",
 			"emoji": "🧱",
 			"subcategory": "trojan",
+			"doors": {
+				"size_x": 9,
+				"size_z": 9,
+				"cells": [
+					{
+						"x": 7,
+						"z": 4,
+						"horizontal": false
+					},
+					{
+						"x": 4,
+						"z": 7,
+						"horizontal": true
+					}
+				]
+			},
 			"render": true,
 			"rooftop": true
 		},
@@ -2151,6 +3367,32 @@
 			"category": "walls",
 			"emoji": "🧱",
 			"subcategory": "trojan",
+			"doors": {
+				"size_x": 9,
+				"size_z": 9,
+				"cells": [
+					{
+						"x": 4,
+						"z": 1,
+						"horizontal": true
+					},
+					{
+						"x": 1,
+						"z": 4,
+						"horizontal": false
+					},
+					{
+						"x": 7,
+						"z": 4,
+						"horizontal": false
+					},
+					{
+						"x": 4,
+						"z": 7,
+						"horizontal": true
+					}
+				]
+			},
 			"render": true,
 			"rooftop": true
 		},
@@ -2173,6 +3415,22 @@
 			"category": "walls",
 			"emoji": "🧱",
 			"subcategory": "trojan",
+			"doors": {
+				"size_x": 9,
+				"size_z": 9,
+				"cells": [
+					{
+						"x": 4,
+						"z": 1,
+						"horizontal": true
+					},
+					{
+						"x": 4,
+						"z": 7,
+						"horizontal": true
+					}
+				]
+			},
 			"render": true,
 			"rooftop": true
 		},
@@ -2184,6 +3442,27 @@
 			"category": "walls",
 			"emoji": "🧱",
 			"subcategory": "trojan",
+			"doors": {
+				"size_x": 9,
+				"size_z": 9,
+				"cells": [
+					{
+						"x": 1,
+						"z": 4,
+						"horizontal": false
+					},
+					{
+						"x": 7,
+						"z": 4,
+						"horizontal": false
+					},
+					{
+						"x": 4,
+						"z": 7,
+						"horizontal": true
+					}
+				]
+			},
 			"render": true,
 			"rooftop": true
 		},
@@ -2239,6 +3518,22 @@
 			"category": "walls",
 			"emoji": "🧱",
 			"subcategory": "wooden",
+			"doors": {
+				"size_x": 5,
+				"size_z": 5,
+				"cells": [
+					{
+						"x": 4,
+						"z": 2,
+						"horizontal": false
+					},
+					{
+						"x": 2,
+						"z": 4,
+						"horizontal": true
+					}
+				]
+			},
 			"render": true,
 			"rooftop": true
 		},
@@ -2250,6 +3545,22 @@
 			"category": "walls",
 			"emoji": "🧱",
 			"subcategory": "wooden",
+			"doors": {
+				"size_x": 9,
+				"size_z": 9,
+				"cells": [
+					{
+						"x": 4,
+						"z": 2,
+						"horizontal": false
+					},
+					{
+						"x": 2,
+						"z": 4,
+						"horizontal": true
+					}
+				]
+			},
 			"render": true,
 			"rooftop": true
 		},
@@ -2283,6 +3594,32 @@
 			"category": "walls",
 			"emoji": "🧱",
 			"subcategory": "wooden",
+			"doors": {
+				"size_x": 5,
+				"size_z": 5,
+				"cells": [
+					{
+						"x": 2,
+						"z": 0,
+						"horizontal": true
+					},
+					{
+						"x": 0,
+						"z": 2,
+						"horizontal": false
+					},
+					{
+						"x": 4,
+						"z": 2,
+						"horizontal": false
+					},
+					{
+						"x": 2,
+						"z": 4,
+						"horizontal": true
+					}
+				]
+			},
 			"render": true,
 			"rooftop": true
 		},
@@ -2294,6 +3631,32 @@
 			"category": "walls",
 			"emoji": "🧱",
 			"subcategory": "wooden",
+			"doors": {
+				"size_x": 13,
+				"size_z": 13,
+				"cells": [
+					{
+						"x": 6,
+						"z": 4,
+						"horizontal": true
+					},
+					{
+						"x": 4,
+						"z": 6,
+						"horizontal": false
+					},
+					{
+						"x": 8,
+						"z": 6,
+						"horizontal": false
+					},
+					{
+						"x": 6,
+						"z": 8,
+						"horizontal": true
+					}
+				]
+			},
 			"render": true,
 			"rooftop": true
 		},
@@ -2316,6 +3679,22 @@
 			"category": "walls",
 			"emoji": "🧱",
 			"subcategory": "wooden",
+			"doors": {
+				"size_x": 5,
+				"size_z": 5,
+				"cells": [
+					{
+						"x": 2,
+						"z": 0,
+						"horizontal": true
+					},
+					{
+						"x": 2,
+						"z": 4,
+						"horizontal": true
+					}
+				]
+			},
 			"render": true,
 			"rooftop": true
 		},
@@ -2327,6 +3706,22 @@
 			"category": "walls",
 			"emoji": "🧱",
 			"subcategory": "wooden",
+			"doors": {
+				"size_x": 5,
+				"size_z": 13,
+				"cells": [
+					{
+						"x": 2,
+						"z": 4,
+						"horizontal": true
+					},
+					{
+						"x": 2,
+						"z": 8,
+						"horizontal": true
+					}
+				]
+			},
 			"render": true,
 			"rooftop": true
 		},
@@ -2382,6 +3777,27 @@
 			"category": "walls",
 			"emoji": "🧱",
 			"subcategory": "wooden",
+			"doors": {
+				"size_x": 5,
+				"size_z": 5,
+				"cells": [
+					{
+						"x": 2,
+						"z": 0,
+						"horizontal": true
+					},
+					{
+						"x": 4,
+						"z": 2,
+						"horizontal": false
+					},
+					{
+						"x": 2,
+						"z": 4,
+						"horizontal": true
+					}
+				]
+			},
 			"render": true,
 			"rooftop": true
 		},
@@ -2393,6 +3809,27 @@
 			"category": "walls",
 			"emoji": "🧱",
 			"subcategory": "wooden",
+			"doors": {
+				"size_x": 5,
+				"size_z": 13,
+				"cells": [
+					{
+						"x": 2,
+						"z": 4,
+						"horizontal": true
+					},
+					{
+						"x": 4,
+						"z": 6,
+						"horizontal": false
+					},
+					{
+						"x": 2,
+						"z": 8,
+						"horizontal": true
+					}
+				]
+			},
 			"render": true,
 			"rooftop": true
 		},
@@ -2415,6 +3852,27 @@
 			"category": "walls",
 			"emoji": "🧱",
 			"subcategory": "wooden",
+			"doors": {
+				"size_x": 5,
+				"size_z": 5,
+				"cells": [
+					{
+						"x": 2,
+						"z": 0,
+						"horizontal": true
+					},
+					{
+						"x": 4,
+						"z": 2,
+						"horizontal": false
+					},
+					{
+						"x": 2,
+						"z": 4,
+						"horizontal": true
+					}
+				]
+			},
 			"render": true,
 			"rooftop": true
 		},
@@ -2426,6 +3884,27 @@
 			"category": "walls",
 			"emoji": "🧱",
 			"subcategory": "wooden",
+			"doors": {
+				"size_x": 9,
+				"size_z": 13,
+				"cells": [
+					{
+						"x": 2,
+						"z": 4,
+						"horizontal": true
+					},
+					{
+						"x": 4,
+						"z": 6,
+						"horizontal": false
+					},
+					{
+						"x": 2,
+						"z": 8,
+						"horizontal": true
+					}
+				]
+			},
 			"render": true,
 			"rooftop": true
 		},

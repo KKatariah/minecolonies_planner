@@ -40,6 +40,17 @@
 					}
 				]
 			},
+			"doors": {
+				"size_x": 16,
+				"size_z": 16,
+				"cells": [
+					{
+						"x": 3,
+						"z": 7,
+						"horizontal": true
+					}
+				]
+			},
 			"render": true,
 			"rooftop": true
 		},
@@ -250,6 +261,17 @@
 					}
 				]
 			},
+			"doors": {
+				"size_x": 16,
+				"size_z": 16,
+				"cells": [
+					{
+						"x": 6,
+						"z": 8,
+						"horizontal": true
+					}
+				]
+			},
 			"render": true,
 			"rooftop": true
 		},
@@ -292,6 +314,22 @@
 					}
 				]
 			},
+			"doors": {
+				"size_x": 16,
+				"size_z": 16,
+				"cells": [
+					{
+						"x": 12,
+						"z": 5,
+						"horizontal": true
+					},
+					{
+						"x": 12,
+						"z": 10,
+						"horizontal": true
+					}
+				]
+			},
 			"render": true,
 			"rooftop": true
 		},
@@ -310,6 +348,22 @@
 					{
 						"x": 13,
 						"z": 4
+					}
+				]
+			},
+			"doors": {
+				"size_x": 16,
+				"size_z": 8,
+				"cells": [
+					{
+						"x": 6,
+						"z": 3,
+						"horizontal": false
+					},
+					{
+						"x": 6,
+						"z": 4,
+						"horizontal": false
 					}
 				]
 			},
@@ -397,6 +451,17 @@
 					}
 				]
 			},
+			"doors": {
+				"size_x": 16,
+				"size_z": 8,
+				"cells": [
+					{
+						"x": 6,
+						"z": 6,
+						"horizontal": false
+					}
+				]
+			},
 			"render": true,
 			"rooftop": true
 		},
@@ -481,6 +546,22 @@
 					}
 				]
 			},
+			"doors": {
+				"size_x": 16,
+				"size_z": 16,
+				"cells": [
+					{
+						"x": 9,
+						"z": 14,
+						"horizontal": true
+					},
+					{
+						"x": 10,
+						"z": 14,
+						"horizontal": true
+					}
+				]
+			},
 			"render": true,
 			"rooftop": true
 		},
@@ -502,6 +583,22 @@
 					}
 				]
 			},
+			"doors": {
+				"size_x": 16,
+				"size_z": 16,
+				"cells": [
+					{
+						"x": 4,
+						"z": 7,
+						"horizontal": false
+					},
+					{
+						"x": 4,
+						"z": 8,
+						"horizontal": false
+					}
+				]
+			},
 			"render": true,
 			"rooftop": true
 		},
@@ -520,6 +617,22 @@
 					{
 						"x": 12,
 						"z": 3
+					}
+				]
+			},
+			"doors": {
+				"size_x": 16,
+				"size_z": 8,
+				"cells": [
+					{
+						"x": 3,
+						"z": 3,
+						"horizontal": false
+					},
+					{
+						"x": 11,
+						"z": 6,
+						"horizontal": true
 					}
 				]
 			},
@@ -607,6 +720,22 @@
 					}
 				]
 			},
+			"doors": {
+				"size_x": 16,
+				"size_z": 8,
+				"cells": [
+					{
+						"x": 3,
+						"z": 3,
+						"horizontal": false
+					},
+					{
+						"x": 11,
+						"z": 6,
+						"horizontal": true
+					}
+				]
+			},
 			"render": true,
 			"rooftop": true
 		},
@@ -625,6 +754,17 @@
 					{
 						"x": 12,
 						"z": 4
+					}
+				]
+			},
+			"doors": {
+				"size_x": 16,
+				"size_z": 8,
+				"cells": [
+					{
+						"x": 13,
+						"z": 1,
+						"horizontal": false
 					}
 				]
 			},
@@ -691,6 +831,22 @@
 					}
 				]
 			},
+			"doors": {
+				"size_x": 16,
+				"size_z": 16,
+				"cells": [
+					{
+						"x": 1,
+						"z": 7,
+						"horizontal": false
+					},
+					{
+						"x": 1,
+						"z": 8,
+						"horizontal": false
+					}
+				]
+			},
 			"render": true,
 			"rooftop": true
 		},
@@ -730,6 +886,22 @@
 					{
 						"x": 12,
 						"z": 3
+					}
+				]
+			},
+			"doors": {
+				"size_x": 16,
+				"size_z": 16,
+				"cells": [
+					{
+						"x": 2,
+						"z": 7,
+						"horizontal": false
+					},
+					{
+						"x": 2,
+						"z": 8,
+						"horizontal": false
 					}
 				]
 			},
@@ -775,6 +947,42 @@
 					}
 				]
 			},
+			"doors": {
+				"size_x": 16,
+				"size_z": 16,
+				"cells": [
+					{
+						"x": 4,
+						"z": 2,
+						"horizontal": true
+					},
+					{
+						"x": 11,
+						"z": 2,
+						"horizontal": true
+					},
+					{
+						"x": 4,
+						"z": 14,
+						"horizontal": true
+					},
+					{
+						"x": 5,
+						"z": 14,
+						"horizontal": true
+					},
+					{
+						"x": 10,
+						"z": 14,
+						"horizontal": true
+					},
+					{
+						"x": 11,
+						"z": 14,
+						"horizontal": true
+					}
+				]
+			},
 			"render": true,
 			"rooftop": true
 		},
@@ -817,6 +1025,22 @@
 					}
 				]
 			},
+			"doors": {
+				"size_x": 16,
+				"size_z": 8,
+				"cells": [
+					{
+						"x": 1,
+						"z": 4,
+						"horizontal": false
+					},
+					{
+						"x": 1,
+						"z": 5,
+						"horizontal": false
+					}
+				]
+			},
 			"render": true,
 			"rooftop": true
 		},
@@ -839,6 +1063,22 @@
 			"category": "decoration",
 			"emoji": "🌿",
 			"subcategory": "misc",
+			"doors": {
+				"size_x": 24,
+				"size_z": 24,
+				"cells": [
+					{
+						"x": 5,
+						"z": 15,
+						"horizontal": true
+					},
+					{
+						"x": 8,
+						"z": 18,
+						"horizontal": false
+					}
+				]
+			},
 			"render": true,
 			"rooftop": true
 		},
@@ -850,6 +1090,22 @@
 			"category": "decoration",
 			"emoji": "🌿",
 			"subcategory": "misc",
+			"doors": {
+				"size_x": 16,
+				"size_z": 16,
+				"cells": [
+					{
+						"x": 5,
+						"z": 7,
+						"horizontal": true
+					},
+					{
+						"x": 8,
+						"z": 10,
+						"horizontal": false
+					}
+				]
+			},
 			"render": true,
 			"rooftop": true
 		},
@@ -872,6 +1128,32 @@
 			"category": "decoration",
 			"emoji": "🌿",
 			"subcategory": "misc",
+			"doors": {
+				"size_x": 24,
+				"size_z": 24,
+				"cells": [
+					{
+						"x": 3,
+						"z": 7,
+						"horizontal": true
+					},
+					{
+						"x": 5,
+						"z": 15,
+						"horizontal": true
+					},
+					{
+						"x": 8,
+						"z": 18,
+						"horizontal": false
+					},
+					{
+						"x": 16,
+						"z": 20,
+						"horizontal": false
+					}
+				]
+			},
 			"render": true,
 			"rooftop": true
 		},
@@ -883,6 +1165,27 @@
 			"category": "decoration",
 			"emoji": "🌿",
 			"subcategory": "misc",
+			"doors": {
+				"size_x": 24,
+				"size_z": 24,
+				"cells": [
+					{
+						"x": 3,
+						"z": 7,
+						"horizontal": true
+					},
+					{
+						"x": 16,
+						"z": 20,
+						"horizontal": false
+					},
+					{
+						"x": 6,
+						"z": 21,
+						"horizontal": true
+					}
+				]
+			},
 			"render": true,
 			"rooftop": true
 		},
@@ -916,6 +1219,22 @@
 			"category": "decoration",
 			"emoji": "🌿",
 			"subcategory": "misc",
+			"doors": {
+				"size_x": 16,
+				"size_z": 8,
+				"cells": [
+					{
+						"x": 2,
+						"z": 3,
+						"horizontal": false
+					},
+					{
+						"x": 2,
+						"z": 4,
+						"horizontal": false
+					}
+				]
+			},
 			"render": true,
 			"rooftop": true
 		},
@@ -927,6 +1246,32 @@
 			"category": "decoration",
 			"emoji": "🌿",
 			"subcategory": "misc",
+			"doors": {
+				"size_x": 16,
+				"size_z": 16,
+				"cells": [
+					{
+						"x": 2,
+						"z": 2,
+						"horizontal": false
+					},
+					{
+						"x": 2,
+						"z": 3,
+						"horizontal": false
+					},
+					{
+						"x": 2,
+						"z": 11,
+						"horizontal": false
+					},
+					{
+						"x": 2,
+						"z": 12,
+						"horizontal": false
+					}
+				]
+			},
 			"render": true,
 			"rooftop": true
 		},
@@ -949,6 +1294,22 @@
 			"category": "decoration",
 			"emoji": "🌿",
 			"subcategory": "misc",
+			"doors": {
+				"size_x": 16,
+				"size_z": 8,
+				"cells": [
+					{
+						"x": 2,
+						"z": 3,
+						"horizontal": false
+					},
+					{
+						"x": 2,
+						"z": 4,
+						"horizontal": false
+					}
+				]
+			},
 			"render": true,
 			"rooftop": true
 		},
@@ -960,6 +1321,22 @@
 			"category": "decoration",
 			"emoji": "🌿",
 			"subcategory": "misc",
+			"doors": {
+				"size_x": 16,
+				"size_z": 16,
+				"cells": [
+					{
+						"x": 3,
+						"z": 2,
+						"horizontal": true
+					},
+					{
+						"x": 4,
+						"z": 2,
+						"horizontal": true
+					}
+				]
+			},
 			"render": true,
 			"rooftop": true
 		},
@@ -1070,6 +1447,22 @@
 			"category": "decoration",
 			"emoji": "🌿",
 			"subcategory": "supplies",
+			"doors": {
+				"size_x": 16,
+				"size_z": 16,
+				"cells": [
+					{
+						"x": 4,
+						"z": 7,
+						"horizontal": true
+					},
+					{
+						"x": 8,
+						"z": 11,
+						"horizontal": false
+					}
+				]
+			},
 			"render": true,
 			"rooftop": true
 		},
@@ -1092,6 +1485,22 @@
 			"category": "decoration",
 			"emoji": "🌿",
 			"subcategory": "supplies",
+			"doors": {
+				"size_x": 16,
+				"size_z": 16,
+				"cells": [
+					{
+						"x": 4,
+						"z": 7,
+						"horizontal": true
+					},
+					{
+						"x": 8,
+						"z": 11,
+						"horizontal": false
+					}
+				]
+			},
 			"render": true,
 			"rooftop": true
 		},
@@ -1120,6 +1529,157 @@
 					{
 						"x": 15,
 						"z": 15
+					}
+				]
+			},
+			"doors": {
+				"size_x": 32,
+				"size_z": 32,
+				"cells": [
+					{
+						"x": 9,
+						"z": 2,
+						"horizontal": false
+					},
+					{
+						"x": 9,
+						"z": 3,
+						"horizontal": false
+					},
+					{
+						"x": 20,
+						"z": 3,
+						"horizontal": false
+					},
+					{
+						"x": 11,
+						"z": 4,
+						"horizontal": true
+					},
+					{
+						"x": 14,
+						"z": 4,
+						"horizontal": true
+					},
+					{
+						"x": 16,
+						"z": 4,
+						"horizontal": true
+					},
+					{
+						"x": 19,
+						"z": 4,
+						"horizontal": true
+					},
+					{
+						"x": 20,
+						"z": 4,
+						"horizontal": false
+					},
+					{
+						"x": 7,
+						"z": 6,
+						"horizontal": false
+					},
+					{
+						"x": 21,
+						"z": 6,
+						"horizontal": true
+					},
+					{
+						"x": 7,
+						"z": 7,
+						"horizontal": false
+					},
+					{
+						"x": 23,
+						"z": 9,
+						"horizontal": false
+					},
+					{
+						"x": 23,
+						"z": 10,
+						"horizontal": false
+					},
+					{
+						"x": 23,
+						"z": 15,
+						"horizontal": false
+					},
+					{
+						"x": 27,
+						"z": 15,
+						"horizontal": false
+					},
+					{
+						"x": 23,
+						"z": 16,
+						"horizontal": false
+					},
+					{
+						"x": 27,
+						"z": 16,
+						"horizontal": false
+					},
+					{
+						"x": 23,
+						"z": 21,
+						"horizontal": false
+					},
+					{
+						"x": 23,
+						"z": 22,
+						"horizontal": false
+					},
+					{
+						"x": 21,
+						"z": 25,
+						"horizontal": true
+					},
+					{
+						"x": 11,
+						"z": 27,
+						"horizontal": true
+					},
+					{
+						"x": 14,
+						"z": 27,
+						"horizontal": true
+					},
+					{
+						"x": 16,
+						"z": 27,
+						"horizontal": true
+					},
+					{
+						"x": 19,
+						"z": 27,
+						"horizontal": true
+					},
+					{
+						"x": 20,
+						"z": 27,
+						"horizontal": false
+					},
+					{
+						"x": 9,
+						"z": 28,
+						"horizontal": false
+					},
+					{
+						"x": 20,
+						"z": 28,
+						"horizontal": false
+					},
+					{
+						"x": 5,
+						"z": 29,
+						"horizontal": true
+					},
+					{
+						"x": 9,
+						"z": 29,
+						"horizontal": false
 					}
 				]
 			},
@@ -1183,6 +1743,22 @@
 					}
 				]
 			},
+			"doors": {
+				"size_x": 16,
+				"size_z": 8,
+				"cells": [
+					{
+						"x": 3,
+						"z": 3,
+						"horizontal": false
+					},
+					{
+						"x": 3,
+						"z": 4,
+						"horizontal": false
+					}
+				]
+			},
 			"render": true,
 			"rooftop": true
 		},
@@ -1200,6 +1776,22 @@
 					{
 						"x": 12,
 						"z": 3
+					}
+				]
+			},
+			"doors": {
+				"size_x": 16,
+				"size_z": 16,
+				"cells": [
+					{
+						"x": 3,
+						"z": 7,
+						"horizontal": false
+					},
+					{
+						"x": 3,
+						"z": 8,
+						"horizontal": false
 					}
 				]
 			},
@@ -1223,6 +1815,72 @@
 					}
 				]
 			},
+			"doors": {
+				"size_x": 32,
+				"size_z": 32,
+				"cells": [
+					{
+						"x": 11,
+						"z": 7,
+						"horizontal": true
+					},
+					{
+						"x": 12,
+						"z": 7,
+						"horizontal": true
+					},
+					{
+						"x": 5,
+						"z": 8,
+						"horizontal": true
+					},
+					{
+						"x": 6,
+						"z": 8,
+						"horizontal": true
+					},
+					{
+						"x": 17,
+						"z": 15,
+						"horizontal": false
+					},
+					{
+						"x": 17,
+						"z": 16,
+						"horizontal": false
+					},
+					{
+						"x": 5,
+						"z": 23,
+						"horizontal": true
+					},
+					{
+						"x": 6,
+						"z": 23,
+						"horizontal": true
+					},
+					{
+						"x": 11,
+						"z": 24,
+						"horizontal": true
+					},
+					{
+						"x": 12,
+						"z": 24,
+						"horizontal": true
+					},
+					{
+						"x": 21,
+						"z": 25,
+						"horizontal": true
+					},
+					{
+						"x": 22,
+						"z": 25,
+						"horizontal": true
+					}
+				]
+			},
 			"render": true,
 			"rooftop": true
 		},
@@ -1243,6 +1901,27 @@
 					}
 				]
 			},
+			"doors": {
+				"size_x": 16,
+				"size_z": 16,
+				"cells": [
+					{
+						"x": 10,
+						"z": 4,
+						"horizontal": true
+					},
+					{
+						"x": 13,
+						"z": 9,
+						"horizontal": false
+					},
+					{
+						"x": 13,
+						"z": 10,
+						"horizontal": false
+					}
+				]
+			},
 			"render": true,
 			"rooftop": true
 		},
@@ -1260,6 +1939,47 @@
 					{
 						"x": 12,
 						"z": 4
+					}
+				]
+			},
+			"doors": {
+				"size_x": 16,
+				"size_z": 8,
+				"cells": [
+					{
+						"x": 7,
+						"z": 2,
+						"horizontal": true
+					},
+					{
+						"x": 8,
+						"z": 2,
+						"horizontal": true
+					},
+					{
+						"x": 9,
+						"z": 2,
+						"horizontal": true
+					},
+					{
+						"x": 10,
+						"z": 2,
+						"horizontal": true
+					},
+					{
+						"x": 11,
+						"z": 2,
+						"horizontal": true
+					},
+					{
+						"x": 12,
+						"z": 3,
+						"horizontal": false
+					},
+					{
+						"x": 11,
+						"z": 5,
+						"horizontal": false
 					}
 				]
 			},
@@ -1300,6 +2020,17 @@
 					{
 						"x": 12,
 						"z": 4
+					}
+				]
+			},
+			"doors": {
+				"size_x": 16,
+				"size_z": 8,
+				"cells": [
+					{
+						"x": 11,
+						"z": 2,
+						"horizontal": false
 					}
 				]
 			},
@@ -1383,6 +2114,22 @@
 					}
 				]
 			},
+			"doors": {
+				"size_x": 16,
+				"size_z": 16,
+				"cells": [
+					{
+						"x": 13,
+						"z": 3,
+						"horizontal": false
+					},
+					{
+						"x": 4,
+						"z": 6,
+						"horizontal": true
+					}
+				]
+			},
 			"render": true,
 			"rooftop": true
 		},
@@ -1400,6 +2147,22 @@
 					{
 						"x": 14,
 						"z": 7
+					}
+				]
+			},
+			"doors": {
+				"size_x": 16,
+				"size_z": 16,
+				"cells": [
+					{
+						"x": 0,
+						"z": 8,
+						"horizontal": false
+					},
+					{
+						"x": 0,
+						"z": 9,
+						"horizontal": false
 					}
 				]
 			},
@@ -1423,6 +2186,67 @@
 					}
 				]
 			},
+			"doors": {
+				"size_x": 16,
+				"size_z": 16,
+				"cells": [
+					{
+						"x": 7,
+						"z": 0,
+						"horizontal": true
+					},
+					{
+						"x": 8,
+						"z": 0,
+						"horizontal": true
+					},
+					{
+						"x": 5,
+						"z": 4,
+						"horizontal": true
+					},
+					{
+						"x": 3,
+						"z": 5,
+						"horizontal": false
+					},
+					{
+						"x": 9,
+						"z": 5,
+						"horizontal": true
+					},
+					{
+						"x": 0,
+						"z": 7,
+						"horizontal": false
+					},
+					{
+						"x": 11,
+						"z": 7,
+						"horizontal": false
+					},
+					{
+						"x": 0,
+						"z": 8,
+						"horizontal": false
+					},
+					{
+						"x": 11,
+						"z": 11,
+						"horizontal": false
+					},
+					{
+						"x": 10,
+						"z": 12,
+						"horizontal": false
+					},
+					{
+						"x": 10,
+						"z": 13,
+						"horizontal": false
+					}
+				]
+			},
 			"render": true,
 			"rooftop": true
 		},
@@ -1440,6 +2264,52 @@
 					{
 						"x": 15,
 						"z": 15
+					}
+				]
+			},
+			"doors": {
+				"size_x": 32,
+				"size_z": 32,
+				"cells": [
+					{
+						"x": 17,
+						"z": 3,
+						"horizontal": false
+					},
+					{
+						"x": 17,
+						"z": 4,
+						"horizontal": false
+					},
+					{
+						"x": 26,
+						"z": 4,
+						"horizontal": true
+					},
+					{
+						"x": 27,
+						"z": 4,
+						"horizontal": true
+					},
+					{
+						"x": 17,
+						"z": 5,
+						"horizontal": false
+					},
+					{
+						"x": 17,
+						"z": 6,
+						"horizontal": false
+					},
+					{
+						"x": 18,
+						"z": 15,
+						"horizontal": false
+					},
+					{
+						"x": 18,
+						"z": 16,
+						"horizontal": false
 					}
 				]
 			},
@@ -1601,6 +2471,32 @@
 					}
 				]
 			},
+			"doors": {
+				"size_x": 16,
+				"size_z": 16,
+				"cells": [
+					{
+						"x": 7,
+						"z": 4,
+						"horizontal": true
+					},
+					{
+						"x": 8,
+						"z": 4,
+						"horizontal": true
+					},
+					{
+						"x": 7,
+						"z": 13,
+						"horizontal": true
+					},
+					{
+						"x": 8,
+						"z": 13,
+						"horizontal": true
+					}
+				]
+			},
 			"render": true,
 			"rooftop": true
 		},
@@ -1623,6 +2519,17 @@
 			"category": "infrastructure",
 			"emoji": "🛣️",
 			"subcategory": "fields",
+			"doors": {
+				"size_x": 8,
+				"size_z": 16,
+				"cells": [
+					{
+						"x": 1,
+						"z": 2,
+						"horizontal": true
+					}
+				]
+			},
 			"render": true,
 			"rooftop": true
 		},
@@ -1645,6 +2552,22 @@
 			"category": "infrastructure",
 			"emoji": "🛣️",
 			"subcategory": "mineshafts",
+			"doors": {
+				"size_x": 34,
+				"size_z": 42,
+				"cells": [
+					{
+						"x": 7,
+						"z": 38,
+						"horizontal": true
+					},
+					{
+						"x": 8,
+						"z": 38,
+						"horizontal": true
+					}
+				]
+			},
 			"render": true,
 			"rooftop": true
 		},
@@ -1755,6 +2678,32 @@
 			"category": "infrastructure",
 			"emoji": "🛣️",
 			"subcategory": "mineshafts",
+			"doors": {
+				"size_x": 18,
+				"size_z": 25,
+				"cells": [
+					{
+						"x": 6,
+						"z": 24,
+						"horizontal": true
+					},
+					{
+						"x": 7,
+						"z": 24,
+						"horizontal": true
+					},
+					{
+						"x": 10,
+						"z": 24,
+						"horizontal": true
+					},
+					{
+						"x": 11,
+						"z": 24,
+						"horizontal": true
+					}
+				]
+			},
 			"render": true,
 			"rooftop": true
 		},
@@ -2083,6 +3032,22 @@
 					}
 				]
 			},
+			"doors": {
+				"size_x": 16,
+				"size_z": 32,
+				"cells": [
+					{
+						"x": 12,
+						"z": 5,
+						"horizontal": true
+					},
+					{
+						"x": 12,
+						"z": 26,
+						"horizontal": true
+					}
+				]
+			},
 			"render": true,
 			"rooftop": true
 		},
@@ -2120,6 +3085,22 @@
 					{
 						"x": 3,
 						"z": 12
+					}
+				]
+			},
+			"doors": {
+				"size_x": 16,
+				"size_z": 16,
+				"cells": [
+					{
+						"x": 5,
+						"z": 7,
+						"horizontal": true
+					},
+					{
+						"x": 8,
+						"z": 10,
+						"horizontal": false
 					}
 				]
 			},
@@ -2163,6 +3144,42 @@
 					}
 				]
 			},
+			"doors": {
+				"size_x": 48,
+				"size_z": 16,
+				"cells": [
+					{
+						"x": 2,
+						"z": 0,
+						"horizontal": true
+					},
+					{
+						"x": 3,
+						"z": 0,
+						"horizontal": true
+					},
+					{
+						"x": 32,
+						"z": 2,
+						"horizontal": false
+					},
+					{
+						"x": 32,
+						"z": 13,
+						"horizontal": false
+					},
+					{
+						"x": 2,
+						"z": 15,
+						"horizontal": true
+					},
+					{
+						"x": 3,
+						"z": 15,
+						"horizontal": true
+					}
+				]
+			},
 			"render": true,
 			"rooftop": true
 		},
@@ -2203,6 +3220,22 @@
 					}
 				]
 			},
+			"doors": {
+				"size_x": 16,
+				"size_z": 16,
+				"cells": [
+					{
+						"x": 10,
+						"z": 7,
+						"horizontal": false
+					},
+					{
+						"x": 10,
+						"z": 8,
+						"horizontal": false
+					}
+				]
+			},
 			"render": true,
 			"rooftop": true
 		},
@@ -2220,6 +3253,22 @@
 					{
 						"x": 12,
 						"z": 10
+					}
+				]
+			},
+			"doors": {
+				"size_x": 32,
+				"size_z": 16,
+				"cells": [
+					{
+						"x": 10,
+						"z": 4,
+						"horizontal": false
+					},
+					{
+						"x": 10,
+						"z": 11,
+						"horizontal": false
 					}
 				]
 			},
@@ -2243,6 +3292,32 @@
 					}
 				]
 			},
+			"doors": {
+				"size_x": 16,
+				"size_z": 8,
+				"cells": [
+					{
+						"x": 13,
+						"z": 2,
+						"horizontal": false
+					},
+					{
+						"x": 7,
+						"z": 3,
+						"horizontal": false
+					},
+					{
+						"x": 7,
+						"z": 4,
+						"horizontal": false
+					},
+					{
+						"x": 13,
+						"z": 5,
+						"horizontal": false
+					}
+				]
+			},
 			"render": true,
 			"rooftop": true
 		},
@@ -2263,6 +3338,27 @@
 					}
 				]
 			},
+			"doors": {
+				"size_x": 16,
+				"size_z": 16,
+				"cells": [
+					{
+						"x": 13,
+						"z": 3,
+						"horizontal": false
+					},
+					{
+						"x": 10,
+						"z": 7,
+						"horizontal": false
+					},
+					{
+						"x": 10,
+						"z": 8,
+						"horizontal": false
+					}
+				]
+			},
 			"render": true,
 			"rooftop": true
 		},
@@ -2280,6 +3376,32 @@
 					{
 						"x": 12,
 						"z": 7
+					}
+				]
+			},
+			"doors": {
+				"size_x": 16,
+				"size_z": 32,
+				"cells": [
+					{
+						"x": 12,
+						"z": 7,
+						"horizontal": false
+					},
+					{
+						"x": 12,
+						"z": 8,
+						"horizontal": false
+					},
+					{
+						"x": 6,
+						"z": 13,
+						"horizontal": true
+					},
+					{
+						"x": 7,
+						"z": 13,
+						"horizontal": true
 					}
 				]
 			},
@@ -2354,6 +3476,42 @@
 			"category": "walls",
 			"emoji": "🧱",
 			"subcategory": "corner",
+			"doors": {
+				"size_x": 16,
+				"size_z": 16,
+				"cells": [
+					{
+						"x": 2,
+						"z": 3,
+						"horizontal": false
+					},
+					{
+						"x": 2,
+						"z": 4,
+						"horizontal": false
+					},
+					{
+						"x": 5,
+						"z": 7,
+						"horizontal": true
+					},
+					{
+						"x": 8,
+						"z": 10,
+						"horizontal": false
+					},
+					{
+						"x": 11,
+						"z": 13,
+						"horizontal": true
+					},
+					{
+						"x": 12,
+						"z": 13,
+						"horizontal": true
+					}
+				]
+			},
 			"render": true,
 			"rooftop": true
 		},
@@ -2365,6 +3523,32 @@
 			"category": "walls",
 			"emoji": "🧱",
 			"subcategory": "gate",
+			"doors": {
+				"size_x": 7,
+				"size_z": 16,
+				"cells": [
+					{
+						"x": 1,
+						"z": 7,
+						"horizontal": false
+					},
+					{
+						"x": 5,
+						"z": 7,
+						"horizontal": false
+					},
+					{
+						"x": 1,
+						"z": 8,
+						"horizontal": false
+					},
+					{
+						"x": 5,
+						"z": 8,
+						"horizontal": false
+					}
+				]
+			},
 			"render": true,
 			"rooftop": true
 		},
@@ -2376,6 +3560,32 @@
 			"category": "walls",
 			"emoji": "🧱",
 			"subcategory": "gate",
+			"doors": {
+				"size_x": 10,
+				"size_z": 16,
+				"cells": [
+					{
+						"x": 2,
+						"z": 7,
+						"horizontal": false
+					},
+					{
+						"x": 7,
+						"z": 7,
+						"horizontal": false
+					},
+					{
+						"x": 2,
+						"z": 8,
+						"horizontal": false
+					},
+					{
+						"x": 7,
+						"z": 8,
+						"horizontal": false
+					}
+				]
+			},
 			"render": true,
 			"rooftop": true
 		},
@@ -2387,6 +3597,32 @@
 			"category": "walls",
 			"emoji": "🧱",
 			"subcategory": "gate",
+			"doors": {
+				"size_x": 7,
+				"size_z": 8,
+				"cells": [
+					{
+						"x": 1,
+						"z": 3,
+						"horizontal": false
+					},
+					{
+						"x": 5,
+						"z": 3,
+						"horizontal": false
+					},
+					{
+						"x": 1,
+						"z": 4,
+						"horizontal": false
+					},
+					{
+						"x": 5,
+						"z": 4,
+						"horizontal": false
+					}
+				]
+			},
 			"render": true,
 			"rooftop": true
 		},
@@ -2519,6 +3755,22 @@
 			"category": "walls",
 			"emoji": "🧱",
 			"subcategory": "moat",
+			"doors": {
+				"size_x": 21,
+				"size_z": 8,
+				"cells": [
+					{
+						"x": 19,
+						"z": 3,
+						"horizontal": false
+					},
+					{
+						"x": 19,
+						"z": 4,
+						"horizontal": false
+					}
+				]
+			},
 			"render": true,
 			"rooftop": true
 		},

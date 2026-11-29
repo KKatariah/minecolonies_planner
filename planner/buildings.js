@@ -13,7 +13,7 @@ import { cellSize } from "./config.js";
 import { settings } from "./display-settings.js";
 import { emit, on } from "./events.js";
 import { grid } from "./layout.js";
-import { fetchRooftopData, getExteriorDoors, getRooftopDataPath, getTopDownImage, hasTopDown } from "./rooftop.js";
+import { fetchTopDownFallbackData, getExteriorDoors, getRooftopDataPath, getTopDownImage, hasTopDown } from "./rooftop.js";
 
 export const placedSquares = [];
 const entriesByElement = new WeakMap();
@@ -181,7 +181,8 @@ export async function applyBuildingVisualMode(entry) {
 	// turned off, by the time each step finishes.
 	const stillWanted = () => settings.topDownRenders.get() && placedSquares.includes(entry);
 	try {
-		const gridData = dataPath ? await fetchRooftopData(dataPath) : null;
+		// Only fetched for a building with no 3D picture from above.
+		const gridData = await fetchTopDownFallbackData(entry);
 		if (!stillWanted()) return;
 		const sourceCanvas = await getTopDownImage(entry, gridData, dataPath);
 		if (!stillWanted()) return;
@@ -205,7 +206,7 @@ export async function applyBuildingVisualMode(entry) {
 		}
 		drawRenderTurned(entry.rooftopCanvas, sourceCanvas, entry.w, entry.h, entry.rotation);
 		entry.rooftopCanvas.hidden = false;
-		showDoorMarkers(entry, gridData && settings.doorLabels.get() ? getExteriorDoors(gridData, entry.rotation) : []);
+		showDoorMarkers(entry, settings.doorLabels.get() ? getExteriorDoors(entry, entry.rotation) : []);
 		setBuildingTopDownMode(entry, true);
 	} catch {
 		// Keep the flat look if the data can't be fetched.

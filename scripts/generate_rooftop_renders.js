@@ -7,7 +7,9 @@
 //
 // Each building's data goes to rooftop-data/<style>_<shape id>.json, and
 // the shape is marked `"rooftop": true` in styles/<style>.json - the planner
-// finds the file from that.
+// finds the file from that - with its exterior doors copied into `doors`
+// there (lib/rooftop-data.js exteriorDoors), so a building drawn from its 3D
+// render needs no data file at all.
 //
 // It also records where each building's hut block sits in its blueprint
 // (the `huts` field on each shape in styles/*.json: { size_x, size_z,
@@ -32,9 +34,10 @@ const fs = require("fs");
 const path = require("path");
 const zlib = require("zlib");
 const NBT = require("../lib/nbt.js");
-const { packRooftopData } = require("../lib/rooftop-data.js");
+const { exteriorDoors, packRooftopData } = require("../lib/rooftop-data.js");
 const { getSubcategory } = require("../planner/catalog.js");
 const { PACKS, blueprintRoot, buildCatalog } = require("./style-packs.js");
+const { writeStyleFile } = require("./style-files.js");
 
 const REPO_ROOT = path.join(__dirname, "..");
 const OUT_DIR = path.join(REPO_ROOT, "rooftop-data");
@@ -1091,6 +1094,7 @@ for (const pack of targets) {
 
 	for (const shape of shapes) {
 		delete shape.huts;
+		delete shape.doors;
 		const relPath = pack.handSourced
 			? resolveShapeBlueprint(shape, styleFile, index)
 			: generatedBlueprints.get(shape.id)?.replace(/\.blueprint$/, "");
@@ -1126,6 +1130,10 @@ for (const pack of targets) {
 			// Some catalog footprints are the blueprint turned a quarter; the
 			// planner corrects for that, so keep the blueprint's own size.
 			if (hutBlocks.length) shape.huts = { size_x: result.size_x, size_z: result.size_z, blocks: hutBlocks };
+			// Exterior doors go in the catalog too, so placing a building with a
+			// 3D render never needs this file.
+			const doors = exteriorDoors(result);
+			if (doors) shape.doors = doors;
 			fs.writeFileSync(path.join(OUT_DIR, `${outLabel}.json`), JSON.stringify(packRooftopData(result)));
 			const unresolvedCount = result.grid.flat().filter((c) => c && !c.icon).length;
 			const totalCount = result.grid.flat().filter((c) => c).length;
@@ -1137,7 +1145,7 @@ for (const pack of targets) {
 			skipCount++;
 		}
 	}
-	fs.writeFileSync(path.join(REPO_ROOT, styleFile), JSON.stringify(styleData, null, "\t") + "\n");
+	writeStyleFile(styleFile, styleData);
 	console.log(`${styleFile}: hut positions for ${shapes.filter((s) => s.huts).length}/${shapes.length} shapes`);
 }
 

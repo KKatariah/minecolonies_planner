@@ -31,6 +31,62 @@
 					}
 				]
 			},
+			"doors": {
+				"size_x": 99,
+				"size_z": 100,
+				"cells": [
+					{
+						"x": 66,
+						"z": 24,
+						"horizontal": true
+					},
+					{
+						"x": 32,
+						"z": 27,
+						"horizontal": false
+					},
+					{
+						"x": 32,
+						"z": 28,
+						"horizontal": false
+					},
+					{
+						"x": 70,
+						"z": 28,
+						"horizontal": true
+					},
+					{
+						"x": 32,
+						"z": 40,
+						"horizontal": true
+					},
+					{
+						"x": 35,
+						"z": 79,
+						"horizontal": true
+					},
+					{
+						"x": 31,
+						"z": 80,
+						"horizontal": true
+					},
+					{
+						"x": 35,
+						"z": 80,
+						"horizontal": true
+					},
+					{
+						"x": 39,
+						"z": 80,
+						"horizontal": true
+					},
+					{
+						"x": 59,
+						"z": 80,
+						"horizontal": false
+					}
+				]
+			},
 			"render": true,
 			"rooftop": true
 		},
@@ -119,6 +175,22 @@
 			"category": "decoration",
 			"emoji": "🌿",
 			"subcategory": "tree",
+			"doors": {
+				"size_x": 99,
+				"size_z": 51,
+				"cells": [
+					{
+						"x": 49,
+						"z": 8,
+						"horizontal": true
+					},
+					{
+						"x": 51,
+						"z": 8,
+						"horizontal": true
+					}
+				]
+			},
 			"render": true,
 			"rooftop": true
 		},
@@ -196,6 +268,22 @@
 			"category": "decoration",
 			"emoji": "🌿",
 			"subcategory": "tree",
+			"doors": {
+				"size_x": 20,
+				"size_z": 20,
+				"cells": [
+					{
+						"x": 9,
+						"z": 18,
+						"horizontal": true
+					},
+					{
+						"x": 11,
+						"z": 18,
+						"horizontal": true
+					}
+				]
+			},
 			"render": true,
 			"rooftop": true
 		},

@@ -9,6 +9,17 @@
 			"category": "decoration",
 			"emoji": "🌿",
 			"subcategory": "supplies",
+			"doors": {
+				"size_x": 35,
+				"size_z": 52,
+				"cells": [
+					{
+						"x": 23,
+						"z": 43,
+						"horizontal": false
+					}
+				]
+			},
 			"render": true,
 			"rooftop": true
 		},
@@ -20,6 +31,17 @@
 			"category": "decoration",
 			"emoji": "🌿",
 			"subcategory": "supplies",
+			"doors": {
+				"size_x": 35,
+				"size_z": 55,
+				"cells": [
+					{
+						"x": 23,
+						"z": 46,
+						"horizontal": false
+					}
+				]
+			},
 			"render": true,
 			"rooftop": true
 		},
@@ -326,6 +348,22 @@
 					}
 				]
 			},
+			"doors": {
+				"size_x": 17,
+				"size_z": 17,
+				"cells": [
+					{
+						"x": 8,
+						"z": 1,
+						"horizontal": true
+					},
+					{
+						"x": 9,
+						"z": 7,
+						"horizontal": true
+					}
+				]
+			},
 			"render": true,
 			"rooftop": true
 		},
@@ -344,6 +382,22 @@
 					{
 						"x": 6,
 						"z": 5
+					}
+				]
+			},
+			"doors": {
+				"size_x": 17,
+				"size_z": 17,
+				"cells": [
+					{
+						"x": 8,
+						"z": 1,
+						"horizontal": true
+					},
+					{
+						"x": 9,
+						"z": 7,
+						"horizontal": true
 					}
 				]
 			},
@@ -388,6 +442,17 @@
 					}
 				]
 			},
+			"doors": {
+				"size_x": 17,
+				"size_z": 17,
+				"cells": [
+					{
+						"x": 8,
+						"z": 5,
+						"horizontal": true
+					}
+				]
+			},
 			"render": true,
 			"rooftop": true
 		},
@@ -406,6 +471,22 @@
 					{
 						"x": 6,
 						"z": 5
+					}
+				]
+			},
+			"doors": {
+				"size_x": 17,
+				"size_z": 17,
+				"cells": [
+					{
+						"x": 8,
+						"z": 1,
+						"horizontal": true
+					},
+					{
+						"x": 9,
+						"z": 7,
+						"horizontal": true
 					}
 				]
 			},
@@ -430,6 +511,22 @@
 					}
 				]
 			},
+			"doors": {
+				"size_x": 17,
+				"size_z": 17,
+				"cells": [
+					{
+						"x": 8,
+						"z": 1,
+						"horizontal": true
+					},
+					{
+						"x": 9,
+						"z": 7,
+						"horizontal": true
+					}
+				]
+			},
 			"render": true,
 			"rooftop": true
 		},
@@ -448,6 +545,22 @@
 					{
 						"x": 6,
 						"z": 5
+					}
+				]
+			},
+			"doors": {
+				"size_x": 17,
+				"size_z": 17,
+				"cells": [
+					{
+						"x": 8,
+						"z": 1,
+						"horizontal": true
+					},
+					{
+						"x": 9,
+						"z": 7,
+						"horizontal": true
 					}
 				]
 			},
@@ -990,6 +1103,17 @@
 					}
 				]
 			},
+			"doors": {
+				"size_x": 17,
+				"size_z": 17,
+				"cells": [
+					{
+						"x": 2,
+						"z": 5,
+						"horizontal": true
+					}
+				]
+			},
 			"render": true,
 			"rooftop": true
 		},
@@ -1048,6 +1172,42 @@
 					{
 						"x": 4,
 						"z": 14
+					}
+				]
+			},
+			"doors": {
+				"size_x": 17,
+				"size_z": 17,
+				"cells": [
+					{
+						"x": 5,
+						"z": 3,
+						"horizontal": false
+					},
+					{
+						"x": 11,
+						"z": 3,
+						"horizontal": false
+					},
+					{
+						"x": 13,
+						"z": 6,
+						"horizontal": true
+					},
+					{
+						"x": 15,
+						"z": 10,
+						"horizontal": true
+					},
+					{
+						"x": 5,
+						"z": 13,
+						"horizontal": false
+					},
+					{
+						"x": 11,
+						"z": 13,
+						"horizontal": false
 					}
 				]
 			},
@@ -1130,6 +1290,22 @@
 					{
 						"x": 5,
 						"z": 18
+					}
+				]
+			},
+			"doors": {
+				"size_x": 17,
+				"size_z": 51,
+				"cells": [
+					{
+						"x": 13,
+						"z": 23,
+						"horizontal": true
+					},
+					{
+						"x": 14,
+						"z": 23,
+						"horizontal": true
 					}
 				]
 			},
@@ -1342,6 +1518,22 @@
 					}
 				]
 			},
+			"doors": {
+				"size_x": 17,
+				"size_z": 17,
+				"cells": [
+					{
+						"x": 2,
+						"z": 2,
+						"horizontal": true
+					},
+					{
+						"x": 4,
+						"z": 14,
+						"horizontal": true
+					}
+				]
+			},
 			"render": true,
 			"rooftop": true
 		},
@@ -1379,6 +1571,42 @@
 					{
 						"x": 4,
 						"z": 12
+					}
+				]
+			},
+			"doors": {
+				"size_x": 17,
+				"size_z": 17,
+				"cells": [
+					{
+						"x": 5,
+						"z": 4,
+						"horizontal": false
+					},
+					{
+						"x": 11,
+						"z": 4,
+						"horizontal": false
+					},
+					{
+						"x": 5,
+						"z": 9,
+						"horizontal": false
+					},
+					{
+						"x": 11,
+						"z": 9,
+						"horizontal": false
+					},
+					{
+						"x": 6,
+						"z": 11,
+						"horizontal": true
+					},
+					{
+						"x": 9,
+						"z": 11,
+						"horizontal": true
 					}
 				]
 			},

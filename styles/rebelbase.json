@@ -163,6 +163,17 @@
 			"category": "decoration",
 			"emoji": "🌿",
 			"subcategory": "supplies",
+			"doors": {
+				"size_x": 35,
+				"size_z": 29,
+				"cells": [
+					{
+						"x": 18,
+						"z": 22,
+						"horizontal": true
+					}
+				]
+			},
 			"render": true,
 			"rooftop": true
 		},
@@ -174,6 +185,17 @@
 			"category": "decoration",
 			"emoji": "🌿",
 			"subcategory": "supplies",
+			"doors": {
+				"size_x": 35,
+				"size_z": 29,
+				"cells": [
+					{
+						"x": 18,
+						"z": 22,
+						"horizontal": true
+					}
+				]
+			},
 			"render": true,
 			"rooftop": true
 		},
@@ -1718,6 +1740,17 @@
 					{
 						"x": 2,
 						"z": 2
+					}
+				]
+			},
+			"doors": {
+				"size_x": 5,
+				"size_z": 7,
+				"cells": [
+					{
+						"x": 2,
+						"z": 1,
+						"horizontal": true
 					}
 				]
 			},

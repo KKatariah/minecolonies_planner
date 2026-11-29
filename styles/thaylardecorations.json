@@ -20,6 +20,22 @@
 			"category": "decoration",
 			"emoji": "🌿",
 			"subcategory": "homes",
+			"doors": {
+				"size_x": 16,
+				"size_z": 12,
+				"cells": [
+					{
+						"x": 12,
+						"z": 3,
+						"horizontal": true
+					},
+					{
+						"x": 6,
+						"z": 4,
+						"horizontal": false
+					}
+				]
+			},
 			"render": true,
 			"rooftop": true
 		},
@@ -31,6 +47,17 @@
 			"category": "decoration",
 			"emoji": "🌿",
 			"subcategory": "homes",
+			"doors": {
+				"size_x": 18,
+				"size_z": 25,
+				"cells": [
+					{
+						"x": 13,
+						"z": 18,
+						"horizontal": false
+					}
+				]
+			},
 			"render": true,
 			"rooftop": true
 		},
@@ -42,6 +69,42 @@
 			"category": "decoration",
 			"emoji": "🌿",
 			"subcategory": "homes",
+			"doors": {
+				"size_x": 22,
+				"size_z": 27,
+				"cells": [
+					{
+						"x": 4,
+						"z": 9,
+						"horizontal": true
+					},
+					{
+						"x": 6,
+						"z": 10,
+						"horizontal": true
+					},
+					{
+						"x": 15,
+						"z": 10,
+						"horizontal": false
+					},
+					{
+						"x": 15,
+						"z": 11,
+						"horizontal": false
+					},
+					{
+						"x": 16,
+						"z": 17,
+						"horizontal": false
+					},
+					{
+						"x": 16,
+						"z": 18,
+						"horizontal": false
+					}
+				]
+			},
 			"render": true,
 			"rooftop": true
 		},
@@ -53,6 +116,17 @@
 			"category": "decoration",
 			"emoji": "🌿",
 			"subcategory": "homes",
+			"doors": {
+				"size_x": 64,
+				"size_z": 52,
+				"cells": [
+					{
+						"x": 28,
+						"z": 27,
+						"horizontal": false
+					}
+				]
+			},
 			"render": true,
 			"rooftop": true
 		},

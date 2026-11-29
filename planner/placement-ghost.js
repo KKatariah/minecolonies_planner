@@ -10,7 +10,7 @@ import { drawRenderTurned } from "./buildings.js";
 import { cellSize } from "./config.js";
 import { settings } from "./display-settings.js";
 import { grid } from "./layout.js";
-import { fetchRooftopData, getRooftopDataPath, getTopDownImage, hasTopDown } from "./rooftop.js";
+import { fetchTopDownFallbackData, getRooftopDataPath, getTopDownImage, hasTopDown } from "./rooftop.js";
 
 const container = document.createElement("div");
 container.className = "placement-ghosts";
@@ -42,7 +42,7 @@ async function drawGhostRender(el, shape, w, h, rotation, key) {
 	if (!settings.topDownRenders.get() || !hasTopDown(shape)) return;
 	try {
 		const dataPath = getRooftopDataPath(shape);
-		const gridData = dataPath ? await fetchRooftopData(dataPath) : null;
+		const gridData = await fetchTopDownFallbackData(shape);
 		const source = await getTopDownImage(shape, gridData, dataPath);
 		if (!source) return;
 		const turns = renderRotation(source, w, h, rotation);

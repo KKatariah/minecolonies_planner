@@ -46,6 +46,7 @@ const { assetsRoot, resolveBlockTexture, exportTexture } = require("./block-text
 const { bakeBlock, boxQuads, coversCell, normalOf } = require("./block-models.js");
 const { entityQuads } = require("./drawn-models.js");
 const { generateThumbnails } = require("./generate_thumbnails.js");
+const { writeStyleFile } = require("./style-files.js");
 
 const OUT_DIR = path.join(REPO_ROOT, "iso-renders");
 // The pictures' size limit, in pixels (the preview box at 2x, roughly), and
@@ -522,7 +523,7 @@ async function main() {
 			written++;
 		}
 		for (const shape of styleData.shapes) if (rendered.has(shape.id)) shape.render = true;
-		fs.writeFileSync(path.join(REPO_ROOT, styleFile), JSON.stringify(styleData, null, "\t") + "\n");
+		writeStyleFile(styleFile, styleData);
 		console.log(`${pack.id}: ${written} buildings, ${(bytes / 1024 / 1024).toFixed(1)} MB`);
 	}
 	await renderer.close();

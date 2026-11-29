@@ -203,7 +203,9 @@ let costRequestId = 0;
 async function updateCostPanel() {
 	const requestId = ++costRequestId;
 	const shape = getPreviewedShape();
-	const levels = shape ? await getShapeLevels(shape) : null;
+	// The icon list is only for this panel, so it loads alongside the first
+	// costs shown.
+	const [levels] = shape ? await Promise.all([getShapeLevels(shape), loadMaterialIcons()]) : [null];
 	if (requestId !== costRequestId) return; // the selection moved on meanwhile
 	if (!Array.isArray(levels) || !levels.length) {
 		costCard.hidden = true;
@@ -240,15 +242,22 @@ async function updateCostPanel() {
 	`;
 }
 
-async function loadMaterialIcons() {
-	try {
-		const response = await fetch("images/material-icons.json");
-		if (!response.ok) return;
-		materialIcons = await response.json();
-		updateCostPanel();
-	} catch {
-		// Without the manifest every material gets the placeholder swatch.
-	}
+// Fetches the block id -> icon list once. Without it every material gets the
+// placeholder swatch; a failed fetch is tried again next time.
+let materialIconsRequest = null;
+function loadMaterialIcons() {
+	materialIconsRequest ??= fetch("images/material-icons.json")
+		.then((response) => {
+			if (!response.ok) throw new Error(`HTTP ${response.status}`);
+			return response.json();
+		})
+		.then((icons) => {
+			materialIcons = icons;
+		})
+		.catch(() => {
+			materialIconsRequest = null;
+		});
+	return materialIconsRequest;
 }
 
 export function initPreview() {
@@ -267,5 +276,4 @@ export function initPreview() {
 		if (setting === "doorLabels" && viewMode === "top") showPreviewView("top");
 	});
 	updatePreviewSidebar();
-	loadMaterialIcons();
 }

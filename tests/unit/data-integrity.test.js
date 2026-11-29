@@ -37,7 +37,7 @@ const KNOWN_FOOTPRINT_MISMATCHES = new Set([]);
 const styles = STYLE_FILES.map((file) => ({ file, data: readJson(file) }));
 
 // Each style's per-level materials, in styles/<id>.levels.json beside it
-// (scripts/style-levels.js): style file -> { shape id: levels }.
+// (scripts/style-files.js): style file -> { shape id: levels }.
 const levelsFileOf = (file) => file.replace(/\.json$/, ".levels.json");
 const levelsByStyle = new Map(STYLE_FILES.map((file) => [file, readJson(levelsFileOf(file))]));
 const levelsOf = (file, id) => (Object.hasOwn(levelsByStyle.get(file), id) ? levelsByStyle.get(file)[id] : undefined);
@@ -328,6 +328,7 @@ test("every HTML page's scripts and stylesheets exist", () => {
 test("every page's module import graph resolves", () => {
 	const pages = fs.readdirSync(REPO_ROOT).filter((f) => f.endsWith(".html"));
 	const importPattern = /(?:\bimport\s[^;]*?from\s*|\bimport\s*\(\s*|\bimport\s+|new URL\(\s*)["'](\.{1,2}\/[^"']+)["']/g;
+	const pageUrlPattern = /new URL\(\s*["']([a-z][^"':]*)["']\s*,\s*document\.baseURI/g;
 	for (const page of pages) {
 		const html = fs.readFileSync(path.join(REPO_ROOT, page), "utf8");
 		const entry = /<script[^>]*src="([^"]+)"/.exec(html)[1];
@@ -340,6 +341,8 @@ test("every page's module import graph resolves", () => {
 			assert.ok(fs.existsSync(file), `${page}: ${path.relative(REPO_ROOT, file)} is imported but missing`);
 			const code = fs.readFileSync(file, "utf8");
 			for (const m of code.matchAll(importPattern)) queue.push(path.join(path.dirname(file), m[1]));
+			// Workers are started by a page-relative URL (lib/world-terrain.js).
+			for (const m of code.matchAll(pageUrlPattern)) queue.push(path.join(REPO_ROOT, m[1]));
 		}
 		assert.ok(seen.size > 1, `${page}: entry module imports nothing`);
 	}
@@ -352,6 +355,7 @@ test("the published site (scripts/build_site.js) has every file the pages load",
 	const rel = (file) => path.relative(REPO_ROOT, file).split(path.sep).join("/");
 	const needed = new Set();
 	const importPattern = /(?:\bimport\s[^;]*?from\s*|\bimport\s*\(\s*|\bimport\s+|new URL\(\s*)["'](\.{1,2}\/[^"']+)["']/g;
+	const pageUrlPattern = /new URL\(\s*["']([a-z][^"':]*)["']\s*,\s*document\.baseURI/g;
 	for (const page of fs.readdirSync(REPO_ROOT).filter((f) => f.endsWith(".html"))) {
 		needed.add(page);
 		const html = fs.readFileSync(path.join(REPO_ROOT, page), "utf8");
@@ -363,6 +367,8 @@ test("the published site (scripts/build_site.js) has every file the pages load",
 			needed.add(rel(file));
 			const code = fs.readFileSync(file, "utf8");
 			for (const m of code.matchAll(importPattern)) queue.push(path.join(path.dirname(file), m[1]));
+			// Workers are started by a page-relative URL (lib/world-terrain.js).
+			for (const m of code.matchAll(pageUrlPattern)) queue.push(path.join(REPO_ROOT, m[1]));
 			// Data fetched by a fixed path (manifests, sample files).
 			for (const m of code.matchAll(/\bfetch\(\s*["']([^"']+)["']/g)) needed.add(m[1]);
 		}
@@ -387,20 +393,42 @@ test("every url() in styles.css points at a real file", () => {
 	for (const url of urls) assert.ok(exists(url), `styles.css -> ${url} missing`);
 });
 
-// Style names with CJK characters (Cyan Ancient City) draw them from the
-// small fonts/unifont-ui.woff2 rather than the ~900KB full Unifont, which only
-// works if its @font-face unicode-range lists exactly those characters.
-test("the Unifont UI subset covers the CJK characters in style names", () => {
-	const isIdeograph = (cp) => cp >= 0x3400 && cp <= 0x9fff;
-	const labels = require("../../planner/config.js").STYLE_FILES.map((style) => style.label).join("");
-	const needed = [...new Set([...labels].map((ch) => ch.codePointAt(0)).filter(isIdeograph))].sort((a, b) => a - b);
-	const css = fs.readFileSync(path.join(REPO_ROOT, "styles.css"), "utf8");
-	const face = css.match(/@font-face\s*{[^}]*font-family:\s*"Unifont UI"[^}]*}/);
-	assert.ok(face, 'styles.css has no "Unifont UI" @font-face');
-	const range = (face[0].match(/unicode-range:([^;]*);/) || [, ""])[1];
-	const listed = [...range.matchAll(/U\+([0-9A-F]+)/gi)].map((m) => parseInt(m[1], 16)).sort((a, b) => a - b);
-	assert.deepEqual(listed, needed, "rerun scripts/subset_ui_font.py and paste its unicode-range into styles.css");
-	assert.ok(exists("fonts/unifont-ui.woff2"));
+// The fonts are split by unicode-range (scripts/subset_fonts.py) so a visit
+// fetches only small parts: the site's own text must all fall in the
+// Minecraft font's core part or the Unifont UI part (or the listed few in
+// neither font), or showing it pulls in a big file. Collected exactly as the
+// script collects it.
+test("the small font parts cover every character of the site's own text", () => {
+	const read = (rel) => fs.readFileSync(path.join(REPO_ROOT, rel), "utf8");
+	const inDir = (dir) => fs.readdirSync(path.join(REPO_ROOT, dir)).filter((f) => f.endsWith(".js")).map((f) => `${dir}/${f}`);
+	const css = read("styles.css");
+	const generated = /\/\* fonts:start[\s\S]*?\/\* fonts:end \*\//;
+	assert.match(css, generated, "styles.css has no fonts:start ... fonts:end block");
+	let text = [...inDir("planner"), ...inDir("lib"), ...inDir("pages")].map(read).join("");
+	text += fs.readdirSync(REPO_ROOT).filter((f) => f.endsWith(".html")).map(read).join("");
+	text += css.replace(generated, "");
+	for (const file of fs.readdirSync(path.join(REPO_ROOT, "styles")).filter((f) => f.endsWith(".json") && !f.endsWith(".levels.json"))) {
+		const data = readJson(`styles/${file}`);
+		text += (data.name || "") + data.shapes.map((shape) => shape.label || "").join("");
+	}
+
+	const parse = (range) =>
+		[...range.matchAll(/U\+([0-9A-F]+)(?:-([0-9A-F]+))?/gi)].map((m) => [parseInt(m[1], 16), parseInt(m[2] || m[1], 16)]);
+	const rangeOf = (src) => {
+		const face = css.match(new RegExp(`@font-face\\s*{[^}]*url\\("fonts/${src}"\\)[^}]*}`));
+		assert.ok(face, `styles.css has no @font-face for fonts/${src}`);
+		assert.ok(exists(`fonts/${src}`), `fonts/${src} missing`);
+		return parse(face[0].match(/unicode-range:([^;]*);/)[1]);
+	};
+	const covered = [
+		...rangeOf("minecraft-regular-core.woff2"),
+		...rangeOf("unifont-ui.woff2"),
+		...parse((css.match(/In neither font[^:]*:([^*]*)\*\//) || [, ""])[1]),
+	];
+	const uncovered = [...new Set([...text].map((ch) => ch.codePointAt(0)).filter((cp) => cp >= 0x20))]
+		.filter((cp) => !covered.some(([lo, hi]) => cp >= lo && cp <= hi))
+		.map((cp) => `U+${cp.toString(16).toUpperCase().padStart(4, "0")} ${String.fromCodePoint(cp)}`);
+	assert.deepEqual(uncovered, [], "rerun scripts/subset_fonts.py (needs the .otf originals in fonts/originals/)");
 });
 
 test("nav links point at pages that exist", () => {
@@ -470,6 +498,20 @@ test("rooftop data packs to a palette and expands back to the same grid", () => 
 	assert.deepEqual(expandRooftopData(v1).grid, [[null, a, a], [a, null, a]]);
 	const legacy = { size_x: 3, size_z: 2, grid };
 	assert.equal(expandRooftopData(legacy), legacy);
+});
+
+// The grid marks a building's doors from its catalog entry, not its data.
+test("every shape's catalog doors match its top-down data", () => {
+	const { exteriorDoors } = require("../../lib/rooftop-data.js");
+	const wrong = [];
+	for (const { file, data } of styles) {
+		for (const shape of data.shapes) {
+			const dataPath = rooftopFiles.get(`${file}::${shape.id}`);
+			const expected = dataPath ? exteriorDoors(expandRooftopData(readJson(dataPath))) : null;
+			if (JSON.stringify(shape.doors ?? null) !== JSON.stringify(expected)) wrong.push(`${file}::${shape.id}`);
+		}
+	}
+	assert.deepEqual(wrong, [], "rerun scripts/generate_rooftop_renders.js for these");
 });
 
 test("every rooftop data file is in the current (version 2) format", () => {
