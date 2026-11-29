@@ -17,9 +17,10 @@
 // Blueprints come from a folder of extracted packs (see extract_jars.py).
 // Run generate_style_catalogs.js and resolve_material_icons.js first:
 //
-//   MINECOLONIES_BLUEPRINTS=/tmp/bp node scripts/generate_rooftop_renders.js [style ids...]
+//   MINECOLONIES_BLUEPRINTS=/tmp/bp node scripts/generate_rooftop_renders.js [--shapes ID,ID] [style ids...]
 //
 // With style ids, only those styles are redone; the rest are left alone.
+// --shapes redoes just those shape ids.
 //
 // Every rule below (fence/wall connections, door labeling, stair/shingle
 // facing, trapdoor/ladder/button edge-hugging, tile-entity retexturing,
@@ -792,9 +793,9 @@ function topDownGrid(v, idx = unpackIndices(v)) {
 // matches found on manual review of every disambiguated case - shared
 // basenames like turn/station/end all resolved to their own family's
 // folder correctly), 2 explicit one-off renames account for the rest of
-// the near-total coverage, and the last 2 (monorail_short_a/b) have no
-// corresponding blueprint file in the mod source at all - not a matching
-// failure, confirmed by direct directory listing.
+// the near-total coverage, and the last 2 (monorail_short_a/b) had no
+// blueprint in the mod source then; MineColonies 1.1.1420 has one
+// (monorail/short), now an override below for both.
 function norm(s) {
 	return s.toLowerCase().replace(/[^a-z0-9]/g, "");
 }
@@ -834,6 +835,10 @@ const OVERRIDES = {
 	"styles/caledonia.json::roads_station_medium": { folder: "infrastructure/roads", key: "station_med" },
 	"styles/caledonia.json::monorail_plug_b": { folder: "infrastructure/monorail", key: "plubb" },
 	"styles/caledonia.json::birail_plug_b": { folder: "infrastructure/birail", key: "plubb" },
+	// The pack (MineColonies 1.1.1420) has one short monorail piece; the
+	// hand-sourced catalog lists an A and a B, both 7x5 like it.
+	"styles/caledonia.json::monorail_short_a": { folder: "infrastructure/monorail", key: "short" },
+	"styles/caledonia.json::monorail_short_b": { folder: "infrastructure/monorail", key: "short" },
 };
 
 // Subcategories come from the planner itself (planner/catalog.js), so the
@@ -1058,7 +1063,11 @@ function compositeHutBlueprint(parentPath, folderIndex, styleRoot) {
 }
 
 fs.mkdirSync(OUT_DIR, { recursive: true });
-const only = new Set(process.argv.slice(2));
+const argv = process.argv.slice(2);
+// --shapes a,b: just those shapes, leaving the style's other renders.
+const shapesFlag = argv.indexOf("--shapes");
+const onlyShapes = shapesFlag >= 0 ? new Set(argv[shapesFlag + 1].split(",")) : null;
+const only = new Set(argv.filter((arg, i) => !arg.startsWith("--") && i !== shapesFlag + 1));
 const targets = PACKS.filter((pack) => !only.size || only.has(pack.id));
 let successCount = 0;
 let skipCount = 0;
@@ -1067,7 +1076,7 @@ for (const pack of targets) {
 	const styleFile = `styles/${pack.id}.json`;
 	const styleRoot = path.join(BLUEPRINT_ROOT, pack.dir);
 	const styleData = JSON.parse(fs.readFileSync(path.join(REPO_ROOT, styleFile), "utf8"));
-	const shapes = styleData.shapes;
+	const shapes = styleData.shapes.filter((shape) => !onlyShapes || onlyShapes.has(shape.id));
 	// Generated styles know each shape's blueprint exactly; the hand-sourced
 	// ones are matched by name (resolveShapeBlueprint).
 	const generatedBlueprints = pack.handSourced ? null : buildCatalog(pack, BLUEPRINT_ROOT).blueprints;

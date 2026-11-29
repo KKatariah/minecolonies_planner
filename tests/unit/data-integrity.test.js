@@ -36,16 +36,31 @@ const KNOWN_FOOTPRINT_MISMATCHES = new Set([]);
 
 const styles = STYLE_FILES.map((file) => ({ file, data: readJson(file) }));
 
-function levelProblem(shape) {
-	if (shape.levels === undefined) return null; // optional - cost card just hides
-	if (!Array.isArray(shape.levels) || shape.levels.length === 0) return "levels must be a non-empty array";
-	for (let i = 0; i < shape.levels.length; i++) {
-		if (shape.levels[i].level !== i + 1) {
-			return `levels[${i}].level is ${shape.levels[i].level}, expected ${i + 1}`;
+// Each style's per-level materials, in styles/<id>.levels.json beside it
+// (scripts/style-levels.js): style file -> { shape id: levels }.
+const levelsFileOf = (file) => file.replace(/\.json$/, ".levels.json");
+const levelsByStyle = new Map(STYLE_FILES.map((file) => [file, readJson(levelsFileOf(file))]));
+const levelsOf = (file, id) => (Object.hasOwn(levelsByStyle.get(file), id) ? levelsByStyle.get(file)[id] : undefined);
+
+function levelProblem(levels) {
+	if (levels === undefined) return null; // optional - cost card just hides
+	if (!Array.isArray(levels) || levels.length === 0) return "levels must be a non-empty array";
+	for (let i = 0; i < levels.length; i++) {
+		if (levels[i].level !== i + 1) {
+			return `levels[${i}].level is ${levels[i].level}, expected ${i + 1}`;
 		}
 	}
 	return null;
 }
+
+test("level data lives in each style's levels file, keyed by real shape ids", () => {
+	for (const { file, data } of styles) {
+		const ids = new Set(data.shapes.map((shape) => shape.id));
+		for (const shape of data.shapes) assert.equal(shape.levels, undefined, `${file}::${shape.id}: levels belong in ${levelsFileOf(file)}`);
+		const stray = Object.keys(levelsByStyle.get(file)).filter((id) => !ids.has(id));
+		assert.deepEqual(stray, [], `${levelsFileOf(file)}: levels for shapes ${file} doesn't have`);
+	}
+});
 
 test("every style file is valid JSON with a name and a non-empty shapes list", () => {
 	for (const { file, data } of styles) {
@@ -79,10 +94,11 @@ test("shape level data is sequential and material counts are positive integers",
 	for (const { file, data } of styles) {
 		for (const shape of data.shapes) {
 			const key = `${file}::${shape.id}`;
+			const levels = levelsOf(file, shape.id);
 			if (!KNOWN_LEVEL_ISSUES.has(key)) {
-				assert.equal(levelProblem(shape), null, key);
+				assert.equal(levelProblem(levels), null, key);
 			}
-			for (const level of shape.levels || []) {
+			for (const level of levels || []) {
 				for (const field of ["materials", "upgradeCost"]) {
 					if (level[field] === undefined) continue;
 					for (const [material, count] of Object.entries(level[field])) {
@@ -102,7 +118,7 @@ test("allow-listed known issues are still real (remove the entry once fixed)", (
 		const [file, id] = key.split("::");
 		const shape = readJson(file).shapes.find((s) => s.id === id);
 		assert.ok(shape, `${key} no longer exists - remove it from KNOWN_LEVEL_ISSUES`);
-		assert.notEqual(levelProblem(shape), null, `${key} looks fixed - remove it from KNOWN_LEVEL_ISSUES`);
+		assert.notEqual(levelProblem(levelsOf(file, id)), null, `${key} looks fixed - remove it from KNOWN_LEVEL_ISSUES`);
 	}
 });
 
@@ -353,7 +369,7 @@ test("the published site (scripts/build_site.js) has every file the pages load",
 	}
 	const css = fs.readFileSync(path.join(REPO_ROOT, "styles.css"), "utf8");
 	for (const m of css.matchAll(/url\(["']?([^"')]+)["']?\)/g)) if (!m[1].startsWith("data:")) needed.add(m[1]);
-	for (const file of STYLE_FILES) needed.add(file);
+	for (const file of STYLE_FILES) needed.add(file).add(levelsFileOf(file));
 	for (const dataPath of rooftopFiles.values()) needed.add(dataPath);
 	for (const base of renderBases.values()) for (const view of ["front", "back", "top", "thumb"]) needed.add(`${base}_${view}.webp`);
 	for (const icon of Object.values(readJson("images/material-icons.json"))) needed.add(icon);
@@ -421,21 +437,44 @@ test("canal's starting width matches the narrow side of a style's straight canal
 
 test("rooftop data packs to a palette and expands back to the same grid", () => {
 	const { packRooftopData } = require("../../lib/rooftop-data.js");
-	const a = { name: "minecraft:stone", icon: "x.png", y: 3 };
+	// As the generator writes cells: the usually-null fields always there.
+	const unset = { shape: null, facingDarken: null, fenceConnections: null, wallConnections: null, topper: null };
+	const a = { name: "minecraft:stone", icon: "images/materials/minecraft_block_stone.png", ...unset, y: 3 };
+	const fence = {
+		...a,
+		shape: "fence",
+		fenceConnections: { n: true },
+		topper: { icon: "images/materials/minecraft_block_torch.png" },
+		underlayIcon: "images/materials/minecraft_block_grass.png",
+	};
+	const unresolved = { ...a, name: "mod:unknown", icon: null };
 	const grid = [
 		[null, a, { ...a }],
-		[{ ...a, y: 4 }, null, a],
+		[{ ...a, y: 4 }, fence, unresolved],
 	];
 	const packed = packRooftopData({ size_x: 3, size_z: 2, grid });
-	assert.equal(packed.palette.length, 3, "null + two distinct cells");
+	assert.equal(packed.palette.length, 5, "null + four distinct cells");
 	assert.deepEqual(packed.rows, [
 		[0, 1, 1],
-		[2, 0, 1],
+		[2, 3, 4],
 	]);
+	// Stored lean: no null fields, icons by file name.
+	assert.deepEqual(packed.palette[1], { name: "minecraft:stone", icon: "minecraft_block_stone", y: 3 });
+	assert.deepEqual(packed.palette[3].topper, { icon: "minecraft_block_torch" });
+	assert.equal(packed.palette[3].underlayIcon, "minecraft_block_grass");
+	assert.ok(!("icon" in packed.palette[4]));
 	assert.deepEqual(expandRooftopData(JSON.parse(JSON.stringify(packed))), { size_x: 3, size_z: 2, grid });
-	// Files in the old one-object-per-cell form still load.
+	// Version-1 files (palette cells in full) and the old one-object-per-cell
+	// form still load.
+	const v1 = { size_x: 3, size_z: 2, palette: [null, a], rows: [[0, 1, 1], [1, 0, 1]] };
+	assert.deepEqual(expandRooftopData(v1).grid, [[null, a, a], [a, null, a]]);
 	const legacy = { size_x: 3, size_z: 2, grid };
 	assert.equal(expandRooftopData(legacy), legacy);
+});
+
+test("every rooftop data file is in the current (version 2) format", () => {
+	const old = fs.readdirSync(path.join(REPO_ROOT, "rooftop-data")).filter((f) => readJson(`rooftop-data/${f}`).v !== 2);
+	assert.deepEqual(old, [], "rewrite these with lib/rooftop-data.js packRooftopData");
 });
 
 // Every view, plus the tray's thumbnail (scripts/generate_thumbnails.js).

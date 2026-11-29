@@ -1,7 +1,7 @@
 // Writes styles/<id>.json for every generated style in scripts/style-packs.js
 // (all but the hand-sourced Caledonia and Medieval Spruce), straight from the
-// packs' blueprints: one shape per building, its footprint, category, and
-// per-level materials and upgrade costs.
+// packs' blueprints: one shape per building, its footprint and category,
+// with its per-level materials and upgrade costs in styles/<id>.levels.json.
 //
 // Run before generate_rooftop_renders.js and generate_iso_renders.js, which
 // add each shape's hut positions and render flags to these files (a rerun
@@ -15,6 +15,7 @@
 const fs = require("fs");
 const path = require("path");
 const { PACKS, REPO_ROOT, blueprintRoot, buildCatalog } = require("./style-packs.js");
+const { writeLevelsFile } = require("./style-levels.js");
 
 const root = blueprintRoot();
 const only = new Set(process.argv.slice(2));
@@ -32,6 +33,8 @@ for (const pack of PACKS) {
 		const before = previous.get(shape.id);
 		for (const key of ["huts", "render", "rooftop"]) if (before?.[key] !== undefined) shape[key] = before[key];
 	}
+	// Per-level materials go to styles/<id>.levels.json (scripts/style-levels.js).
+	writeLevelsFile(pack.id, catalog.shapes);
 	fs.writeFileSync(file, JSON.stringify(catalog, null, "\t") + "\n");
 	const byCategory = {};
 	for (const shape of catalog.shapes) byCategory[shape.category] = (byCategory[shape.category] || 0) + 1;

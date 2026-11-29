@@ -1,1 +1,1 @@
-{"size_x":10,"size_z":2,"palette":[null,{"name":"domum_ornamentum:side_framed","icon":"images/materials/minecraft_block_polished_diorite.png","shape":null,"facingDarken":null,"fenceConnections":null,"wallConnections":null,"topper":null,"y":3}],"rows":[[1,0,0,0,0,0,0,0,0,1],[1,0,0,0,0,0,0,0,0,1]]}
+{"v":2,"size_x":10,"size_z":2,"palette":[null,{"name":"domum_ornamentum:side_framed","icon":"minecraft_block_polished_diorite","y":3}],"rows":[[1,0,0,0,0,0,0,0,0,1],[1,0,0,0,0,0,0,0,0,1]]}

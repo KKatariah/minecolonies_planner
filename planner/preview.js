@@ -6,7 +6,7 @@
 
 import { escapeHtml } from "../lib/dom.js";
 import { renderGrid } from "../lib/rooftop-render.js";
-import { activeStyleFile, getFrontImageCandidates, getStyleShapes } from "./catalog.js";
+import { activeStyleFile, getFrontImageCandidates, getShapeLevels, getStyleShapes } from "./catalog.js";
 import { STYLE_FILES } from "./config.js";
 import { settings } from "./display-settings.js";
 import { on } from "./events.js";
@@ -198,9 +198,13 @@ function renderMaterialsList(materials) {
 
 // Level buttons, then what the chosen level costs: the build for Level 1,
 // else the upgrade from the level before. Hidden for shapes without level
-// data.
-function updateCostPanel() {
-	const levels = getPreviewedShape()?.levels;
+// data (and while a style's levels are first fetched).
+let costRequestId = 0;
+async function updateCostPanel() {
+	const requestId = ++costRequestId;
+	const shape = getPreviewedShape();
+	const levels = shape ? await getShapeLevels(shape) : null;
+	if (requestId !== costRequestId) return; // the selection moved on meanwhile
 	if (!Array.isArray(levels) || !levels.length) {
 		costCard.hidden = true;
 		costLevelsEl.replaceChildren();
@@ -255,6 +259,8 @@ export function initPreview() {
 	on("selection-changed", ({ buildingSelected, shapeSelected } = {}) => {
 		if (buildingSelected || shapeSelected) selectedCostLevel = 1;
 		updatePreviewSidebar();
+		// Not the last building's costs while this one's load.
+		costCard.hidden = true;
 		updateCostPanel();
 	});
 	on("display-changed", (setting) => {

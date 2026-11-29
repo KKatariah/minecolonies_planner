@@ -80,8 +80,9 @@ export const RUN_KITS = {
 			tee: { id: "birail_tee", arms: "NEW", center: { x: 6, y: 6 } },
 			cross: { id: "birail_cross", arms: "NESW", center: { x: 6, y: 6 } },
 		},
-		// monorail_short_a/b are in the style but have no blueprint in the
-		// mod, so a run ends with a long piece slid back to fit.
+		// A run ends with a long piece slid back to fit. (monorail_short_a/b
+		// - both the pack's one 7-long short piece - could end it instead,
+		// like birail_short.)
 		monorail: {
 			thickness: 5,
 			axis: "horizontal",

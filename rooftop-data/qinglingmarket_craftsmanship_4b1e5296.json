@@ -1,1 +1,1 @@
-{"size_x":1,"size_z":1,"palette":[null,{"name":"domum_ornamentum:shingle_flat","icon":"images/materials/domum_ornamentum_block_cobblestone_extra.png","shape":null,"facingDarken":"bottom","fenceConnections":null,"wallConnections":null,"topper":null,"y":2}],"rows":[[1]]}
+{"v":2,"size_x":1,"size_z":1,"palette":[null,{"name":"domum_ornamentum:shingle_flat","icon":"domum_ornamentum_block_cobblestone_extra","facingDarken":"bottom","y":2}],"rows":[[1]]}

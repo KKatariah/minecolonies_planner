@@ -86,6 +86,36 @@ export function getRooftopDataFile(shape) {
 	return entry?.rooftop ? `rooftop-data/${getStyleIdForFile(shape.styleFile || activeStyleFile)}_${entry.id}.json` : null;
 }
 
+// ---------- per-level materials ----------
+
+// Each style's levels file (styles/<id>.levels.json, written by
+// scripts/style-levels.js): { "<shape id>": [{ level, materials,
+// upgradeCost }, ...] }. Only the cost panel needs it and it's most of a
+// style's data, so it's fetched the first time it's asked for.
+const levelsCache = new Map(); // style id -> Promise<object>
+
+// The shape's levels, or null (no level data, or its style unknown or not
+// loaded). A failed fetch isn't cached, so the next call tries again.
+export async function getShapeLevels(shape) {
+	const entry = getCatalogShape(shape);
+	if (!entry) return null;
+	const styleId = getStyleIdForFile(shape.styleFile || activeStyleFile);
+	if (!levelsCache.has(styleId)) {
+		const request = fetch(`styles/${styleId}.levels.json`).then((response) => {
+			if (!response.ok) throw new Error(`HTTP ${response.status}`);
+			return response.json();
+		});
+		levelsCache.set(styleId, request);
+		request.catch(() => levelsCache.delete(styleId));
+	}
+	try {
+		const levels = await levelsCache.get(styleId);
+		return Object.hasOwn(levels, entry.id) ? levels[entry.id] : null;
+	} catch {
+		return null;
+	}
+}
+
 // The shapes of every loaded style, styles in STYLE_FILES order.
 export function* loadedShapes() {
 	for (const { file } of STYLE_FILES) {

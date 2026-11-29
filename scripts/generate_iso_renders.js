@@ -8,9 +8,10 @@
 // pictures from that.
 //
 //   MINECOLONIES_BLUEPRINTS=/tmp/bp MINECOLONIES_ASSETS=/tmp/assets \
-//     node scripts/generate_iso_renders.js [--with-photos] [--data DIR] <style ids...>
+//     node scripts/generate_iso_renders.js [--with-photos] [--data DIR] [--shapes ID,ID] <style ids...>
 //
 // Buildings with a front photo are skipped unless --with-photos is given.
+// --shapes renders just those shape ids, keeping the style's other renders.
 // --data also writes each building's render data (below) to DIR as JSON.
 //
 // Each block is drawn from its real game model (scripts/block-models.js):
@@ -383,6 +384,9 @@ const HAND_SOURCED_ALIASES = {
 	horticulture_altfarmer: "horticulture_alfarmer",
 	birail_plug_b: "birail_plub_b",
 	monorail_plug_b: "monorail_plub_b",
+	// The pack has one short monorail piece; the catalog lists it twice.
+	monorail_short_a: "monorail_short",
+	monorail_short_b: "monorail_short",
 	infra_plaza_large: "plaza_large",
 	infra_plaza_medium: "plaza_medium",
 	infra_plaza_small: "plaza_small",
@@ -464,8 +468,11 @@ async function main() {
 	const root = blueprintRoot();
 	const args = process.argv.slice(2);
 	const withPhotos = args.includes("--with-photos");
-	const dataDir = args.includes("--data") ? path.resolve(args[args.indexOf("--data") + 1]) : null;
-	const only = new Set(args.filter((arg, i) => !arg.startsWith("--") && args[i - 1] !== "--data"));
+	const valueOf = (flag) => (args.includes(flag) ? args[args.indexOf(flag) + 1] : null);
+	const dataDir = valueOf("--data") && path.resolve(valueOf("--data"));
+	// --shapes a,b: just those shapes, leaving the style's other renders.
+	const onlyShapes = valueOf("--shapes") ? new Set(valueOf("--shapes").split(",")) : null;
+	const only = new Set(args.filter((arg, i) => !arg.startsWith("--") && !["--data", "--shapes"].includes(args[i - 1])));
 	if (!only.size) {
 		console.error("Name the styles to render, e.g. node scripts/generate_iso_renders.js rustic");
 		process.exit(1);
@@ -476,7 +483,7 @@ async function main() {
 	for (const pack of PACKS.filter((p) => only.has(p.id))) {
 		const styleFile = `styles/${pack.id}.json`;
 		const styleDir = path.join(OUT_DIR, pack.id);
-		fs.rmSync(styleDir, { recursive: true, force: true });
+		if (!onlyShapes) fs.rmSync(styleDir, { recursive: true, force: true });
 		fs.mkdirSync(styleDir, { recursive: true });
 		const { catalog, blueprints } = buildCatalog(pack, root);
 		// The style's file on disk gets the `render` flags; its shapes are
@@ -485,9 +492,9 @@ async function main() {
 		// their own shape ids; find each one's blueprint through the
 		// generated catalog (same id, an alias, or same label).
 		const styleData = JSON.parse(fs.readFileSync(path.join(REPO_ROOT, styleFile), "utf8"));
-		for (const shape of styleData.shapes) delete shape.render;
+		for (const shape of styleData.shapes) if (!onlyShapes || onlyShapes.has(shape.id)) delete shape.render;
 		const rendered = new Set();
-		const shapes = pack.handSourced ? styleData.shapes : catalog.shapes;
+		const shapes = (pack.handSourced ? styleData.shapes : catalog.shapes).filter((shape) => !onlyShapes || onlyShapes.has(shape.id));
 		const generatedByLabel = new Map(catalog.shapes.map((s) => [s.label, s.id]));
 		const blueprintFor = (shape) => {
 			if (!pack.handSourced) return blueprints.get(shape.id);

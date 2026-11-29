@@ -1,1 +1,1 @@
-{"size_x":1,"size_z":4,"palette":[null,{"name":"minecraft:cobbled_deepslate","icon":"images/materials/minecraft_block_cobbled_deepslate.png","shape":null,"facingDarken":null,"fenceConnections":null,"wallConnections":null,"topper":null,"y":3}],"rows":[[1],[1],[1],[1]]}
+{"v":2,"size_x":1,"size_z":4,"palette":[null,{"name":"minecraft:cobbled_deepslate","icon":"minecraft_block_cobbled_deepslate","y":3}],"rows":[[1],[1],[1],[1]]}

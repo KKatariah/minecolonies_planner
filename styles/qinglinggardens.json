@@ -8,67 +8,6 @@
 			"h": 17,
 			"category": "decoration",
 			"emoji": "🌿",
-			"levels": [
-				{
-					"level": 1,
-					"materials": {
-						"minecraft:stone_bricks": 48,
-						"minecraft:stone_brick_slab": 12,
-						"minecraft:smooth_stone": 101,
-						"minecraft:stone_brick_wall": 8,
-						"domum_ornamentum:horizontal_plain@@minecraft:polished_andesite,minecraft:polished_basalt": 12,
-						"minecraft:polished_diorite_stairs": 8,
-						"domum_ornamentum:panel@@minecraft:polished_diorite": 8,
-						"domum_ornamentum:blockypillar@@minecraft:polished_diorite": 1,
-						"minecraft:lantern": 8,
-						"minecraft:stripped_dark_oak_log": 36,
-						"minecolonies:decorationcontroller": 1,
-						"minecraft:dark_oak_stairs": 48,
-						"domum_ornamentum:panel@@minecraft:dark_oak_planks": 64,
-						"minecraft:dark_oak_slab": 32,
-						"minecraft:dark_oak_planks": 190,
-						"domum_ornamentum:vanilla_slab_compat": 65,
-						"domum_ornamentum:shingle_flat_lower@@domum_ornamentum:blue_cobblestone_extra,minecraft:dark_oak_planks": 68,
-						"domum_ornamentum:shingle_flat@@domum_ornamentum:blue_cobblestone_extra,minecraft:dark_oak_planks": 28,
-						"domum_ornamentum:shingle_flat@@domum_ornamentum:green_cobblestone_extra,minecraft:dark_oak_planks": 44,
-						"minecraft:mangrove_fence": 10,
-						"domum_ornamentum:fancy_light@@minecraft:mangrove_planks,minecraft:shroomlight": 1,
-						"domum_ornamentum:shingle_flat_lower@@domum_ornamentum:green_cobblestone_extra,minecraft:dark_oak_planks": 20,
-						"domum_ornamentum:shingle@@domum_ornamentum:blue_cobblestone_extra,minecraft:dark_oak_planks": 20,
-						"domum_ornamentum:shingle@@domum_ornamentum:green_cobblestone_extra,minecraft:dark_oak_planks": 16,
-						"domum_ornamentum:vanilla_wall_compat": 6,
-						"minecraft:torch": 5
-					},
-					"upgradeCost": {
-						"minecraft:stone_bricks": 48,
-						"minecraft:stone_brick_slab": 12,
-						"minecraft:smooth_stone": 101,
-						"minecraft:stone_brick_wall": 8,
-						"domum_ornamentum:horizontal_plain@@minecraft:polished_andesite,minecraft:polished_basalt": 12,
-						"minecraft:polished_diorite_stairs": 8,
-						"domum_ornamentum:panel@@minecraft:polished_diorite": 8,
-						"domum_ornamentum:blockypillar@@minecraft:polished_diorite": 1,
-						"minecraft:lantern": 8,
-						"minecraft:stripped_dark_oak_log": 36,
-						"minecolonies:decorationcontroller": 1,
-						"minecraft:dark_oak_stairs": 48,
-						"domum_ornamentum:panel@@minecraft:dark_oak_planks": 64,
-						"minecraft:dark_oak_slab": 32,
-						"minecraft:dark_oak_planks": 190,
-						"domum_ornamentum:vanilla_slab_compat": 65,
-						"domum_ornamentum:shingle_flat_lower@@domum_ornamentum:blue_cobblestone_extra,minecraft:dark_oak_planks": 68,
-						"domum_ornamentum:shingle_flat@@domum_ornamentum:blue_cobblestone_extra,minecraft:dark_oak_planks": 28,
-						"domum_ornamentum:shingle_flat@@domum_ornamentum:green_cobblestone_extra,minecraft:dark_oak_planks": 44,
-						"minecraft:mangrove_fence": 10,
-						"domum_ornamentum:fancy_light@@minecraft:mangrove_planks,minecraft:shroomlight": 1,
-						"domum_ornamentum:shingle_flat_lower@@domum_ornamentum:green_cobblestone_extra,minecraft:dark_oak_planks": 20,
-						"domum_ornamentum:shingle@@domum_ornamentum:blue_cobblestone_extra,minecraft:dark_oak_planks": 20,
-						"domum_ornamentum:shingle@@domum_ornamentum:green_cobblestone_extra,minecraft:dark_oak_planks": 16,
-						"domum_ornamentum:vanilla_wall_compat": 6,
-						"minecraft:torch": 5
-					}
-				}
-			],
 			"render": true,
 			"rooftop": true
 		},
@@ -79,63 +18,6 @@
 			"h": 13,
 			"category": "decoration",
 			"emoji": "🌿",
-			"levels": [
-				{
-					"level": 1,
-					"materials": {
-						"minecraft:stone_brick_slab": 6,
-						"minecraft:stone_bricks": 143,
-						"minecraft:stone_brick_wall": 6,
-						"domum_ornamentum:blockypillar@@minecraft:polished_diorite": 17,
-						"domum_ornamentum:horizontal_plain@@minecraft:polished_andesite,minecraft:polished_basalt": 6,
-						"minecraft:polished_diorite_stairs": 8,
-						"domum_ornamentum:panel@@minecraft:polished_diorite": 24,
-						"minecraft:lantern": 7,
-						"minecraft:stripped_dark_oak_log": 24,
-						"minecolonies:decorationcontroller": 1,
-						"minecraft:dark_oak_stairs": 36,
-						"minecraft:dark_oak_slab": 44,
-						"minecraft:lime_glazed_terracotta": 16,
-						"minecraft:green_glazed_terracotta": 10,
-						"minecraft:cyan_glazed_terracotta": 8,
-						"domum_ornamentum:panel@@minecraft:dark_oak_planks": 46,
-						"minecraft:dark_oak_planks": 95,
-						"domum_ornamentum:vanilla_wall_compat": 7,
-						"domum_ornamentum:vanilla_slab_compat": 59,
-						"domum_ornamentum:shingle_flat_lower@@domum_ornamentum:blue_cobblestone_extra,minecraft:dark_oak_planks": 34,
-						"domum_ornamentum:shingle_flat@@domum_ornamentum:green_cobblestone_extra,minecraft:dark_oak_planks": 52,
-						"domum_ornamentum:shingle_flat_lower@@domum_ornamentum:green_cobblestone_extra,minecraft:dark_oak_planks": 20,
-						"domum_ornamentum:vanilla_stairs_compat": 4,
-						"domum_ornamentum:center_light@@domum_ornamentum:blue_cobblestone_extra,minecraft:shroomlight": 1
-					},
-					"upgradeCost": {
-						"minecraft:stone_brick_slab": 6,
-						"minecraft:stone_bricks": 143,
-						"minecraft:stone_brick_wall": 6,
-						"domum_ornamentum:blockypillar@@minecraft:polished_diorite": 17,
-						"domum_ornamentum:horizontal_plain@@minecraft:polished_andesite,minecraft:polished_basalt": 6,
-						"minecraft:polished_diorite_stairs": 8,
-						"domum_ornamentum:panel@@minecraft:polished_diorite": 24,
-						"minecraft:lantern": 7,
-						"minecraft:stripped_dark_oak_log": 24,
-						"minecolonies:decorationcontroller": 1,
-						"minecraft:dark_oak_stairs": 36,
-						"minecraft:dark_oak_slab": 44,
-						"minecraft:lime_glazed_terracotta": 16,
-						"minecraft:green_glazed_terracotta": 10,
-						"minecraft:cyan_glazed_terracotta": 8,
-						"domum_ornamentum:panel@@minecraft:dark_oak_planks": 46,
-						"minecraft:dark_oak_planks": 95,
-						"domum_ornamentum:vanilla_wall_compat": 7,
-						"domum_ornamentum:vanilla_slab_compat": 59,
-						"domum_ornamentum:shingle_flat_lower@@domum_ornamentum:blue_cobblestone_extra,minecraft:dark_oak_planks": 34,
-						"domum_ornamentum:shingle_flat@@domum_ornamentum:green_cobblestone_extra,minecraft:dark_oak_planks": 52,
-						"domum_ornamentum:shingle_flat_lower@@domum_ornamentum:green_cobblestone_extra,minecraft:dark_oak_planks": 20,
-						"domum_ornamentum:vanilla_stairs_compat": 4,
-						"domum_ornamentum:center_light@@domum_ornamentum:blue_cobblestone_extra,minecraft:shroomlight": 1
-					}
-				}
-			],
 			"render": true,
 			"rooftop": true
 		},
@@ -146,59 +28,6 @@
 			"h": 9,
 			"category": "decoration",
 			"emoji": "🌿",
-			"levels": [
-				{
-					"level": 1,
-					"materials": {
-						"minecraft:stone_brick_slab": 12,
-						"minecraft:stone_bricks": 36,
-						"minecraft:smooth_stone": 9,
-						"domum_ornamentum:horizontal_plain@@minecraft:polished_andesite,minecraft:polished_basalt": 4,
-						"domum_ornamentum:blockypillar@@minecraft:stone_bricks": 1,
-						"minecraft:stripped_dark_oak_log": 12,
-						"minecolonies:decorationcontroller": 1,
-						"minecraft:lantern": 1,
-						"minecraft:dark_oak_stairs": 24,
-						"minecraft:dark_oak_slab": 20,
-						"domum_ornamentum:panel@@minecraft:dark_oak_planks": 28,
-						"minecraft:dark_oak_planks": 29,
-						"minecraft:green_glazed_terracotta": 8,
-						"minecraft:lime_glazed_terracotta": 4,
-						"domum_ornamentum:vanilla_slab_compat": 24,
-						"domum_ornamentum:shingle_flat_lower@@domum_ornamentum:blue_cobblestone_extra,minecraft:dark_oak_planks": 20,
-						"domum_ornamentum:shingle_flat@@domum_ornamentum:blue_cobblestone_extra,minecraft:dark_oak_planks": 8,
-						"domum_ornamentum:shingle_flat@@domum_ornamentum:green_cobblestone_extra,minecraft:dark_oak_planks": 12,
-						"domum_ornamentum:shingle@@domum_ornamentum:blue_cobblestone_extra,minecraft:dark_oak_planks": 12,
-						"domum_ornamentum:shingle@@domum_ornamentum:green_cobblestone_extra,minecraft:dark_oak_planks": 4,
-						"domum_ornamentum:center_light@@domum_ornamentum:blue_cobblestone_extra,minecraft:shroomlight": 1,
-						"domum_ornamentum:vanilla_wall_compat": 2
-					},
-					"upgradeCost": {
-						"minecraft:stone_brick_slab": 12,
-						"minecraft:stone_bricks": 36,
-						"minecraft:smooth_stone": 9,
-						"domum_ornamentum:horizontal_plain@@minecraft:polished_andesite,minecraft:polished_basalt": 4,
-						"domum_ornamentum:blockypillar@@minecraft:stone_bricks": 1,
-						"minecraft:stripped_dark_oak_log": 12,
-						"minecolonies:decorationcontroller": 1,
-						"minecraft:lantern": 1,
-						"minecraft:dark_oak_stairs": 24,
-						"minecraft:dark_oak_slab": 20,
-						"domum_ornamentum:panel@@minecraft:dark_oak_planks": 28,
-						"minecraft:dark_oak_planks": 29,
-						"minecraft:green_glazed_terracotta": 8,
-						"minecraft:lime_glazed_terracotta": 4,
-						"domum_ornamentum:vanilla_slab_compat": 24,
-						"domum_ornamentum:shingle_flat_lower@@domum_ornamentum:blue_cobblestone_extra,minecraft:dark_oak_planks": 20,
-						"domum_ornamentum:shingle_flat@@domum_ornamentum:blue_cobblestone_extra,minecraft:dark_oak_planks": 8,
-						"domum_ornamentum:shingle_flat@@domum_ornamentum:green_cobblestone_extra,minecraft:dark_oak_planks": 12,
-						"domum_ornamentum:shingle@@domum_ornamentum:blue_cobblestone_extra,minecraft:dark_oak_planks": 12,
-						"domum_ornamentum:shingle@@domum_ornamentum:green_cobblestone_extra,minecraft:dark_oak_planks": 4,
-						"domum_ornamentum:center_light@@domum_ornamentum:blue_cobblestone_extra,minecraft:shroomlight": 1,
-						"domum_ornamentum:vanilla_wall_compat": 2
-					}
-				}
-			],
 			"render": true,
 			"rooftop": true
 		},
@@ -209,69 +38,6 @@
 			"h": 15,
 			"category": "decoration",
 			"emoji": "🌿",
-			"levels": [
-				{
-					"level": 1,
-					"materials": {
-						"minecraft:stone_brick_slab": 12,
-						"minecraft:stone_brick_wall": 20,
-						"minecraft:stone_bricks": 137,
-						"domum_ornamentum:blockypillar@@minecraft:polished_diorite": 13,
-						"domum_ornamentum:horizontal_plain@@minecraft:polished_andesite,minecraft:polished_basalt": 8,
-						"minecraft:polished_diorite_stairs": 8,
-						"domum_ornamentum:panel@@minecraft:polished_diorite": 20,
-						"minecraft:lantern": 9,
-						"minecraft:stripped_dark_oak_log": 56,
-						"minecolonies:decorationcontroller": 1,
-						"minecraft:dark_oak_stairs": 48,
-						"minecraft:dark_oak_slab": 68,
-						"domum_ornamentum:vanilla_wall_compat": 34,
-						"minecraft:lime_glazed_terracotta": 24,
-						"minecraft:green_glazed_terracotta": 40,
-						"minecraft:cyan_glazed_terracotta": 8,
-						"domum_ornamentum:panel@@minecraft:dark_oak_planks": 80,
-						"minecraft:dark_oak_planks": 236,
-						"domum_ornamentum:vanilla_slab_compat": 108,
-						"domum_ornamentum:shingle_flat_lower@@domum_ornamentum:blue_cobblestone_extra,minecraft:dark_oak_planks": 48,
-						"domum_ornamentum:shingle_flat@@domum_ornamentum:green_cobblestone_extra,minecraft:dark_oak_planks": 64,
-						"domum_ornamentum:shingle_flat_lower@@domum_ornamentum:green_cobblestone_extra,minecraft:dark_oak_planks": 24,
-						"domum_ornamentum:shingle_flat@@domum_ornamentum:blue_cobblestone_extra,minecraft:dark_oak_planks": 16,
-						"domum_ornamentum:panel@@minecraft:mangrove_planks": 8,
-						"domum_ornamentum:vanilla_stairs_compat": 4,
-						"domum_ornamentum:center_light@@domum_ornamentum:blue_cobblestone_extra,minecraft:shroomlight": 1,
-						"domum_ornamentum:post@@domum_ornamentum:blue_cobblestone_extra": 2
-					},
-					"upgradeCost": {
-						"minecraft:stone_brick_slab": 12,
-						"minecraft:stone_brick_wall": 20,
-						"minecraft:stone_bricks": 137,
-						"domum_ornamentum:blockypillar@@minecraft:polished_diorite": 13,
-						"domum_ornamentum:horizontal_plain@@minecraft:polished_andesite,minecraft:polished_basalt": 8,
-						"minecraft:polished_diorite_stairs": 8,
-						"domum_ornamentum:panel@@minecraft:polished_diorite": 20,
-						"minecraft:lantern": 9,
-						"minecraft:stripped_dark_oak_log": 56,
-						"minecolonies:decorationcontroller": 1,
-						"minecraft:dark_oak_stairs": 48,
-						"minecraft:dark_oak_slab": 68,
-						"domum_ornamentum:vanilla_wall_compat": 34,
-						"minecraft:lime_glazed_terracotta": 24,
-						"minecraft:green_glazed_terracotta": 40,
-						"minecraft:cyan_glazed_terracotta": 8,
-						"domum_ornamentum:panel@@minecraft:dark_oak_planks": 80,
-						"minecraft:dark_oak_planks": 236,
-						"domum_ornamentum:vanilla_slab_compat": 108,
-						"domum_ornamentum:shingle_flat_lower@@domum_ornamentum:blue_cobblestone_extra,minecraft:dark_oak_planks": 48,
-						"domum_ornamentum:shingle_flat@@domum_ornamentum:green_cobblestone_extra,minecraft:dark_oak_planks": 64,
-						"domum_ornamentum:shingle_flat_lower@@domum_ornamentum:green_cobblestone_extra,minecraft:dark_oak_planks": 24,
-						"domum_ornamentum:shingle_flat@@domum_ornamentum:blue_cobblestone_extra,minecraft:dark_oak_planks": 16,
-						"domum_ornamentum:panel@@minecraft:mangrove_planks": 8,
-						"domum_ornamentum:vanilla_stairs_compat": 4,
-						"domum_ornamentum:center_light@@domum_ornamentum:blue_cobblestone_extra,minecraft:shroomlight": 1,
-						"domum_ornamentum:post@@domum_ornamentum:blue_cobblestone_extra": 2
-					}
-				}
-			],
 			"render": true,
 			"rooftop": true
 		},
@@ -282,65 +48,6 @@
 			"h": 11,
 			"category": "decoration",
 			"emoji": "🌿",
-			"levels": [
-				{
-					"level": 1,
-					"materials": {
-						"minecraft:stone_brick_slab": 12,
-						"minecraft:stone_bricks": 77,
-						"minecraft:stone_brick_wall": 8,
-						"domum_ornamentum:horizontal_plain@@minecraft:polished_andesite,minecraft:polished_basalt": 4,
-						"minecraft:polished_diorite_stairs": 8,
-						"domum_ornamentum:panel@@minecraft:polished_diorite": 8,
-						"domum_ornamentum:blockypillar@@minecraft:polished_diorite": 1,
-						"minecraft:lantern": 8,
-						"minecraft:stripped_dark_oak_log": 20,
-						"minecolonies:decorationcontroller": 1,
-						"minecraft:dark_oak_slab": 52,
-						"minecraft:dark_oak_stairs": 40,
-						"domum_ornamentum:panel@@minecraft:dark_oak_planks": 64,
-						"minecraft:dark_oak_planks": 77,
-						"minecraft:cyan_glazed_terracotta": 8,
-						"minecraft:green_glazed_terracotta": 16,
-						"minecraft:lime_glazed_terracotta": 8,
-						"domum_ornamentum:vanilla_slab_compat": 53,
-						"domum_ornamentum:shingle_flat_lower@@domum_ornamentum:blue_cobblestone_extra,minecraft:dark_oak_planks": 68,
-						"domum_ornamentum:shingle_flat@@domum_ornamentum:blue_cobblestone_extra,minecraft:dark_oak_planks": 16,
-						"domum_ornamentum:shingle_flat@@domum_ornamentum:green_cobblestone_extra,minecraft:dark_oak_planks": 36,
-						"domum_ornamentum:panel@@minecraft:stripped_mangrove_wood": 12,
-						"domum_ornamentum:vanilla_wall_compat": 7,
-						"domum_ornamentum:shingle_slab@@domum_ornamentum:blue_cobblestone_extra,minecraft:dark_oak_planks": 4,
-						"domum_ornamentum:center_light@@domum_ornamentum:blue_cobblestone_extra,minecraft:shroomlight": 1
-					},
-					"upgradeCost": {
-						"minecraft:stone_brick_slab": 12,
-						"minecraft:stone_bricks": 77,
-						"minecraft:stone_brick_wall": 8,
-						"domum_ornamentum:horizontal_plain@@minecraft:polished_andesite,minecraft:polished_basalt": 4,
-						"minecraft:polished_diorite_stairs": 8,
-						"domum_ornamentum:panel@@minecraft:polished_diorite": 8,
-						"domum_ornamentum:blockypillar@@minecraft:polished_diorite": 1,
-						"minecraft:lantern": 8,
-						"minecraft:stripped_dark_oak_log": 20,
-						"minecolonies:decorationcontroller": 1,
-						"minecraft:dark_oak_slab": 52,
-						"minecraft:dark_oak_stairs": 40,
-						"domum_ornamentum:panel@@minecraft:dark_oak_planks": 64,
-						"minecraft:dark_oak_planks": 77,
-						"minecraft:cyan_glazed_terracotta": 8,
-						"minecraft:green_glazed_terracotta": 16,
-						"minecraft:lime_glazed_terracotta": 8,
-						"domum_ornamentum:vanilla_slab_compat": 53,
-						"domum_ornamentum:shingle_flat_lower@@domum_ornamentum:blue_cobblestone_extra,minecraft:dark_oak_planks": 68,
-						"domum_ornamentum:shingle_flat@@domum_ornamentum:blue_cobblestone_extra,minecraft:dark_oak_planks": 16,
-						"domum_ornamentum:shingle_flat@@domum_ornamentum:green_cobblestone_extra,minecraft:dark_oak_planks": 36,
-						"domum_ornamentum:panel@@minecraft:stripped_mangrove_wood": 12,
-						"domum_ornamentum:vanilla_wall_compat": 7,
-						"domum_ornamentum:shingle_slab@@domum_ornamentum:blue_cobblestone_extra,minecraft:dark_oak_planks": 4,
-						"domum_ornamentum:center_light@@domum_ornamentum:blue_cobblestone_extra,minecraft:shroomlight": 1
-					}
-				}
-			],
 			"render": true,
 			"rooftop": true
 		},
@@ -351,61 +58,6 @@
 			"h": 9,
 			"category": "decoration",
 			"emoji": "🌿",
-			"levels": [
-				{
-					"level": 1,
-					"materials": {
-						"minecraft:stone_brick_slab": 12,
-						"minecraft:stone_bricks": 36,
-						"minecraft:smooth_stone": 9,
-						"domum_ornamentum:horizontal_plain@@minecraft:polished_andesite,minecraft:polished_basalt": 4,
-						"domum_ornamentum:blockypillar@@minecraft:stone_bricks": 1,
-						"minecraft:stripped_dark_oak_log": 12,
-						"minecolonies:decorationcontroller": 1,
-						"minecraft:lantern": 1,
-						"minecraft:dark_oak_stairs": 24,
-						"minecraft:dark_oak_slab": 20,
-						"domum_ornamentum:panel@@minecraft:dark_oak_planks": 40,
-						"minecraft:dark_oak_planks": 29,
-						"minecraft:green_glazed_terracotta": 8,
-						"minecraft:lime_glazed_terracotta": 4,
-						"domum_ornamentum:vanilla_slab_compat": 36,
-						"domum_ornamentum:shingle_flat_lower@@domum_ornamentum:blue_cobblestone_extra,minecraft:dark_oak_planks": 24,
-						"domum_ornamentum:shingle_flat@@domum_ornamentum:blue_cobblestone_extra,minecraft:dark_oak_planks": 12,
-						"domum_ornamentum:shingle_flat@@domum_ornamentum:green_cobblestone_extra,minecraft:dark_oak_planks": 12,
-						"domum_ornamentum:shingle@@domum_ornamentum:blue_cobblestone_extra,minecraft:dark_oak_planks": 8,
-						"domum_ornamentum:shingle@@domum_ornamentum:green_cobblestone_extra,minecraft:dark_oak_planks": 4,
-						"domum_ornamentum:vanilla_wall_compat": 6,
-						"domum_ornamentum:panel@@minecraft:stripped_mangrove_wood": 4,
-						"domum_ornamentum:center_light@@domum_ornamentum:blue_cobblestone_extra,minecraft:shroomlight": 1
-					},
-					"upgradeCost": {
-						"minecraft:stone_brick_slab": 12,
-						"minecraft:stone_bricks": 36,
-						"minecraft:smooth_stone": 9,
-						"domum_ornamentum:horizontal_plain@@minecraft:polished_andesite,minecraft:polished_basalt": 4,
-						"domum_ornamentum:blockypillar@@minecraft:stone_bricks": 1,
-						"minecraft:stripped_dark_oak_log": 12,
-						"minecolonies:decorationcontroller": 1,
-						"minecraft:lantern": 1,
-						"minecraft:dark_oak_stairs": 24,
-						"minecraft:dark_oak_slab": 20,
-						"domum_ornamentum:panel@@minecraft:dark_oak_planks": 40,
-						"minecraft:dark_oak_planks": 29,
-						"minecraft:green_glazed_terracotta": 8,
-						"minecraft:lime_glazed_terracotta": 4,
-						"domum_ornamentum:vanilla_slab_compat": 36,
-						"domum_ornamentum:shingle_flat_lower@@domum_ornamentum:blue_cobblestone_extra,minecraft:dark_oak_planks": 24,
-						"domum_ornamentum:shingle_flat@@domum_ornamentum:blue_cobblestone_extra,minecraft:dark_oak_planks": 12,
-						"domum_ornamentum:shingle_flat@@domum_ornamentum:green_cobblestone_extra,minecraft:dark_oak_planks": 12,
-						"domum_ornamentum:shingle@@domum_ornamentum:blue_cobblestone_extra,minecraft:dark_oak_planks": 8,
-						"domum_ornamentum:shingle@@domum_ornamentum:green_cobblestone_extra,minecraft:dark_oak_planks": 4,
-						"domum_ornamentum:vanilla_wall_compat": 6,
-						"domum_ornamentum:panel@@minecraft:stripped_mangrove_wood": 4,
-						"domum_ornamentum:center_light@@domum_ornamentum:blue_cobblestone_extra,minecraft:shroomlight": 1
-					}
-				}
-			],
 			"render": true,
 			"rooftop": true
 		},
@@ -416,85 +68,6 @@
 			"h": 18,
 			"category": "decoration",
 			"emoji": "🌿",
-			"levels": [
-				{
-					"level": 1,
-					"materials": {
-						"minecraft:mossy_cobblestone": 66,
-						"minecraft:stone_bricks": 51,
-						"minecraft:cobblestone": 68,
-						"minecraft:cobblestone_stairs": 48,
-						"domum_ornamentum:blockypillar@@minecraft:stone_bricks": 2,
-						"minecraft:mossy_cobblestone_wall": 14,
-						"minecraft:mossy_cobblestone_stairs": 48,
-						"domum_ornamentum:panel@@minecraft:stone_bricks": 11,
-						"minecraft:podzol": 28,
-						"minecraft:stone_brick_slab": 15,
-						"minecraft:cobblestone_wall": 17,
-						"domum_ornamentum:fancy_light@@minecraft:shroomlight,minecraft:stone_bricks": 1,
-						"minecraft:bamboo_sapling": 28,
-						"minecraft:mossy_cobblestone_slab": 7,
-						"minecraft:cobblestone_slab": 2,
-						"domum_ornamentum:shingle_slab@@minecraft:stone_bricks": 1,
-						"minecraft:lantern": 3,
-						"minecraft:smooth_stone": 9,
-						"domum_ornamentum:horizontal_plain@@minecraft:polished_andesite,minecraft:polished_basalt": 4,
-						"minecraft:stripped_dark_oak_log": 12,
-						"minecolonies:decorationcontroller": 1,
-						"minecraft:dark_oak_stairs": 24,
-						"minecraft:dark_oak_slab": 20,
-						"domum_ornamentum:panel@@minecraft:dark_oak_planks": 28,
-						"minecraft:dark_oak_planks": 29,
-						"minecraft:green_glazed_terracotta": 8,
-						"minecraft:lime_glazed_terracotta": 4,
-						"domum_ornamentum:vanilla_slab_compat": 24,
-						"domum_ornamentum:shingle_flat_lower@@domum_ornamentum:blue_cobblestone_extra,minecraft:dark_oak_planks": 20,
-						"domum_ornamentum:shingle_flat@@domum_ornamentum:blue_cobblestone_extra,minecraft:dark_oak_planks": 8,
-						"domum_ornamentum:shingle_flat@@domum_ornamentum:green_cobblestone_extra,minecraft:dark_oak_planks": 12,
-						"domum_ornamentum:shingle@@domum_ornamentum:blue_cobblestone_extra,minecraft:dark_oak_planks": 12,
-						"domum_ornamentum:shingle@@domum_ornamentum:green_cobblestone_extra,minecraft:dark_oak_planks": 4,
-						"domum_ornamentum:center_light@@domum_ornamentum:blue_cobblestone_extra,minecraft:shroomlight": 1,
-						"domum_ornamentum:vanilla_wall_compat": 2
-					},
-					"upgradeCost": {
-						"minecraft:mossy_cobblestone": 66,
-						"minecraft:stone_bricks": 51,
-						"minecraft:cobblestone": 68,
-						"minecraft:cobblestone_stairs": 48,
-						"domum_ornamentum:blockypillar@@minecraft:stone_bricks": 2,
-						"minecraft:mossy_cobblestone_wall": 14,
-						"minecraft:mossy_cobblestone_stairs": 48,
-						"domum_ornamentum:panel@@minecraft:stone_bricks": 11,
-						"minecraft:podzol": 28,
-						"minecraft:stone_brick_slab": 15,
-						"minecraft:cobblestone_wall": 17,
-						"domum_ornamentum:fancy_light@@minecraft:shroomlight,minecraft:stone_bricks": 1,
-						"minecraft:bamboo_sapling": 28,
-						"minecraft:mossy_cobblestone_slab": 7,
-						"minecraft:cobblestone_slab": 2,
-						"domum_ornamentum:shingle_slab@@minecraft:stone_bricks": 1,
-						"minecraft:lantern": 3,
-						"minecraft:smooth_stone": 9,
-						"domum_ornamentum:horizontal_plain@@minecraft:polished_andesite,minecraft:polished_basalt": 4,
-						"minecraft:stripped_dark_oak_log": 12,
-						"minecolonies:decorationcontroller": 1,
-						"minecraft:dark_oak_stairs": 24,
-						"minecraft:dark_oak_slab": 20,
-						"domum_ornamentum:panel@@minecraft:dark_oak_planks": 28,
-						"minecraft:dark_oak_planks": 29,
-						"minecraft:green_glazed_terracotta": 8,
-						"minecraft:lime_glazed_terracotta": 4,
-						"domum_ornamentum:vanilla_slab_compat": 24,
-						"domum_ornamentum:shingle_flat_lower@@domum_ornamentum:blue_cobblestone_extra,minecraft:dark_oak_planks": 20,
-						"domum_ornamentum:shingle_flat@@domum_ornamentum:blue_cobblestone_extra,minecraft:dark_oak_planks": 8,
-						"domum_ornamentum:shingle_flat@@domum_ornamentum:green_cobblestone_extra,minecraft:dark_oak_planks": 12,
-						"domum_ornamentum:shingle@@domum_ornamentum:blue_cobblestone_extra,minecraft:dark_oak_planks": 12,
-						"domum_ornamentum:shingle@@domum_ornamentum:green_cobblestone_extra,minecraft:dark_oak_planks": 4,
-						"domum_ornamentum:center_light@@domum_ornamentum:blue_cobblestone_extra,minecraft:shroomlight": 1,
-						"domum_ornamentum:vanilla_wall_compat": 2
-					}
-				}
-			],
 			"render": true,
 			"rooftop": true
 		},
@@ -505,97 +78,6 @@
 			"h": 18,
 			"category": "decoration",
 			"emoji": "🌿",
-			"levels": [
-				{
-					"level": 1,
-					"materials": {
-						"minecraft:mossy_cobblestone": 114,
-						"minecraft:stone_bricks": 85,
-						"minecraft:mossy_stone_bricks": 16,
-						"domum_ornamentum:panel@@minecraft:stone_bricks": 21,
-						"minecraft:mossy_cobblestone_slab": 11,
-						"minecraft:mossy_cobblestone_stairs": 66,
-						"minecraft:cobblestone_slab": 10,
-						"minecraft:cobblestone": 84,
-						"minecraft:cobblestone_stairs": 49,
-						"minecraft:water": 18,
-						"minecraft:podzol": 15,
-						"minecraft:mossy_cobblestone_wall": 23,
-						"minecraft:stone_brick_slab": 12,
-						"minecraft:cracked_stone_bricks": 5,
-						"minecraft:stone_brick_stairs": 2,
-						"minecraft:mossy_stone_brick_stairs": 2,
-						"minecraft:mossy_stone_brick_slab": 7,
-						"minecraft:cobblestone_wall": 19,
-						"minecraft:bamboo_sapling": 15,
-						"minecraft:lantern": 6,
-						"domum_ornamentum:horizontal_plain@@minecraft:polished_andesite,minecraft:polished_basalt": 4,
-						"domum_ornamentum:blockypillar@@minecraft:polished_diorite": 9,
-						"minecraft:polished_diorite_stairs": 9,
-						"domum_ornamentum:panel@@minecraft:polished_diorite": 8,
-						"minecraft:stripped_dark_oak_log": 20,
-						"minecolonies:decorationcontroller": 1,
-						"minecraft:dark_oak_slab": 52,
-						"minecraft:dark_oak_stairs": 40,
-						"domum_ornamentum:panel@@minecraft:dark_oak_planks": 64,
-						"minecraft:dark_oak_planks": 77,
-						"minecraft:cyan_glazed_terracotta": 8,
-						"minecraft:green_glazed_terracotta": 16,
-						"minecraft:lime_glazed_terracotta": 8,
-						"domum_ornamentum:vanilla_slab_compat": 53,
-						"domum_ornamentum:shingle_flat_lower@@domum_ornamentum:blue_cobblestone_extra,minecraft:dark_oak_planks": 68,
-						"domum_ornamentum:shingle_flat@@domum_ornamentum:blue_cobblestone_extra,minecraft:dark_oak_planks": 16,
-						"domum_ornamentum:shingle_flat@@domum_ornamentum:green_cobblestone_extra,minecraft:dark_oak_planks": 36,
-						"domum_ornamentum:panel@@minecraft:stripped_mangrove_wood": 12,
-						"domum_ornamentum:vanilla_wall_compat": 7,
-						"domum_ornamentum:shingle_slab@@domum_ornamentum:blue_cobblestone_extra,minecraft:dark_oak_planks": 4,
-						"domum_ornamentum:center_light@@domum_ornamentum:blue_cobblestone_extra,minecraft:shroomlight": 1
-					},
-					"upgradeCost": {
-						"minecraft:mossy_cobblestone": 114,
-						"minecraft:stone_bricks": 85,
-						"minecraft:mossy_stone_bricks": 16,
-						"domum_ornamentum:panel@@minecraft:stone_bricks": 21,
-						"minecraft:mossy_cobblestone_slab": 11,
-						"minecraft:mossy_cobblestone_stairs": 66,
-						"minecraft:cobblestone_slab": 10,
-						"minecraft:cobblestone": 84,
-						"minecraft:cobblestone_stairs": 49,
-						"minecraft:water": 18,
-						"minecraft:podzol": 15,
-						"minecraft:mossy_cobblestone_wall": 23,
-						"minecraft:stone_brick_slab": 12,
-						"minecraft:cracked_stone_bricks": 5,
-						"minecraft:stone_brick_stairs": 2,
-						"minecraft:mossy_stone_brick_stairs": 2,
-						"minecraft:mossy_stone_brick_slab": 7,
-						"minecraft:cobblestone_wall": 19,
-						"minecraft:bamboo_sapling": 15,
-						"minecraft:lantern": 6,
-						"domum_ornamentum:horizontal_plain@@minecraft:polished_andesite,minecraft:polished_basalt": 4,
-						"domum_ornamentum:blockypillar@@minecraft:polished_diorite": 9,
-						"minecraft:polished_diorite_stairs": 9,
-						"domum_ornamentum:panel@@minecraft:polished_diorite": 8,
-						"minecraft:stripped_dark_oak_log": 20,
-						"minecolonies:decorationcontroller": 1,
-						"minecraft:dark_oak_slab": 52,
-						"minecraft:dark_oak_stairs": 40,
-						"domum_ornamentum:panel@@minecraft:dark_oak_planks": 64,
-						"minecraft:dark_oak_planks": 77,
-						"minecraft:cyan_glazed_terracotta": 8,
-						"minecraft:green_glazed_terracotta": 16,
-						"minecraft:lime_glazed_terracotta": 8,
-						"domum_ornamentum:vanilla_slab_compat": 53,
-						"domum_ornamentum:shingle_flat_lower@@domum_ornamentum:blue_cobblestone_extra,minecraft:dark_oak_planks": 68,
-						"domum_ornamentum:shingle_flat@@domum_ornamentum:blue_cobblestone_extra,minecraft:dark_oak_planks": 16,
-						"domum_ornamentum:shingle_flat@@domum_ornamentum:green_cobblestone_extra,minecraft:dark_oak_planks": 36,
-						"domum_ornamentum:panel@@minecraft:stripped_mangrove_wood": 12,
-						"domum_ornamentum:vanilla_wall_compat": 7,
-						"domum_ornamentum:shingle_slab@@domum_ornamentum:blue_cobblestone_extra,minecraft:dark_oak_planks": 4,
-						"domum_ornamentum:center_light@@domum_ornamentum:blue_cobblestone_extra,minecraft:shroomlight": 1
-					}
-				}
-			],
 			"render": true,
 			"rooftop": true
 		},
@@ -606,73 +88,6 @@
 			"h": 34,
 			"category": "decoration",
 			"emoji": "🌿",
-			"levels": [
-				{
-					"level": 1,
-					"materials": {
-						"minecraft:water": 310,
-						"minecraft:stone_brick_stairs": 33,
-						"minecraft:stone_bricks": 396,
-						"minecraft:stone_brick_slab": 13,
-						"minecraft:smooth_stone": 143,
-						"domum_ornamentum:panel@@minecraft:polished_andesite": 54,
-						"domum_ornamentum:blockypillar@@minecraft:polished_diorite": 45,
-						"domum_ornamentum:horizontal_plain@@minecraft:polished_andesite,minecraft:polished_basalt": 8,
-						"minecraft:polished_diorite_stairs": 12,
-						"domum_ornamentum:panel@@minecraft:polished_diorite": 24,
-						"minecraft:chiseled_stone_bricks": 4,
-						"minecraft:stripped_dark_oak_log": 24,
-						"minecraft:lantern": 10,
-						"minecolonies:decorationcontroller": 1,
-						"minecraft:dark_oak_stairs": 82,
-						"minecraft:dark_oak_slab": 54,
-						"domum_ornamentum:panel@@minecraft:dark_oak_planks": 18,
-						"minecraft:dark_oak_planks": 183,
-						"minecraft:cyan_glazed_terracotta": 20,
-						"minecraft:green_glazed_terracotta": 20,
-						"minecraft:lime_glazed_terracotta": 10,
-						"domum_ornamentum:vanilla_slab_compat": 67,
-						"domum_ornamentum:shingle_flat_lower@@domum_ornamentum:blue_cobblestone_extra,minecraft:dark_oak_planks": 14,
-						"domum_ornamentum:shingle_flat@@domum_ornamentum:green_cobblestone_extra,minecraft:dark_oak_planks": 56,
-						"domum_ornamentum:vanilla_wall_compat": 26,
-						"domum_ornamentum:shingle_flat_lower@@domum_ornamentum:green_cobblestone_extra,minecraft:dark_oak_planks": 7,
-						"domum_ornamentum:shingle@@domum_ornamentum:green_cobblestone_extra,minecraft:dark_oak_planks": 42,
-						"domum_ornamentum:shingle_slab@@domum_ornamentum:blue_cobblestone_extra,minecraft:dark_oak_planks": 21,
-						"minecraft:torch": 6
-					},
-					"upgradeCost": {
-						"minecraft:water": 310,
-						"minecraft:stone_brick_stairs": 33,
-						"minecraft:stone_bricks": 396,
-						"minecraft:stone_brick_slab": 13,
-						"minecraft:smooth_stone": 143,
-						"domum_ornamentum:panel@@minecraft:polished_andesite": 54,
-						"domum_ornamentum:blockypillar@@minecraft:polished_diorite": 45,
-						"domum_ornamentum:horizontal_plain@@minecraft:polished_andesite,minecraft:polished_basalt": 8,
-						"minecraft:polished_diorite_stairs": 12,
-						"domum_ornamentum:panel@@minecraft:polished_diorite": 24,
-						"minecraft:chiseled_stone_bricks": 4,
-						"minecraft:stripped_dark_oak_log": 24,
-						"minecraft:lantern": 10,
-						"minecolonies:decorationcontroller": 1,
-						"minecraft:dark_oak_stairs": 82,
-						"minecraft:dark_oak_slab": 54,
-						"domum_ornamentum:panel@@minecraft:dark_oak_planks": 18,
-						"minecraft:dark_oak_planks": 183,
-						"minecraft:cyan_glazed_terracotta": 20,
-						"minecraft:green_glazed_terracotta": 20,
-						"minecraft:lime_glazed_terracotta": 10,
-						"domum_ornamentum:vanilla_slab_compat": 67,
-						"domum_ornamentum:shingle_flat_lower@@domum_ornamentum:blue_cobblestone_extra,minecraft:dark_oak_planks": 14,
-						"domum_ornamentum:shingle_flat@@domum_ornamentum:green_cobblestone_extra,minecraft:dark_oak_planks": 56,
-						"domum_ornamentum:vanilla_wall_compat": 26,
-						"domum_ornamentum:shingle_flat_lower@@domum_ornamentum:green_cobblestone_extra,minecraft:dark_oak_planks": 7,
-						"domum_ornamentum:shingle@@domum_ornamentum:green_cobblestone_extra,minecraft:dark_oak_planks": 42,
-						"domum_ornamentum:shingle_slab@@domum_ornamentum:blue_cobblestone_extra,minecraft:dark_oak_planks": 21,
-						"minecraft:torch": 6
-					}
-				}
-			],
 			"render": true,
 			"rooftop": true
 		},
@@ -683,91 +98,6 @@
 			"h": 40,
 			"category": "decoration",
 			"emoji": "🌿",
-			"levels": [
-				{
-					"level": 1,
-					"materials": {
-						"minecraft:water": 542,
-						"minecraft:stone_bricks": 432,
-						"minecraft:stone_brick_stairs": 37,
-						"minecraft:stone_brick_slab": 16,
-						"minecraft:smooth_stone": 168,
-						"domum_ornamentum:panel@@minecraft:polished_andesite": 70,
-						"domum_ornamentum:blockypillar@@minecraft:polished_diorite": 60,
-						"domum_ornamentum:horizontal_plain@@minecraft:polished_andesite,minecraft:polished_basalt": 10,
-						"minecraft:polished_diorite_stairs": 16,
-						"domum_ornamentum:panel@@minecraft:polished_diorite": 32,
-						"minecraft:dark_oak_planks": 267,
-						"minecraft:dark_oak_stairs": 125,
-						"minecraft:chiseled_stone_bricks": 6,
-						"minecraft:lantern": 10,
-						"minecraft:stripped_dark_oak_log": 50,
-						"minecolonies:decorationcontroller": 1,
-						"minecraft:diorite_wall": 4,
-						"minecraft:dark_oak_slab": 132,
-						"domum_ornamentum:panel@@minecraft:dark_oak_planks": 128,
-						"minecraft:cyan_glazed_terracotta": 30,
-						"minecraft:green_glazed_terracotta": 30,
-						"minecraft:lime_glazed_terracotta": 23,
-						"domum_ornamentum:vanilla_slab_compat": 106,
-						"domum_ornamentum:shingle_flat_lower@@domum_ornamentum:blue_cobblestone_extra,minecraft:dark_oak_planks": 110,
-						"domum_ornamentum:shingle_flat@@domum_ornamentum:blue_cobblestone_extra,minecraft:dark_oak_planks": 32,
-						"domum_ornamentum:shingle_flat@@domum_ornamentum:green_cobblestone_extra,minecraft:dark_oak_planks": 92,
-						"domum_ornamentum:shingle_flat_lower@@domum_ornamentum:green_cobblestone_extra,minecraft:dark_oak_planks": 6,
-						"domum_ornamentum:vanilla_wall_compat": 31,
-						"domum_ornamentum:shingle@@domum_ornamentum:blue_cobblestone_extra,minecraft:dark_oak_planks": 12,
-						"domum_ornamentum:shingle@@domum_ornamentum:green_cobblestone_extra,minecraft:dark_oak_planks": 30,
-						"domum_ornamentum:panel@@minecraft:mangrove_planks": 56,
-						"minecraft:mangrove_stairs": 6,
-						"domum_ornamentum:blockypillar@@minecraft:mangrove_planks": 4,
-						"domum_ornamentum:panel@@minecraft:stripped_mangrove_wood": 4,
-						"domum_ornamentum:shingle_slab@@domum_ornamentum:blue_cobblestone_extra,minecraft:dark_oak_planks": 21,
-						"minecraft:torch": 2,
-						"domum_ornamentum:center_light@@domum_ornamentum:blue_cobblestone_extra,minecraft:shroomlight": 2,
-						"domum_ornamentum:post@@domum_ornamentum:blue_cobblestone_extra": 4
-					},
-					"upgradeCost": {
-						"minecraft:water": 542,
-						"minecraft:stone_bricks": 432,
-						"minecraft:stone_brick_stairs": 37,
-						"minecraft:stone_brick_slab": 16,
-						"minecraft:smooth_stone": 168,
-						"domum_ornamentum:panel@@minecraft:polished_andesite": 70,
-						"domum_ornamentum:blockypillar@@minecraft:polished_diorite": 60,
-						"domum_ornamentum:horizontal_plain@@minecraft:polished_andesite,minecraft:polished_basalt": 10,
-						"minecraft:polished_diorite_stairs": 16,
-						"domum_ornamentum:panel@@minecraft:polished_diorite": 32,
-						"minecraft:dark_oak_planks": 267,
-						"minecraft:dark_oak_stairs": 125,
-						"minecraft:chiseled_stone_bricks": 6,
-						"minecraft:lantern": 10,
-						"minecraft:stripped_dark_oak_log": 50,
-						"minecolonies:decorationcontroller": 1,
-						"minecraft:diorite_wall": 4,
-						"minecraft:dark_oak_slab": 132,
-						"domum_ornamentum:panel@@minecraft:dark_oak_planks": 128,
-						"minecraft:cyan_glazed_terracotta": 30,
-						"minecraft:green_glazed_terracotta": 30,
-						"minecraft:lime_glazed_terracotta": 23,
-						"domum_ornamentum:vanilla_slab_compat": 106,
-						"domum_ornamentum:shingle_flat_lower@@domum_ornamentum:blue_cobblestone_extra,minecraft:dark_oak_planks": 110,
-						"domum_ornamentum:shingle_flat@@domum_ornamentum:blue_cobblestone_extra,minecraft:dark_oak_planks": 32,
-						"domum_ornamentum:shingle_flat@@domum_ornamentum:green_cobblestone_extra,minecraft:dark_oak_planks": 92,
-						"domum_ornamentum:shingle_flat_lower@@domum_ornamentum:green_cobblestone_extra,minecraft:dark_oak_planks": 6,
-						"domum_ornamentum:vanilla_wall_compat": 31,
-						"domum_ornamentum:shingle@@domum_ornamentum:blue_cobblestone_extra,minecraft:dark_oak_planks": 12,
-						"domum_ornamentum:shingle@@domum_ornamentum:green_cobblestone_extra,minecraft:dark_oak_planks": 30,
-						"domum_ornamentum:panel@@minecraft:mangrove_planks": 56,
-						"minecraft:mangrove_stairs": 6,
-						"domum_ornamentum:blockypillar@@minecraft:mangrove_planks": 4,
-						"domum_ornamentum:panel@@minecraft:stripped_mangrove_wood": 4,
-						"domum_ornamentum:shingle_slab@@domum_ornamentum:blue_cobblestone_extra,minecraft:dark_oak_planks": 21,
-						"minecraft:torch": 2,
-						"domum_ornamentum:center_light@@domum_ornamentum:blue_cobblestone_extra,minecraft:shroomlight": 2,
-						"domum_ornamentum:post@@domum_ornamentum:blue_cobblestone_extra": 4
-					}
-				}
-			],
 			"render": true,
 			"rooftop": true
 		},
@@ -778,65 +108,6 @@
 			"h": 11,
 			"category": "decoration",
 			"emoji": "🌿",
-			"levels": [
-				{
-					"level": 1,
-					"materials": {
-						"minecraft:stone_bricks": 1014,
-						"minecraft:water": 320,
-						"minecraft:stone_brick_stairs": 88,
-						"minecraft:stone_brick_wall": 62,
-						"minecraft:andesite_wall": 195,
-						"domum_ornamentum:horizontal_plain@@minecraft:polished_andesite,minecraft:polished_basalt": 62,
-						"domum_ornamentum:blockypillar@@minecraft:stone_bricks": 8,
-						"minecraft:deepslate_brick_wall": 73,
-						"minecraft:stone_brick_slab": 7,
-						"minecraft:polished_diorite": 313,
-						"domum_ornamentum:fancy_light@@minecraft:shroomlight,minecraft:stone_bricks": 8,
-						"domum_ornamentum:vanilla_wall_compat": 18,
-						"domum_ornamentum:blockpaperwall@@minecraft:cyan_stained_glass,minecraft:polished_deepslate": 224,
-						"minecraft:chiseled_stone_bricks": 4,
-						"domum_ornamentum:shingle_slab@@minecraft:stone_bricks": 8,
-						"minecraft:smooth_stone_slab": 5,
-						"minecraft:polished_diorite_slab": 124,
-						"domum_ornamentum:panel@@minecraft:polished_andesite": 220,
-						"domum_ornamentum:fancy_light@@minecraft:polished_deepslate,minecraft:shroomlight": 14,
-						"minecraft:smooth_stone": 335,
-						"minecraft:polished_andesite": 5,
-						"minecraft:polished_andesite_stairs": 12,
-						"minecraft:polished_deepslate": 35,
-						"domum_ornamentum:shingle@@minecraft:polished_deepslate,minecraft:stone_bricks": 69,
-						"domum_ornamentum:shingle_slab@@minecraft:polished_deepslate,minecraft:stone_bricks": 14
-					},
-					"upgradeCost": {
-						"minecraft:stone_bricks": 1014,
-						"minecraft:water": 320,
-						"minecraft:stone_brick_stairs": 88,
-						"minecraft:stone_brick_wall": 62,
-						"minecraft:andesite_wall": 195,
-						"domum_ornamentum:horizontal_plain@@minecraft:polished_andesite,minecraft:polished_basalt": 62,
-						"domum_ornamentum:blockypillar@@minecraft:stone_bricks": 8,
-						"minecraft:deepslate_brick_wall": 73,
-						"minecraft:stone_brick_slab": 7,
-						"minecraft:polished_diorite": 313,
-						"domum_ornamentum:fancy_light@@minecraft:shroomlight,minecraft:stone_bricks": 8,
-						"domum_ornamentum:vanilla_wall_compat": 18,
-						"domum_ornamentum:blockpaperwall@@minecraft:cyan_stained_glass,minecraft:polished_deepslate": 224,
-						"minecraft:chiseled_stone_bricks": 4,
-						"domum_ornamentum:shingle_slab@@minecraft:stone_bricks": 8,
-						"minecraft:smooth_stone_slab": 5,
-						"minecraft:polished_diorite_slab": 124,
-						"domum_ornamentum:panel@@minecraft:polished_andesite": 220,
-						"domum_ornamentum:fancy_light@@minecraft:polished_deepslate,minecraft:shroomlight": 14,
-						"minecraft:smooth_stone": 335,
-						"minecraft:polished_andesite": 5,
-						"minecraft:polished_andesite_stairs": 12,
-						"minecraft:polished_deepslate": 35,
-						"domum_ornamentum:shingle@@minecraft:polished_deepslate,minecraft:stone_bricks": 69,
-						"domum_ornamentum:shingle_slab@@minecraft:polished_deepslate,minecraft:stone_bricks": 14
-					}
-				}
-			],
 			"render": true,
 			"rooftop": true
 		},
@@ -847,71 +118,6 @@
 			"h": 20,
 			"category": "decoration",
 			"emoji": "🌿",
-			"levels": [
-				{
-					"level": 1,
-					"materials": {
-						"minecraft:stone_bricks": 217,
-						"minecraft:water": 187,
-						"minecraft:stone_brick_stairs": 18,
-						"minecraft:stone_brick_slab": 9,
-						"domum_ornamentum:panel@@minecraft:polished_andesite": 36,
-						"minecraft:smooth_stone": 42,
-						"domum_ornamentum:blockypillar@@minecraft:polished_diorite": 26,
-						"domum_ornamentum:horizontal_plain@@minecraft:polished_andesite,minecraft:polished_basalt": 6,
-						"minecraft:polished_diorite_stairs": 4,
-						"minecraft:chiseled_stone_bricks": 2,
-						"minecraft:stripped_dark_oak_log": 26,
-						"minecraft:lantern": 6,
-						"minecolonies:decorationcontroller": 1,
-						"minecraft:diorite_wall": 4,
-						"minecraft:dark_oak_stairs": 39,
-						"minecraft:dark_oak_slab": 40,
-						"domum_ornamentum:panel@@minecraft:dark_oak_planks": 35,
-						"minecraft:green_glazed_terracotta": 14,
-						"minecraft:lime_glazed_terracotta": 7,
-						"minecraft:dark_oak_planks": 54,
-						"domum_ornamentum:vanilla_slab_compat": 37,
-						"domum_ornamentum:shingle_flat_lower@@domum_ornamentum:blue_cobblestone_extra,minecraft:dark_oak_planks": 35,
-						"domum_ornamentum:shingle_flat@@domum_ornamentum:green_cobblestone_extra,minecraft:dark_oak_planks": 28,
-						"domum_ornamentum:vanilla_wall_compat": 10,
-						"domum_ornamentum:shingle_flat_lower@@domum_ornamentum:green_cobblestone_extra,minecraft:dark_oak_planks": 10,
-						"domum_ornamentum:shingle_flat@@domum_ornamentum:blue_cobblestone_extra,minecraft:dark_oak_planks": 10,
-						"domum_ornamentum:shingle_slab@@domum_ornamentum:blue_cobblestone_extra,minecraft:dark_oak_planks": 3,
-						"domum_ornamentum:center_light@@domum_ornamentum:blue_cobblestone_extra,minecraft:shroomlight": 1
-					},
-					"upgradeCost": {
-						"minecraft:stone_bricks": 217,
-						"minecraft:water": 187,
-						"minecraft:stone_brick_stairs": 18,
-						"minecraft:stone_brick_slab": 9,
-						"domum_ornamentum:panel@@minecraft:polished_andesite": 36,
-						"minecraft:smooth_stone": 42,
-						"domum_ornamentum:blockypillar@@minecraft:polished_diorite": 26,
-						"domum_ornamentum:horizontal_plain@@minecraft:polished_andesite,minecraft:polished_basalt": 6,
-						"minecraft:polished_diorite_stairs": 4,
-						"minecraft:chiseled_stone_bricks": 2,
-						"minecraft:stripped_dark_oak_log": 26,
-						"minecraft:lantern": 6,
-						"minecolonies:decorationcontroller": 1,
-						"minecraft:diorite_wall": 4,
-						"minecraft:dark_oak_stairs": 39,
-						"minecraft:dark_oak_slab": 40,
-						"domum_ornamentum:panel@@minecraft:dark_oak_planks": 35,
-						"minecraft:green_glazed_terracotta": 14,
-						"minecraft:lime_glazed_terracotta": 7,
-						"minecraft:dark_oak_planks": 54,
-						"domum_ornamentum:vanilla_slab_compat": 37,
-						"domum_ornamentum:shingle_flat_lower@@domum_ornamentum:blue_cobblestone_extra,minecraft:dark_oak_planks": 35,
-						"domum_ornamentum:shingle_flat@@domum_ornamentum:green_cobblestone_extra,minecraft:dark_oak_planks": 28,
-						"domum_ornamentum:vanilla_wall_compat": 10,
-						"domum_ornamentum:shingle_flat_lower@@domum_ornamentum:green_cobblestone_extra,minecraft:dark_oak_planks": 10,
-						"domum_ornamentum:shingle_flat@@domum_ornamentum:blue_cobblestone_extra,minecraft:dark_oak_planks": 10,
-						"domum_ornamentum:shingle_slab@@domum_ornamentum:blue_cobblestone_extra,minecraft:dark_oak_planks": 3,
-						"domum_ornamentum:center_light@@domum_ornamentum:blue_cobblestone_extra,minecraft:shroomlight": 1
-					}
-				}
-			],
 			"render": true,
 			"rooftop": true
 		},
@@ -922,27 +128,6 @@
 			"h": 5,
 			"category": "decoration",
 			"emoji": "🌿",
-			"levels": [
-				{
-					"level": 1,
-					"materials": {
-						"minecraft:mossy_cobblestone_stairs": 12,
-						"minecraft:mossy_cobblestone_wall": 5,
-						"minecraft:cobblestone_stairs": 18,
-						"minecraft:andesite": 28,
-						"minecraft:cobblestone_wall": 8,
-						"minecolonies:decorationcontroller": 1
-					},
-					"upgradeCost": {
-						"minecraft:mossy_cobblestone_stairs": 12,
-						"minecraft:mossy_cobblestone_wall": 5,
-						"minecraft:cobblestone_stairs": 18,
-						"minecraft:andesite": 28,
-						"minecraft:cobblestone_wall": 8,
-						"minecolonies:decorationcontroller": 1
-					}
-				}
-			],
 			"render": true,
 			"rooftop": true
 		},
@@ -953,25 +138,6 @@
 			"h": 7,
 			"category": "decoration",
 			"emoji": "🌿",
-			"levels": [
-				{
-					"level": 1,
-					"materials": {
-						"minecraft:cobblestone_wall": 14,
-						"minecraft:cobblestone_stairs": 41,
-						"minecraft:mossy_cobblestone_stairs": 28,
-						"minecraft:andesite": 118,
-						"minecraft:mossy_cobblestone_wall": 21
-					},
-					"upgradeCost": {
-						"minecraft:cobblestone_wall": 14,
-						"minecraft:cobblestone_stairs": 41,
-						"minecraft:mossy_cobblestone_stairs": 28,
-						"minecraft:andesite": 118,
-						"minecraft:mossy_cobblestone_wall": 21
-					}
-				}
-			],
 			"render": true,
 			"rooftop": true
 		},
@@ -982,27 +148,6 @@
 			"h": 7,
 			"category": "decoration",
 			"emoji": "🌿",
-			"levels": [
-				{
-					"level": 1,
-					"materials": {
-						"minecraft:mossy_cobblestone_wall": 9,
-						"minecraft:andesite": 57,
-						"minecraft:mossy_cobblestone_stairs": 21,
-						"minecraft:cobblestone_stairs": 16,
-						"minecraft:cobblestone_wall": 16,
-						"minecolonies:decorationcontroller": 1
-					},
-					"upgradeCost": {
-						"minecraft:mossy_cobblestone_wall": 9,
-						"minecraft:andesite": 57,
-						"minecraft:mossy_cobblestone_stairs": 21,
-						"minecraft:cobblestone_stairs": 16,
-						"minecraft:cobblestone_wall": 16,
-						"minecolonies:decorationcontroller": 1
-					}
-				}
-			],
 			"render": true,
 			"rooftop": true
 		},
@@ -1013,27 +158,6 @@
 			"h": 7,
 			"category": "decoration",
 			"emoji": "🌿",
-			"levels": [
-				{
-					"level": 1,
-					"materials": {
-						"minecraft:mossy_cobblestone_wall": 20,
-						"minecraft:cobblestone_wall": 22,
-						"minecraft:andesite": 63,
-						"minecraft:cobblestone_stairs": 14,
-						"minecraft:mossy_cobblestone_stairs": 23,
-						"minecolonies:decorationcontroller": 1
-					},
-					"upgradeCost": {
-						"minecraft:mossy_cobblestone_wall": 20,
-						"minecraft:cobblestone_wall": 22,
-						"minecraft:andesite": 63,
-						"minecraft:cobblestone_stairs": 14,
-						"minecraft:mossy_cobblestone_stairs": 23,
-						"minecolonies:decorationcontroller": 1
-					}
-				}
-			],
 			"render": true,
 			"rooftop": true
 		},
@@ -1044,27 +168,6 @@
 			"h": 10,
 			"category": "decoration",
 			"emoji": "🌿",
-			"levels": [
-				{
-					"level": 1,
-					"materials": {
-						"minecraft:andesite": 74,
-						"minecraft:cobblestone_wall": 15,
-						"minecraft:mossy_cobblestone_stairs": 22,
-						"minecraft:cobblestone_stairs": 12,
-						"minecraft:mossy_cobblestone_wall": 16,
-						"minecolonies:decorationcontroller": 1
-					},
-					"upgradeCost": {
-						"minecraft:andesite": 74,
-						"minecraft:cobblestone_wall": 15,
-						"minecraft:mossy_cobblestone_stairs": 22,
-						"minecraft:cobblestone_stairs": 12,
-						"minecraft:mossy_cobblestone_wall": 16,
-						"minecolonies:decorationcontroller": 1
-					}
-				}
-			],
 			"render": true,
 			"rooftop": true
 		},
@@ -1075,21 +178,6 @@
 			"h": 37,
 			"category": "decoration",
 			"emoji": "🌿",
-			"levels": [
-				{
-					"level": 1,
-					"materials": {
-						"domum_ornamentum:light_brick@@minecraft:stone_bricks": 74,
-						"minecraft:red_concrete": 74,
-						"domum_ornamentum:shingle_slab@@domum_ornamentum:blue_cobblestone_extra,minecraft:dark_oak_planks": 37
-					},
-					"upgradeCost": {
-						"domum_ornamentum:light_brick@@minecraft:stone_bricks": 74,
-						"minecraft:red_concrete": 74,
-						"domum_ornamentum:shingle_slab@@domum_ornamentum:blue_cobblestone_extra,minecraft:dark_oak_planks": 37
-					}
-				}
-			],
 			"render": true,
 			"rooftop": true
 		},
@@ -1100,21 +188,6 @@
 			"h": 13,
 			"category": "decoration",
 			"emoji": "🌿",
-			"levels": [
-				{
-					"level": 1,
-					"materials": {
-						"domum_ornamentum:light_brick@@minecraft:stone_bricks": 26,
-						"minecraft:red_concrete": 26,
-						"domum_ornamentum:shingle_slab@@domum_ornamentum:blue_cobblestone_extra,minecraft:dark_oak_planks": 13
-					},
-					"upgradeCost": {
-						"domum_ornamentum:light_brick@@minecraft:stone_bricks": 26,
-						"minecraft:red_concrete": 26,
-						"domum_ornamentum:shingle_slab@@domum_ornamentum:blue_cobblestone_extra,minecraft:dark_oak_planks": 13
-					}
-				}
-			],
 			"render": true,
 			"rooftop": true
 		},
@@ -1125,25 +198,6 @@
 			"h": 37,
 			"category": "decoration",
 			"emoji": "🌿",
-			"levels": [
-				{
-					"level": 1,
-					"materials": {
-						"domum_ornamentum:light_brick@@minecraft:stone_bricks": 74,
-						"minecraft:red_concrete": 20,
-						"domum_ornamentum:vanilla_stairs_compat": 36,
-						"domum_ornamentum:panel@@minecraft:red_concrete": 18,
-						"domum_ornamentum:shingle_slab@@domum_ornamentum:blue_cobblestone_extra,minecraft:dark_oak_planks": 37
-					},
-					"upgradeCost": {
-						"domum_ornamentum:light_brick@@minecraft:stone_bricks": 74,
-						"minecraft:red_concrete": 20,
-						"domum_ornamentum:vanilla_stairs_compat": 36,
-						"domum_ornamentum:panel@@minecraft:red_concrete": 18,
-						"domum_ornamentum:shingle_slab@@domum_ornamentum:blue_cobblestone_extra,minecraft:dark_oak_planks": 37
-					}
-				}
-			],
 			"render": true,
 			"rooftop": true
 		},
@@ -1154,25 +208,6 @@
 			"h": 13,
 			"category": "decoration",
 			"emoji": "🌿",
-			"levels": [
-				{
-					"level": 1,
-					"materials": {
-						"domum_ornamentum:light_brick@@minecraft:stone_bricks": 26,
-						"minecraft:red_concrete": 8,
-						"domum_ornamentum:vanilla_stairs_compat": 12,
-						"domum_ornamentum:panel@@minecraft:red_concrete": 6,
-						"domum_ornamentum:shingle_slab@@domum_ornamentum:blue_cobblestone_extra,minecraft:dark_oak_planks": 13
-					},
-					"upgradeCost": {
-						"domum_ornamentum:light_brick@@minecraft:stone_bricks": 26,
-						"minecraft:red_concrete": 8,
-						"domum_ornamentum:vanilla_stairs_compat": 12,
-						"domum_ornamentum:panel@@minecraft:red_concrete": 6,
-						"domum_ornamentum:shingle_slab@@domum_ornamentum:blue_cobblestone_extra,minecraft:dark_oak_planks": 13
-					}
-				}
-			],
 			"render": true,
 			"rooftop": true
 		},
@@ -1183,41 +218,6 @@
 			"h": 5,
 			"category": "decoration",
 			"emoji": "🌿",
-			"levels": [
-				{
-					"level": 1,
-					"materials": {
-						"domum_ornamentum:light_brick@@minecraft:stone_bricks": 12,
-						"minecraft:stone_bricks": 6,
-						"minecraft:stone_brick_slab": 2,
-						"minecraft:stone_brick_wall": 4,
-						"domum_ornamentum:vanilla_wall_compat": 12,
-						"minecraft:red_concrete": 18,
-						"minecraft:lantern": 4,
-						"domum_ornamentum:panel@@minecraft:dark_oak_planks": 6,
-						"minecraft:dark_oak_slab": 6,
-						"minecraft:dark_oak_planks": 6,
-						"domum_ornamentum:vanilla_slab_compat": 13,
-						"domum_ornamentum:shingle_flat_lower@@domum_ornamentum:blue_cobblestone_extra,minecraft:dark_oak_planks": 6,
-						"domum_ornamentum:shingle_flat@@domum_ornamentum:green_cobblestone_extra,minecraft:dark_oak_planks": 6
-					},
-					"upgradeCost": {
-						"domum_ornamentum:light_brick@@minecraft:stone_bricks": 12,
-						"minecraft:stone_bricks": 6,
-						"minecraft:stone_brick_slab": 2,
-						"minecraft:stone_brick_wall": 4,
-						"domum_ornamentum:vanilla_wall_compat": 12,
-						"minecraft:red_concrete": 18,
-						"minecraft:lantern": 4,
-						"domum_ornamentum:panel@@minecraft:dark_oak_planks": 6,
-						"minecraft:dark_oak_slab": 6,
-						"minecraft:dark_oak_planks": 6,
-						"domum_ornamentum:vanilla_slab_compat": 13,
-						"domum_ornamentum:shingle_flat_lower@@domum_ornamentum:blue_cobblestone_extra,minecraft:dark_oak_planks": 6,
-						"domum_ornamentum:shingle_flat@@domum_ornamentum:green_cobblestone_extra,minecraft:dark_oak_planks": 6
-					}
-				}
-			],
 			"render": true,
 			"rooftop": true
 		},
@@ -1228,45 +228,6 @@
 			"h": 5,
 			"category": "decoration",
 			"emoji": "🌿",
-			"levels": [
-				{
-					"level": 1,
-					"materials": {
-						"domum_ornamentum:light_brick@@minecraft:stone_bricks": 14,
-						"minecraft:stone_bricks": 6,
-						"minecraft:stone_brick_slab": 6,
-						"minecraft:stone_brick_wall": 4,
-						"minecraft:red_concrete": 27,
-						"minecraft:lantern": 4,
-						"domum_ornamentum:panel@@minecraft:dark_oak_planks": 20,
-						"minecraft:dark_oak_slab": 10,
-						"domum_ornamentum:vanilla_slab_compat": 18,
-						"domum_ornamentum:shingle_flat_lower@@domum_ornamentum:blue_cobblestone_extra,minecraft:dark_oak_planks": 12,
-						"domum_ornamentum:shingle_flat@@domum_ornamentum:green_cobblestone_extra,minecraft:dark_oak_planks": 10,
-						"domum_ornamentum:vanilla_wall_compat": 2,
-						"minecraft:dark_oak_planks": 5,
-						"minecraft:torch": 4,
-						"domum_ornamentum:shingle_slab@@domum_ornamentum:blue_cobblestone_extra,minecraft:dark_oak_planks": 5
-					},
-					"upgradeCost": {
-						"domum_ornamentum:light_brick@@minecraft:stone_bricks": 14,
-						"minecraft:stone_bricks": 6,
-						"minecraft:stone_brick_slab": 6,
-						"minecraft:stone_brick_wall": 4,
-						"minecraft:red_concrete": 27,
-						"minecraft:lantern": 4,
-						"domum_ornamentum:panel@@minecraft:dark_oak_planks": 20,
-						"minecraft:dark_oak_slab": 10,
-						"domum_ornamentum:vanilla_slab_compat": 18,
-						"domum_ornamentum:shingle_flat_lower@@domum_ornamentum:blue_cobblestone_extra,minecraft:dark_oak_planks": 12,
-						"domum_ornamentum:shingle_flat@@domum_ornamentum:green_cobblestone_extra,minecraft:dark_oak_planks": 10,
-						"domum_ornamentum:vanilla_wall_compat": 2,
-						"minecraft:dark_oak_planks": 5,
-						"minecraft:torch": 4,
-						"domum_ornamentum:shingle_slab@@domum_ornamentum:blue_cobblestone_extra,minecraft:dark_oak_planks": 5
-					}
-				}
-			],
 			"render": true,
 			"rooftop": true
 		},
@@ -1277,29 +238,6 @@
 			"h": 3,
 			"category": "decoration",
 			"emoji": "🌿",
-			"levels": [
-				{
-					"level": 1,
-					"materials": {
-						"minecraft:stone_bricks": 6,
-						"minecraft:stone_brick_slab": 6,
-						"minecraft:stone_brick_wall": 4,
-						"domum_ornamentum:light_brick@@minecraft:stone_bricks": 2,
-						"minecraft:lantern": 4,
-						"minecraft:red_concrete": 9,
-						"domum_ornamentum:shingle_slab@@domum_ornamentum:blue_cobblestone_extra,minecraft:dark_oak_planks": 5
-					},
-					"upgradeCost": {
-						"minecraft:stone_bricks": 6,
-						"minecraft:stone_brick_slab": 6,
-						"minecraft:stone_brick_wall": 4,
-						"domum_ornamentum:light_brick@@minecraft:stone_bricks": 2,
-						"minecraft:lantern": 4,
-						"minecraft:red_concrete": 9,
-						"domum_ornamentum:shingle_slab@@domum_ornamentum:blue_cobblestone_extra,minecraft:dark_oak_planks": 5
-					}
-				}
-			],
 			"render": true,
 			"rooftop": true
 		},
@@ -1310,59 +248,6 @@
 			"h": 9,
 			"category": "decoration",
 			"emoji": "🌿",
-			"levels": [
-				{
-					"level": 1,
-					"materials": {
-						"domum_ornamentum:light_brick@@minecraft:stone_bricks": 30,
-						"minecraft:stone_bricks": 18,
-						"minecraft:stone_brick_stairs": 10,
-						"minecraft:smooth_stone": 20,
-						"minecraft:stone_brick_wall": 4,
-						"domum_ornamentum:horizontal_plain@@minecraft:polished_andesite,minecraft:polished_basalt": 4,
-						"domum_ornamentum:panel@@minecraft:mangrove_planks": 12,
-						"minecraft:red_concrete": 73,
-						"minecraft:lantern": 4,
-						"minecraft:stripped_dark_oak_log": 12,
-						"minecraft:dark_oak_slab": 24,
-						"domum_ornamentum:vanilla_wall_compat": 10,
-						"domum_ornamentum:panel@@minecraft:dark_oak_planks": 14,
-						"minecraft:cyan_glazed_terracotta": 4,
-						"minecraft:green_glazed_terracotta": 4,
-						"minecraft:lime_glazed_terracotta": 6,
-						"minecraft:dark_oak_planks": 53,
-						"domum_ornamentum:vanilla_slab_compat": 18,
-						"domum_ornamentum:shingle_flat_lower@@domum_ornamentum:blue_cobblestone_extra,minecraft:dark_oak_planks": 14,
-						"domum_ornamentum:shingle_flat@@domum_ornamentum:green_cobblestone_extra,minecraft:dark_oak_planks": 28,
-						"domum_ornamentum:shingle_flat_lower@@domum_ornamentum:green_cobblestone_extra,minecraft:dark_oak_planks": 14,
-						"domum_ornamentum:shingle_slab@@domum_ornamentum:blue_cobblestone_extra,minecraft:dark_oak_planks": 7
-					},
-					"upgradeCost": {
-						"domum_ornamentum:light_brick@@minecraft:stone_bricks": 30,
-						"minecraft:stone_bricks": 18,
-						"minecraft:stone_brick_stairs": 10,
-						"minecraft:smooth_stone": 20,
-						"minecraft:stone_brick_wall": 4,
-						"domum_ornamentum:horizontal_plain@@minecraft:polished_andesite,minecraft:polished_basalt": 4,
-						"domum_ornamentum:panel@@minecraft:mangrove_planks": 12,
-						"minecraft:red_concrete": 73,
-						"minecraft:lantern": 4,
-						"minecraft:stripped_dark_oak_log": 12,
-						"minecraft:dark_oak_slab": 24,
-						"domum_ornamentum:vanilla_wall_compat": 10,
-						"domum_ornamentum:panel@@minecraft:dark_oak_planks": 14,
-						"minecraft:cyan_glazed_terracotta": 4,
-						"minecraft:green_glazed_terracotta": 4,
-						"minecraft:lime_glazed_terracotta": 6,
-						"minecraft:dark_oak_planks": 53,
-						"domum_ornamentum:vanilla_slab_compat": 18,
-						"domum_ornamentum:shingle_flat_lower@@domum_ornamentum:blue_cobblestone_extra,minecraft:dark_oak_planks": 14,
-						"domum_ornamentum:shingle_flat@@domum_ornamentum:green_cobblestone_extra,minecraft:dark_oak_planks": 28,
-						"domum_ornamentum:shingle_flat_lower@@domum_ornamentum:green_cobblestone_extra,minecraft:dark_oak_planks": 14,
-						"domum_ornamentum:shingle_slab@@domum_ornamentum:blue_cobblestone_extra,minecraft:dark_oak_planks": 7
-					}
-				}
-			],
 			"render": true,
 			"rooftop": true
 		},
@@ -1373,53 +258,6 @@
 			"h": 7,
 			"category": "decoration",
 			"emoji": "🌿",
-			"levels": [
-				{
-					"level": 1,
-					"materials": {
-						"domum_ornamentum:light_brick@@minecraft:stone_bricks": 22,
-						"minecraft:stone_bricks": 4,
-						"minecraft:stone_brick_stairs": 6,
-						"minecraft:smooth_stone": 12,
-						"minecraft:diorite_wall": 4,
-						"minecraft:red_concrete": 51,
-						"minecraft:lantern": 4,
-						"minecraft:dark_oak_slab": 20,
-						"domum_ornamentum:vanilla_wall_compat": 10,
-						"domum_ornamentum:panel@@minecraft:dark_oak_planks": 10,
-						"minecraft:cyan_glazed_terracotta": 4,
-						"minecraft:green_glazed_terracotta": 4,
-						"minecraft:lime_glazed_terracotta": 2,
-						"minecraft:dark_oak_planks": 25,
-						"domum_ornamentum:vanilla_slab_compat": 14,
-						"domum_ornamentum:shingle_flat_lower@@domum_ornamentum:blue_cobblestone_extra,minecraft:dark_oak_planks": 10,
-						"domum_ornamentum:shingle_flat@@domum_ornamentum:green_cobblestone_extra,minecraft:dark_oak_planks": 10,
-						"domum_ornamentum:shingle@@domum_ornamentum:green_cobblestone_extra,minecraft:dark_oak_planks": 10,
-						"domum_ornamentum:shingle_slab@@domum_ornamentum:blue_cobblestone_extra,minecraft:dark_oak_planks": 5
-					},
-					"upgradeCost": {
-						"domum_ornamentum:light_brick@@minecraft:stone_bricks": 22,
-						"minecraft:stone_bricks": 4,
-						"minecraft:stone_brick_stairs": 6,
-						"minecraft:smooth_stone": 12,
-						"minecraft:diorite_wall": 4,
-						"minecraft:red_concrete": 51,
-						"minecraft:lantern": 4,
-						"minecraft:dark_oak_slab": 20,
-						"domum_ornamentum:vanilla_wall_compat": 10,
-						"domum_ornamentum:panel@@minecraft:dark_oak_planks": 10,
-						"minecraft:cyan_glazed_terracotta": 4,
-						"minecraft:green_glazed_terracotta": 4,
-						"minecraft:lime_glazed_terracotta": 2,
-						"minecraft:dark_oak_planks": 25,
-						"domum_ornamentum:vanilla_slab_compat": 14,
-						"domum_ornamentum:shingle_flat_lower@@domum_ornamentum:blue_cobblestone_extra,minecraft:dark_oak_planks": 10,
-						"domum_ornamentum:shingle_flat@@domum_ornamentum:green_cobblestone_extra,minecraft:dark_oak_planks": 10,
-						"domum_ornamentum:shingle@@domum_ornamentum:green_cobblestone_extra,minecraft:dark_oak_planks": 10,
-						"domum_ornamentum:shingle_slab@@domum_ornamentum:blue_cobblestone_extra,minecraft:dark_oak_planks": 5
-					}
-				}
-			],
 			"render": true,
 			"rooftop": true
 		},
@@ -1430,57 +268,6 @@
 			"h": 15,
 			"category": "decoration",
 			"emoji": "🌿",
-			"levels": [
-				{
-					"level": 1,
-					"materials": {
-						"minecraft:stone_bricks": 88,
-						"minecraft:stone_brick_slab": 10,
-						"domum_ornamentum:light_brick@@minecraft:stone_bricks": 6,
-						"minecraft:stone_brick_wall": 4,
-						"domum_ornamentum:horizontal_plain@@minecraft:polished_andesite,minecraft:polished_basalt": 4,
-						"minecraft:red_concrete": 34,
-						"minecraft:lantern": 4,
-						"minecraft:stripped_dark_oak_log": 12,
-						"domum_ornamentum:vanilla_stairs_compat": 4,
-						"minecraft:dark_oak_stairs": 20,
-						"minecraft:dark_oak_slab": 45,
-						"domum_ornamentum:vanilla_wall_compat": 10,
-						"domum_ornamentum:panel@@minecraft:dark_oak_planks": 26,
-						"minecraft:green_glazed_terracotta": 12,
-						"minecraft:lime_glazed_terracotta": 10,
-						"minecraft:dark_oak_planks": 58,
-						"domum_ornamentum:vanilla_slab_compat": 14,
-						"domum_ornamentum:shingle_flat_lower@@domum_ornamentum:blue_cobblestone_extra,minecraft:dark_oak_planks": 26,
-						"domum_ornamentum:shingle_flat@@domum_ornamentum:green_cobblestone_extra,minecraft:dark_oak_planks": 26,
-						"domum_ornamentum:shingle@@domum_ornamentum:green_cobblestone_extra,minecraft:dark_oak_planks": 26,
-						"domum_ornamentum:shingle_slab@@domum_ornamentum:blue_cobblestone_extra,minecraft:dark_oak_planks": 13
-					},
-					"upgradeCost": {
-						"minecraft:stone_bricks": 88,
-						"minecraft:stone_brick_slab": 10,
-						"domum_ornamentum:light_brick@@minecraft:stone_bricks": 6,
-						"minecraft:stone_brick_wall": 4,
-						"domum_ornamentum:horizontal_plain@@minecraft:polished_andesite,minecraft:polished_basalt": 4,
-						"minecraft:red_concrete": 34,
-						"minecraft:lantern": 4,
-						"minecraft:stripped_dark_oak_log": 12,
-						"domum_ornamentum:vanilla_stairs_compat": 4,
-						"minecraft:dark_oak_stairs": 20,
-						"minecraft:dark_oak_slab": 45,
-						"domum_ornamentum:vanilla_wall_compat": 10,
-						"domum_ornamentum:panel@@minecraft:dark_oak_planks": 26,
-						"minecraft:green_glazed_terracotta": 12,
-						"minecraft:lime_glazed_terracotta": 10,
-						"minecraft:dark_oak_planks": 58,
-						"domum_ornamentum:vanilla_slab_compat": 14,
-						"domum_ornamentum:shingle_flat_lower@@domum_ornamentum:blue_cobblestone_extra,minecraft:dark_oak_planks": 26,
-						"domum_ornamentum:shingle_flat@@domum_ornamentum:green_cobblestone_extra,minecraft:dark_oak_planks": 26,
-						"domum_ornamentum:shingle@@domum_ornamentum:green_cobblestone_extra,minecraft:dark_oak_planks": 26,
-						"domum_ornamentum:shingle_slab@@domum_ornamentum:blue_cobblestone_extra,minecraft:dark_oak_planks": 13
-					}
-				}
-			],
 			"render": true,
 			"rooftop": true
 		},
@@ -1491,59 +278,6 @@
 			"h": 12,
 			"category": "decoration",
 			"emoji": "🌿",
-			"levels": [
-				{
-					"level": 1,
-					"materials": {
-						"minecraft:stone_brick_slab": 9,
-						"minecraft:stone_bricks": 12,
-						"minecraft:smooth_stone": 35,
-						"domum_ornamentum:light_brick@@minecraft:stone_bricks": 24,
-						"minecraft:stone_brick_wall": 3,
-						"domum_ornamentum:horizontal_plain@@minecraft:polished_andesite,minecraft:polished_basalt": 3,
-						"domum_ornamentum:vanilla_stairs_compat": 12,
-						"domum_ornamentum:panel@@minecraft:red_concrete": 6,
-						"minecraft:lantern": 3,
-						"minecraft:stripped_dark_oak_log": 9,
-						"minecraft:red_concrete": 6,
-						"domum_ornamentum:panel@@minecraft:dark_oak_planks": 24,
-						"minecraft:dark_oak_stairs": 6,
-						"minecraft:green_glazed_terracotta": 6,
-						"minecraft:dark_oak_slab": 3,
-						"minecraft:lime_glazed_terracotta": 3,
-						"minecraft:dark_oak_planks": 48,
-						"minecraft:cyan_glazed_terracotta": 3,
-						"domum_ornamentum:shingle_flat_lower@@domum_ornamentum:blue_cobblestone_extra,minecraft:dark_oak_planks": 24,
-						"domum_ornamentum:shingle_flat@@domum_ornamentum:green_cobblestone_extra,minecraft:dark_oak_planks": 24,
-						"domum_ornamentum:shingle@@domum_ornamentum:green_cobblestone_extra,minecraft:dark_oak_planks": 24,
-						"domum_ornamentum:shingle_slab@@domum_ornamentum:blue_cobblestone_extra,minecraft:dark_oak_planks": 12
-					},
-					"upgradeCost": {
-						"minecraft:stone_brick_slab": 9,
-						"minecraft:stone_bricks": 12,
-						"minecraft:smooth_stone": 35,
-						"domum_ornamentum:light_brick@@minecraft:stone_bricks": 24,
-						"minecraft:stone_brick_wall": 3,
-						"domum_ornamentum:horizontal_plain@@minecraft:polished_andesite,minecraft:polished_basalt": 3,
-						"domum_ornamentum:vanilla_stairs_compat": 12,
-						"domum_ornamentum:panel@@minecraft:red_concrete": 6,
-						"minecraft:lantern": 3,
-						"minecraft:stripped_dark_oak_log": 9,
-						"minecraft:red_concrete": 6,
-						"domum_ornamentum:panel@@minecraft:dark_oak_planks": 24,
-						"minecraft:dark_oak_stairs": 6,
-						"minecraft:green_glazed_terracotta": 6,
-						"minecraft:dark_oak_slab": 3,
-						"minecraft:lime_glazed_terracotta": 3,
-						"minecraft:dark_oak_planks": 48,
-						"minecraft:cyan_glazed_terracotta": 3,
-						"domum_ornamentum:shingle_flat_lower@@domum_ornamentum:blue_cobblestone_extra,minecraft:dark_oak_planks": 24,
-						"domum_ornamentum:shingle_flat@@domum_ornamentum:green_cobblestone_extra,minecraft:dark_oak_planks": 24,
-						"domum_ornamentum:shingle@@domum_ornamentum:green_cobblestone_extra,minecraft:dark_oak_planks": 24,
-						"domum_ornamentum:shingle_slab@@domum_ornamentum:blue_cobblestone_extra,minecraft:dark_oak_planks": 12
-					}
-				}
-			],
 			"render": true,
 			"rooftop": true
 		},
@@ -1554,59 +288,6 @@
 			"h": 4,
 			"category": "decoration",
 			"emoji": "🌿",
-			"levels": [
-				{
-					"level": 1,
-					"materials": {
-						"minecraft:stone_brick_slab": 3,
-						"minecraft:stone_bricks": 4,
-						"minecraft:smooth_stone": 11,
-						"domum_ornamentum:light_brick@@minecraft:stone_bricks": 8,
-						"minecraft:stone_brick_wall": 1,
-						"domum_ornamentum:horizontal_plain@@minecraft:polished_andesite,minecraft:polished_basalt": 1,
-						"domum_ornamentum:vanilla_stairs_compat": 4,
-						"domum_ornamentum:panel@@minecraft:red_concrete": 2,
-						"minecraft:lantern": 1,
-						"minecraft:stripped_dark_oak_log": 3,
-						"minecraft:red_concrete": 2,
-						"domum_ornamentum:panel@@minecraft:dark_oak_planks": 8,
-						"minecraft:dark_oak_stairs": 2,
-						"minecraft:green_glazed_terracotta": 2,
-						"minecraft:dark_oak_slab": 1,
-						"minecraft:lime_glazed_terracotta": 1,
-						"minecraft:dark_oak_planks": 16,
-						"minecraft:cyan_glazed_terracotta": 1,
-						"domum_ornamentum:shingle_flat_lower@@domum_ornamentum:blue_cobblestone_extra,minecraft:dark_oak_planks": 8,
-						"domum_ornamentum:shingle_flat@@domum_ornamentum:green_cobblestone_extra,minecraft:dark_oak_planks": 8,
-						"domum_ornamentum:shingle@@domum_ornamentum:green_cobblestone_extra,minecraft:dark_oak_planks": 8,
-						"domum_ornamentum:shingle_slab@@domum_ornamentum:blue_cobblestone_extra,minecraft:dark_oak_planks": 4
-					},
-					"upgradeCost": {
-						"minecraft:stone_brick_slab": 3,
-						"minecraft:stone_bricks": 4,
-						"minecraft:smooth_stone": 11,
-						"domum_ornamentum:light_brick@@minecraft:stone_bricks": 8,
-						"minecraft:stone_brick_wall": 1,
-						"domum_ornamentum:horizontal_plain@@minecraft:polished_andesite,minecraft:polished_basalt": 1,
-						"domum_ornamentum:vanilla_stairs_compat": 4,
-						"domum_ornamentum:panel@@minecraft:red_concrete": 2,
-						"minecraft:lantern": 1,
-						"minecraft:stripped_dark_oak_log": 3,
-						"minecraft:red_concrete": 2,
-						"domum_ornamentum:panel@@minecraft:dark_oak_planks": 8,
-						"minecraft:dark_oak_stairs": 2,
-						"minecraft:green_glazed_terracotta": 2,
-						"minecraft:dark_oak_slab": 1,
-						"minecraft:lime_glazed_terracotta": 1,
-						"minecraft:dark_oak_planks": 16,
-						"minecraft:cyan_glazed_terracotta": 1,
-						"domum_ornamentum:shingle_flat_lower@@domum_ornamentum:blue_cobblestone_extra,minecraft:dark_oak_planks": 8,
-						"domum_ornamentum:shingle_flat@@domum_ornamentum:green_cobblestone_extra,minecraft:dark_oak_planks": 8,
-						"domum_ornamentum:shingle@@domum_ornamentum:green_cobblestone_extra,minecraft:dark_oak_planks": 8,
-						"domum_ornamentum:shingle_slab@@domum_ornamentum:blue_cobblestone_extra,minecraft:dark_oak_planks": 4
-					}
-				}
-			],
 			"render": true,
 			"rooftop": true
 		},
@@ -1617,53 +298,6 @@
 			"h": 6,
 			"category": "decoration",
 			"emoji": "🌿",
-			"levels": [
-				{
-					"level": 1,
-					"materials": {
-						"domum_ornamentum:light_brick@@minecraft:stone_bricks": 18,
-						"minecraft:smooth_stone": 14,
-						"domum_ornamentum:blockypillar@@minecraft:polished_diorite": 1,
-						"domum_ornamentum:horizontal_plain@@minecraft:polished_andesite,minecraft:polished_basalt": 1,
-						"minecraft:red_concrete": 6,
-						"domum_ornamentum:vanilla_stairs_compat": 8,
-						"domum_ornamentum:panel@@minecraft:red_concrete": 4,
-						"minecraft:lantern": 1,
-						"minecraft:stripped_dark_oak_log": 3,
-						"domum_ornamentum:panel@@minecraft:dark_oak_planks": 10,
-						"minecraft:cyan_glazed_terracotta": 3,
-						"minecraft:green_glazed_terracotta": 4,
-						"minecraft:lime_glazed_terracotta": 2,
-						"minecraft:dark_oak_planks": 23,
-						"domum_ornamentum:shingle_flat_lower@@domum_ornamentum:blue_cobblestone_extra,minecraft:dark_oak_planks": 8,
-						"domum_ornamentum:vanilla_slab_compat": 3,
-						"domum_ornamentum:shingle_flat@@domum_ornamentum:green_cobblestone_extra,minecraft:dark_oak_planks": 10,
-						"domum_ornamentum:shingle@@domum_ornamentum:green_cobblestone_extra,minecraft:dark_oak_planks": 10,
-						"domum_ornamentum:shingle_slab@@domum_ornamentum:blue_cobblestone_extra,minecraft:dark_oak_planks": 5
-					},
-					"upgradeCost": {
-						"domum_ornamentum:light_brick@@minecraft:stone_bricks": 18,
-						"minecraft:smooth_stone": 14,
-						"domum_ornamentum:blockypillar@@minecraft:polished_diorite": 1,
-						"domum_ornamentum:horizontal_plain@@minecraft:polished_andesite,minecraft:polished_basalt": 1,
-						"minecraft:red_concrete": 6,
-						"domum_ornamentum:vanilla_stairs_compat": 8,
-						"domum_ornamentum:panel@@minecraft:red_concrete": 4,
-						"minecraft:lantern": 1,
-						"minecraft:stripped_dark_oak_log": 3,
-						"domum_ornamentum:panel@@minecraft:dark_oak_planks": 10,
-						"minecraft:cyan_glazed_terracotta": 3,
-						"minecraft:green_glazed_terracotta": 4,
-						"minecraft:lime_glazed_terracotta": 2,
-						"minecraft:dark_oak_planks": 23,
-						"domum_ornamentum:shingle_flat_lower@@domum_ornamentum:blue_cobblestone_extra,minecraft:dark_oak_planks": 8,
-						"domum_ornamentum:vanilla_slab_compat": 3,
-						"domum_ornamentum:shingle_flat@@domum_ornamentum:green_cobblestone_extra,minecraft:dark_oak_planks": 10,
-						"domum_ornamentum:shingle@@domum_ornamentum:green_cobblestone_extra,minecraft:dark_oak_planks": 10,
-						"domum_ornamentum:shingle_slab@@domum_ornamentum:blue_cobblestone_extra,minecraft:dark_oak_planks": 5
-					}
-				}
-			],
 			"render": true,
 			"rooftop": true
 		},
@@ -1674,51 +308,6 @@
 			"h": 5,
 			"category": "decoration",
 			"emoji": "🌿",
-			"levels": [
-				{
-					"level": 1,
-					"materials": {
-						"minecraft:smooth_stone": 17,
-						"domum_ornamentum:light_brick@@minecraft:stone_bricks": 10,
-						"domum_ornamentum:horizontal_plain@@minecraft:polished_andesite,minecraft:polished_basalt": 2,
-						"domum_ornamentum:blockypillar@@minecraft:polished_diorite": 1,
-						"minecraft:stripped_dark_oak_log": 6,
-						"minecraft:red_concrete": 4,
-						"domum_ornamentum:vanilla_stairs_compat": 4,
-						"minecraft:lantern": 1,
-						"domum_ornamentum:panel@@minecraft:red_concrete": 2,
-						"minecraft:dark_oak_planks": 30,
-						"minecraft:cyan_glazed_terracotta": 2,
-						"domum_ornamentum:panel@@minecraft:dark_oak_planks": 5,
-						"minecraft:green_glazed_terracotta": 2,
-						"minecraft:lime_glazed_terracotta": 1,
-						"domum_ornamentum:shingle_flat@@domum_ornamentum:green_cobblestone_extra,minecraft:dark_oak_planks": 7,
-						"domum_ornamentum:shingle_flat_lower@@domum_ornamentum:blue_cobblestone_extra,minecraft:dark_oak_planks": 5,
-						"domum_ornamentum:shingle@@domum_ornamentum:green_cobblestone_extra,minecraft:dark_oak_planks": 11,
-						"domum_ornamentum:shingle_slab@@domum_ornamentum:blue_cobblestone_extra,minecraft:dark_oak_planks": 7
-					},
-					"upgradeCost": {
-						"minecraft:smooth_stone": 17,
-						"domum_ornamentum:light_brick@@minecraft:stone_bricks": 10,
-						"domum_ornamentum:horizontal_plain@@minecraft:polished_andesite,minecraft:polished_basalt": 2,
-						"domum_ornamentum:blockypillar@@minecraft:polished_diorite": 1,
-						"minecraft:stripped_dark_oak_log": 6,
-						"minecraft:red_concrete": 4,
-						"domum_ornamentum:vanilla_stairs_compat": 4,
-						"minecraft:lantern": 1,
-						"domum_ornamentum:panel@@minecraft:red_concrete": 2,
-						"minecraft:dark_oak_planks": 30,
-						"minecraft:cyan_glazed_terracotta": 2,
-						"domum_ornamentum:panel@@minecraft:dark_oak_planks": 5,
-						"minecraft:green_glazed_terracotta": 2,
-						"minecraft:lime_glazed_terracotta": 1,
-						"domum_ornamentum:shingle_flat@@domum_ornamentum:green_cobblestone_extra,minecraft:dark_oak_planks": 7,
-						"domum_ornamentum:shingle_flat_lower@@domum_ornamentum:blue_cobblestone_extra,minecraft:dark_oak_planks": 5,
-						"domum_ornamentum:shingle@@domum_ornamentum:green_cobblestone_extra,minecraft:dark_oak_planks": 11,
-						"domum_ornamentum:shingle_slab@@domum_ornamentum:blue_cobblestone_extra,minecraft:dark_oak_planks": 7
-					}
-				}
-			],
 			"render": true,
 			"rooftop": true
 		},
@@ -1729,33 +318,6 @@
 			"h": 5,
 			"category": "decoration",
 			"emoji": "🌿",
-			"levels": [
-				{
-					"level": 1,
-					"materials": {
-						"minecraft:smooth_stone": 20,
-						"domum_ornamentum:horizontal_plain@@minecraft:polished_andesite,minecraft:polished_basalt": 4,
-						"minecraft:stripped_dark_oak_log": 12,
-						"minecraft:dark_oak_planks": 37,
-						"minecraft:lantern": 1,
-						"domum_ornamentum:shingle_flat@@domum_ornamentum:green_cobblestone_extra,minecraft:dark_oak_planks": 4,
-						"minecraft:dark_oak_fence": 1,
-						"domum_ornamentum:shingle@@domum_ornamentum:green_cobblestone_extra,minecraft:dark_oak_planks": 12,
-						"domum_ornamentum:shingle_slab@@domum_ornamentum:blue_cobblestone_extra,minecraft:dark_oak_planks": 9
-					},
-					"upgradeCost": {
-						"minecraft:smooth_stone": 20,
-						"domum_ornamentum:horizontal_plain@@minecraft:polished_andesite,minecraft:polished_basalt": 4,
-						"minecraft:stripped_dark_oak_log": 12,
-						"minecraft:dark_oak_planks": 37,
-						"minecraft:lantern": 1,
-						"domum_ornamentum:shingle_flat@@domum_ornamentum:green_cobblestone_extra,minecraft:dark_oak_planks": 4,
-						"minecraft:dark_oak_fence": 1,
-						"domum_ornamentum:shingle@@domum_ornamentum:green_cobblestone_extra,minecraft:dark_oak_planks": 12,
-						"domum_ornamentum:shingle_slab@@domum_ornamentum:blue_cobblestone_extra,minecraft:dark_oak_planks": 9
-					}
-				}
-			],
 			"render": true,
 			"rooftop": true
 		},
@@ -1766,39 +328,6 @@
 			"h": 1,
 			"category": "decoration",
 			"emoji": "🌿",
-			"levels": [
-				{
-					"level": 1,
-					"materials": {
-						"domum_ornamentum:light_brick@@minecraft:stone_bricks": 10,
-						"minecraft:stone_brick_wall": 1,
-						"minecraft:lantern": 1,
-						"minecraft:red_concrete": 4,
-						"domum_ornamentum:vanilla_stairs_compat": 4,
-						"domum_ornamentum:panel@@minecraft:red_concrete": 2,
-						"domum_ornamentum:vanilla_wall_compat": 5,
-						"minecraft:cyan_glazed_terracotta": 2,
-						"minecraft:green_glazed_terracotta": 2,
-						"minecraft:lime_glazed_terracotta": 1,
-						"domum_ornamentum:vanilla_slab_compat": 7,
-						"minecraft:dark_oak_planks": 1
-					},
-					"upgradeCost": {
-						"domum_ornamentum:light_brick@@minecraft:stone_bricks": 10,
-						"minecraft:stone_brick_wall": 1,
-						"minecraft:lantern": 1,
-						"minecraft:red_concrete": 4,
-						"domum_ornamentum:vanilla_stairs_compat": 4,
-						"domum_ornamentum:panel@@minecraft:red_concrete": 2,
-						"domum_ornamentum:vanilla_wall_compat": 5,
-						"minecraft:cyan_glazed_terracotta": 2,
-						"minecraft:green_glazed_terracotta": 2,
-						"minecraft:lime_glazed_terracotta": 1,
-						"domum_ornamentum:vanilla_slab_compat": 7,
-						"minecraft:dark_oak_planks": 1
-					}
-				}
-			],
 			"render": true,
 			"rooftop": true
 		},
@@ -1809,65 +338,6 @@
 			"h": 11,
 			"category": "decoration",
 			"emoji": "🌿",
-			"levels": [
-				{
-					"level": 1,
-					"materials": {
-						"domum_ornamentum:horizontal_plain@@minecraft:polished_andesite,minecraft:polished_basalt": 10,
-						"domum_ornamentum:light_brick@@minecraft:stone_bricks": 30,
-						"minecraft:smooth_stone": 54,
-						"domum_ornamentum:blockypillar@@minecraft:polished_diorite": 12,
-						"minecraft:mangrove_stairs": 6,
-						"domum_ornamentum:blockypillar@@minecraft:mangrove_planks": 1,
-						"minecraft:stripped_dark_oak_log": 10,
-						"minecraft:red_concrete": 6,
-						"domum_ornamentum:vanilla_stairs_compat": 8,
-						"domum_ornamentum:panel@@minecraft:red_concrete": 4,
-						"minecraft:lantern": 1,
-						"minecraft:dark_oak_planks": 83,
-						"domum_ornamentum:panel@@minecraft:dark_oak_planks": 36,
-						"minecraft:cyan_glazed_terracotta": 8,
-						"minecraft:green_glazed_terracotta": 16,
-						"minecraft:lime_glazed_terracotta": 8,
-						"minecraft:dark_oak_slab": 8,
-						"domum_ornamentum:vanilla_slab_compat": 30,
-						"domum_ornamentum:shingle_flat_lower@@domum_ornamentum:blue_cobblestone_extra,minecraft:dark_oak_planks": 28,
-						"domum_ornamentum:shingle_flat@@domum_ornamentum:green_cobblestone_extra,minecraft:dark_oak_planks": 38,
-						"domum_ornamentum:vanilla_wall_compat": 10,
-						"domum_ornamentum:shingle_flat_lower@@domum_ornamentum:green_cobblestone_extra,minecraft:dark_oak_planks": 10,
-						"domum_ornamentum:shingle@@domum_ornamentum:green_cobblestone_extra,minecraft:dark_oak_planks": 10,
-						"minecraft:torch": 4,
-						"domum_ornamentum:shingle_slab@@domum_ornamentum:blue_cobblestone_extra,minecraft:dark_oak_planks": 5
-					},
-					"upgradeCost": {
-						"domum_ornamentum:horizontal_plain@@minecraft:polished_andesite,minecraft:polished_basalt": 10,
-						"domum_ornamentum:light_brick@@minecraft:stone_bricks": 30,
-						"minecraft:smooth_stone": 54,
-						"domum_ornamentum:blockypillar@@minecraft:polished_diorite": 12,
-						"minecraft:mangrove_stairs": 6,
-						"domum_ornamentum:blockypillar@@minecraft:mangrove_planks": 1,
-						"minecraft:stripped_dark_oak_log": 10,
-						"minecraft:red_concrete": 6,
-						"domum_ornamentum:vanilla_stairs_compat": 8,
-						"domum_ornamentum:panel@@minecraft:red_concrete": 4,
-						"minecraft:lantern": 1,
-						"minecraft:dark_oak_planks": 83,
-						"domum_ornamentum:panel@@minecraft:dark_oak_planks": 36,
-						"minecraft:cyan_glazed_terracotta": 8,
-						"minecraft:green_glazed_terracotta": 16,
-						"minecraft:lime_glazed_terracotta": 8,
-						"minecraft:dark_oak_slab": 8,
-						"domum_ornamentum:vanilla_slab_compat": 30,
-						"domum_ornamentum:shingle_flat_lower@@domum_ornamentum:blue_cobblestone_extra,minecraft:dark_oak_planks": 28,
-						"domum_ornamentum:shingle_flat@@domum_ornamentum:green_cobblestone_extra,minecraft:dark_oak_planks": 38,
-						"domum_ornamentum:vanilla_wall_compat": 10,
-						"domum_ornamentum:shingle_flat_lower@@domum_ornamentum:green_cobblestone_extra,minecraft:dark_oak_planks": 10,
-						"domum_ornamentum:shingle@@domum_ornamentum:green_cobblestone_extra,minecraft:dark_oak_planks": 10,
-						"minecraft:torch": 4,
-						"domum_ornamentum:shingle_slab@@domum_ornamentum:blue_cobblestone_extra,minecraft:dark_oak_planks": 5
-					}
-				}
-			],
 			"render": true,
 			"rooftop": true
 		},
@@ -1878,65 +348,6 @@
 			"h": 11,
 			"category": "decoration",
 			"emoji": "🌿",
-			"levels": [
-				{
-					"level": 1,
-					"materials": {
-						"domum_ornamentum:horizontal_plain@@minecraft:polished_andesite,minecraft:polished_basalt": 6,
-						"domum_ornamentum:light_brick@@minecraft:stone_bricks": 40,
-						"minecraft:smooth_stone": 54,
-						"domum_ornamentum:blockypillar@@minecraft:polished_diorite": 6,
-						"minecraft:mangrove_stairs": 4,
-						"domum_ornamentum:blockypillar@@minecraft:mangrove_planks": 1,
-						"minecraft:stripped_dark_oak_log": 6,
-						"minecraft:red_concrete": 10,
-						"domum_ornamentum:vanilla_stairs_compat": 16,
-						"domum_ornamentum:panel@@minecraft:red_concrete": 8,
-						"minecraft:lantern": 1,
-						"minecraft:dark_oak_planks": 83,
-						"domum_ornamentum:panel@@minecraft:dark_oak_planks": 36,
-						"minecraft:cyan_glazed_terracotta": 8,
-						"minecraft:green_glazed_terracotta": 16,
-						"minecraft:lime_glazed_terracotta": 8,
-						"minecraft:dark_oak_slab": 8,
-						"domum_ornamentum:vanilla_slab_compat": 30,
-						"domum_ornamentum:shingle_flat_lower@@domum_ornamentum:blue_cobblestone_extra,minecraft:dark_oak_planks": 28,
-						"domum_ornamentum:shingle_flat@@domum_ornamentum:green_cobblestone_extra,minecraft:dark_oak_planks": 38,
-						"domum_ornamentum:vanilla_wall_compat": 10,
-						"domum_ornamentum:shingle_flat_lower@@domum_ornamentum:green_cobblestone_extra,minecraft:dark_oak_planks": 10,
-						"domum_ornamentum:shingle@@domum_ornamentum:green_cobblestone_extra,minecraft:dark_oak_planks": 10,
-						"minecraft:torch": 4,
-						"domum_ornamentum:shingle_slab@@domum_ornamentum:blue_cobblestone_extra,minecraft:dark_oak_planks": 5
-					},
-					"upgradeCost": {
-						"domum_ornamentum:horizontal_plain@@minecraft:polished_andesite,minecraft:polished_basalt": 6,
-						"domum_ornamentum:light_brick@@minecraft:stone_bricks": 40,
-						"minecraft:smooth_stone": 54,
-						"domum_ornamentum:blockypillar@@minecraft:polished_diorite": 6,
-						"minecraft:mangrove_stairs": 4,
-						"domum_ornamentum:blockypillar@@minecraft:mangrove_planks": 1,
-						"minecraft:stripped_dark_oak_log": 6,
-						"minecraft:red_concrete": 10,
-						"domum_ornamentum:vanilla_stairs_compat": 16,
-						"domum_ornamentum:panel@@minecraft:red_concrete": 8,
-						"minecraft:lantern": 1,
-						"minecraft:dark_oak_planks": 83,
-						"domum_ornamentum:panel@@minecraft:dark_oak_planks": 36,
-						"minecraft:cyan_glazed_terracotta": 8,
-						"minecraft:green_glazed_terracotta": 16,
-						"minecraft:lime_glazed_terracotta": 8,
-						"minecraft:dark_oak_slab": 8,
-						"domum_ornamentum:vanilla_slab_compat": 30,
-						"domum_ornamentum:shingle_flat_lower@@domum_ornamentum:blue_cobblestone_extra,minecraft:dark_oak_planks": 28,
-						"domum_ornamentum:shingle_flat@@domum_ornamentum:green_cobblestone_extra,minecraft:dark_oak_planks": 38,
-						"domum_ornamentum:vanilla_wall_compat": 10,
-						"domum_ornamentum:shingle_flat_lower@@domum_ornamentum:green_cobblestone_extra,minecraft:dark_oak_planks": 10,
-						"domum_ornamentum:shingle@@domum_ornamentum:green_cobblestone_extra,minecraft:dark_oak_planks": 10,
-						"minecraft:torch": 4,
-						"domum_ornamentum:shingle_slab@@domum_ornamentum:blue_cobblestone_extra,minecraft:dark_oak_planks": 5
-					}
-				}
-			],
 			"render": true,
 			"rooftop": true
 		},
@@ -1947,65 +358,6 @@
 			"h": 11,
 			"category": "decoration",
 			"emoji": "🌿",
-			"levels": [
-				{
-					"level": 1,
-					"materials": {
-						"domum_ornamentum:horizontal_plain@@minecraft:polished_andesite,minecraft:polished_basalt": 10,
-						"domum_ornamentum:light_brick@@minecraft:stone_bricks": 27,
-						"minecraft:smooth_stone": 57,
-						"domum_ornamentum:blockypillar@@minecraft:polished_diorite": 9,
-						"minecraft:mangrove_stairs": 4,
-						"domum_ornamentum:blockypillar@@minecraft:mangrove_planks": 1,
-						"minecraft:stripped_dark_oak_log": 10,
-						"minecraft:lantern": 1,
-						"minecraft:red_concrete": 6,
-						"domum_ornamentum:vanilla_stairs_compat": 8,
-						"domum_ornamentum:panel@@minecraft:red_concrete": 4,
-						"minecraft:dark_oak_planks": 83,
-						"domum_ornamentum:panel@@minecraft:dark_oak_planks": 36,
-						"minecraft:cyan_glazed_terracotta": 8,
-						"minecraft:green_glazed_terracotta": 16,
-						"minecraft:lime_glazed_terracotta": 8,
-						"minecraft:dark_oak_slab": 8,
-						"domum_ornamentum:vanilla_slab_compat": 30,
-						"domum_ornamentum:shingle_flat_lower@@domum_ornamentum:blue_cobblestone_extra,minecraft:dark_oak_planks": 28,
-						"domum_ornamentum:shingle_flat@@domum_ornamentum:green_cobblestone_extra,minecraft:dark_oak_planks": 38,
-						"domum_ornamentum:vanilla_wall_compat": 10,
-						"domum_ornamentum:shingle_flat_lower@@domum_ornamentum:green_cobblestone_extra,minecraft:dark_oak_planks": 10,
-						"domum_ornamentum:shingle@@domum_ornamentum:green_cobblestone_extra,minecraft:dark_oak_planks": 10,
-						"minecraft:torch": 4,
-						"domum_ornamentum:shingle_slab@@domum_ornamentum:blue_cobblestone_extra,minecraft:dark_oak_planks": 5
-					},
-					"upgradeCost": {
-						"domum_ornamentum:horizontal_plain@@minecraft:polished_andesite,minecraft:polished_basalt": 10,
-						"domum_ornamentum:light_brick@@minecraft:stone_bricks": 27,
-						"minecraft:smooth_stone": 57,
-						"domum_ornamentum:blockypillar@@minecraft:polished_diorite": 9,
-						"minecraft:mangrove_stairs": 4,
-						"domum_ornamentum:blockypillar@@minecraft:mangrove_planks": 1,
-						"minecraft:stripped_dark_oak_log": 10,
-						"minecraft:lantern": 1,
-						"minecraft:red_concrete": 6,
-						"domum_ornamentum:vanilla_stairs_compat": 8,
-						"domum_ornamentum:panel@@minecraft:red_concrete": 4,
-						"minecraft:dark_oak_planks": 83,
-						"domum_ornamentum:panel@@minecraft:dark_oak_planks": 36,
-						"minecraft:cyan_glazed_terracotta": 8,
-						"minecraft:green_glazed_terracotta": 16,
-						"minecraft:lime_glazed_terracotta": 8,
-						"minecraft:dark_oak_slab": 8,
-						"domum_ornamentum:vanilla_slab_compat": 30,
-						"domum_ornamentum:shingle_flat_lower@@domum_ornamentum:blue_cobblestone_extra,minecraft:dark_oak_planks": 28,
-						"domum_ornamentum:shingle_flat@@domum_ornamentum:green_cobblestone_extra,minecraft:dark_oak_planks": 38,
-						"domum_ornamentum:vanilla_wall_compat": 10,
-						"domum_ornamentum:shingle_flat_lower@@domum_ornamentum:green_cobblestone_extra,minecraft:dark_oak_planks": 10,
-						"domum_ornamentum:shingle@@domum_ornamentum:green_cobblestone_extra,minecraft:dark_oak_planks": 10,
-						"minecraft:torch": 4,
-						"domum_ornamentum:shingle_slab@@domum_ornamentum:blue_cobblestone_extra,minecraft:dark_oak_planks": 5
-					}
-				}
-			],
 			"render": true,
 			"rooftop": true
 		},
@@ -2016,59 +368,6 @@
 			"h": 11,
 			"category": "decoration",
 			"emoji": "🌿",
-			"levels": [
-				{
-					"level": 1,
-					"materials": {
-						"domum_ornamentum:horizontal_plain@@minecraft:polished_andesite,minecraft:polished_basalt": 16,
-						"domum_ornamentum:light_brick@@minecraft:stone_bricks": 12,
-						"minecraft:smooth_stone": 60,
-						"domum_ornamentum:blockypillar@@minecraft:polished_diorite": 12,
-						"minecraft:mangrove_stairs": 4,
-						"domum_ornamentum:blockypillar@@minecraft:mangrove_planks": 1,
-						"minecraft:stripped_dark_oak_log": 16,
-						"minecraft:lantern": 1,
-						"minecraft:dark_oak_planks": 83,
-						"domum_ornamentum:panel@@minecraft:dark_oak_planks": 36,
-						"minecraft:cyan_glazed_terracotta": 8,
-						"minecraft:green_glazed_terracotta": 16,
-						"minecraft:lime_glazed_terracotta": 8,
-						"minecraft:dark_oak_slab": 8,
-						"domum_ornamentum:vanilla_slab_compat": 30,
-						"domum_ornamentum:shingle_flat_lower@@domum_ornamentum:blue_cobblestone_extra,minecraft:dark_oak_planks": 28,
-						"domum_ornamentum:shingle_flat@@domum_ornamentum:green_cobblestone_extra,minecraft:dark_oak_planks": 38,
-						"domum_ornamentum:vanilla_wall_compat": 10,
-						"domum_ornamentum:shingle_flat_lower@@domum_ornamentum:green_cobblestone_extra,minecraft:dark_oak_planks": 10,
-						"domum_ornamentum:shingle@@domum_ornamentum:green_cobblestone_extra,minecraft:dark_oak_planks": 10,
-						"minecraft:torch": 4,
-						"domum_ornamentum:shingle_slab@@domum_ornamentum:blue_cobblestone_extra,minecraft:dark_oak_planks": 5
-					},
-					"upgradeCost": {
-						"domum_ornamentum:horizontal_plain@@minecraft:polished_andesite,minecraft:polished_basalt": 16,
-						"domum_ornamentum:light_brick@@minecraft:stone_bricks": 12,
-						"minecraft:smooth_stone": 60,
-						"domum_ornamentum:blockypillar@@minecraft:polished_diorite": 12,
-						"minecraft:mangrove_stairs": 4,
-						"domum_ornamentum:blockypillar@@minecraft:mangrove_planks": 1,
-						"minecraft:stripped_dark_oak_log": 16,
-						"minecraft:lantern": 1,
-						"minecraft:dark_oak_planks": 83,
-						"domum_ornamentum:panel@@minecraft:dark_oak_planks": 36,
-						"minecraft:cyan_glazed_terracotta": 8,
-						"minecraft:green_glazed_terracotta": 16,
-						"minecraft:lime_glazed_terracotta": 8,
-						"minecraft:dark_oak_slab": 8,
-						"domum_ornamentum:vanilla_slab_compat": 30,
-						"domum_ornamentum:shingle_flat_lower@@domum_ornamentum:blue_cobblestone_extra,minecraft:dark_oak_planks": 28,
-						"domum_ornamentum:shingle_flat@@domum_ornamentum:green_cobblestone_extra,minecraft:dark_oak_planks": 38,
-						"domum_ornamentum:vanilla_wall_compat": 10,
-						"domum_ornamentum:shingle_flat_lower@@domum_ornamentum:green_cobblestone_extra,minecraft:dark_oak_planks": 10,
-						"domum_ornamentum:shingle@@domum_ornamentum:green_cobblestone_extra,minecraft:dark_oak_planks": 10,
-						"minecraft:torch": 4,
-						"domum_ornamentum:shingle_slab@@domum_ornamentum:blue_cobblestone_extra,minecraft:dark_oak_planks": 5
-					}
-				}
-			],
 			"render": true,
 			"rooftop": true
 		},
@@ -2079,65 +378,6 @@
 			"h": 11,
 			"category": "decoration",
 			"emoji": "🌿",
-			"levels": [
-				{
-					"level": 1,
-					"materials": {
-						"domum_ornamentum:horizontal_plain@@minecraft:polished_andesite,minecraft:polished_basalt": 10,
-						"domum_ornamentum:light_brick@@minecraft:stone_bricks": 33,
-						"minecraft:smooth_stone": 51,
-						"domum_ornamentum:blockypillar@@minecraft:polished_diorite": 15,
-						"minecraft:mangrove_stairs": 10,
-						"domum_ornamentum:blockypillar@@minecraft:mangrove_planks": 3,
-						"minecraft:stripped_dark_oak_log": 10,
-						"minecraft:red_concrete": 6,
-						"domum_ornamentum:vanilla_stairs_compat": 8,
-						"domum_ornamentum:panel@@minecraft:red_concrete": 4,
-						"minecraft:lantern": 1,
-						"minecraft:dark_oak_planks": 83,
-						"domum_ornamentum:panel@@minecraft:dark_oak_planks": 36,
-						"minecraft:cyan_glazed_terracotta": 8,
-						"minecraft:green_glazed_terracotta": 16,
-						"minecraft:lime_glazed_terracotta": 8,
-						"minecraft:dark_oak_slab": 8,
-						"domum_ornamentum:vanilla_slab_compat": 30,
-						"domum_ornamentum:shingle_flat_lower@@domum_ornamentum:blue_cobblestone_extra,minecraft:dark_oak_planks": 28,
-						"domum_ornamentum:shingle_flat@@domum_ornamentum:green_cobblestone_extra,minecraft:dark_oak_planks": 38,
-						"domum_ornamentum:vanilla_wall_compat": 10,
-						"domum_ornamentum:shingle_flat_lower@@domum_ornamentum:green_cobblestone_extra,minecraft:dark_oak_planks": 10,
-						"domum_ornamentum:shingle@@domum_ornamentum:green_cobblestone_extra,minecraft:dark_oak_planks": 10,
-						"minecraft:torch": 4,
-						"domum_ornamentum:shingle_slab@@domum_ornamentum:blue_cobblestone_extra,minecraft:dark_oak_planks": 5
-					},
-					"upgradeCost": {
-						"domum_ornamentum:horizontal_plain@@minecraft:polished_andesite,minecraft:polished_basalt": 10,
-						"domum_ornamentum:light_brick@@minecraft:stone_bricks": 33,
-						"minecraft:smooth_stone": 51,
-						"domum_ornamentum:blockypillar@@minecraft:polished_diorite": 15,
-						"minecraft:mangrove_stairs": 10,
-						"domum_ornamentum:blockypillar@@minecraft:mangrove_planks": 3,
-						"minecraft:stripped_dark_oak_log": 10,
-						"minecraft:red_concrete": 6,
-						"domum_ornamentum:vanilla_stairs_compat": 8,
-						"domum_ornamentum:panel@@minecraft:red_concrete": 4,
-						"minecraft:lantern": 1,
-						"minecraft:dark_oak_planks": 83,
-						"domum_ornamentum:panel@@minecraft:dark_oak_planks": 36,
-						"minecraft:cyan_glazed_terracotta": 8,
-						"minecraft:green_glazed_terracotta": 16,
-						"minecraft:lime_glazed_terracotta": 8,
-						"minecraft:dark_oak_slab": 8,
-						"domum_ornamentum:vanilla_slab_compat": 30,
-						"domum_ornamentum:shingle_flat_lower@@domum_ornamentum:blue_cobblestone_extra,minecraft:dark_oak_planks": 28,
-						"domum_ornamentum:shingle_flat@@domum_ornamentum:green_cobblestone_extra,minecraft:dark_oak_planks": 38,
-						"domum_ornamentum:vanilla_wall_compat": 10,
-						"domum_ornamentum:shingle_flat_lower@@domum_ornamentum:green_cobblestone_extra,minecraft:dark_oak_planks": 10,
-						"domum_ornamentum:shingle@@domum_ornamentum:green_cobblestone_extra,minecraft:dark_oak_planks": 10,
-						"minecraft:torch": 4,
-						"domum_ornamentum:shingle_slab@@domum_ornamentum:blue_cobblestone_extra,minecraft:dark_oak_planks": 5
-					}
-				}
-			],
 			"render": true,
 			"rooftop": true
 		},
@@ -2148,27 +388,6 @@
 			"h": 8,
 			"category": "decoration",
 			"emoji": "🌿",
-			"levels": [
-				{
-					"level": 1,
-					"materials": {
-						"domum_ornamentum:vanilla_wall_compat": 30,
-						"domum_ornamentum:panel@@minecraft:azalea_leaves": 10,
-						"domum_ornamentum:blockpaperwall@@minecraft:dark_oak_wood": 2,
-						"minecraft:potted_fern": 9,
-						"minecraft:dark_oak_leaves": 85,
-						"minecraft:flower_pot": 8
-					},
-					"upgradeCost": {
-						"domum_ornamentum:vanilla_wall_compat": 30,
-						"domum_ornamentum:panel@@minecraft:azalea_leaves": 10,
-						"domum_ornamentum:blockpaperwall@@minecraft:dark_oak_wood": 2,
-						"minecraft:potted_fern": 9,
-						"minecraft:dark_oak_leaves": 85,
-						"minecraft:flower_pot": 8
-					}
-				}
-			],
 			"render": true,
 			"rooftop": true
 		},
@@ -2179,23 +398,6 @@
 			"h": 5,
 			"category": "decoration",
 			"emoji": "🌿",
-			"levels": [
-				{
-					"level": 1,
-					"materials": {
-						"minecraft:spruce_wood": 6,
-						"domum_ornamentum:blockpaperwall@@minecraft:spruce_wood": 3,
-						"domum_ornamentum:vanilla_wall_compat": 14,
-						"minecraft:spruce_leaves": 114
-					},
-					"upgradeCost": {
-						"minecraft:spruce_wood": 6,
-						"domum_ornamentum:blockpaperwall@@minecraft:spruce_wood": 3,
-						"domum_ornamentum:vanilla_wall_compat": 14,
-						"minecraft:spruce_leaves": 114
-					}
-				}
-			],
 			"render": true,
 			"rooftop": true
 		},
@@ -2206,27 +408,6 @@
 			"h": 10,
 			"category": "decoration",
 			"emoji": "🌿",
-			"levels": [
-				{
-					"level": 1,
-					"materials": {
-						"domum_ornamentum:vanilla_wall_compat": 42,
-						"domum_ornamentum:vanilla_stairs_compat": 14,
-						"minecraft:spruce_wood": 8,
-						"domum_ornamentum:vanilla_slab_compat": 1,
-						"minecraft:spruce_leaves": 145,
-						"domum_ornamentum:blockpaperwall@@minecraft:spruce_wood": 37
-					},
-					"upgradeCost": {
-						"domum_ornamentum:vanilla_wall_compat": 42,
-						"domum_ornamentum:vanilla_stairs_compat": 14,
-						"minecraft:spruce_wood": 8,
-						"domum_ornamentum:vanilla_slab_compat": 1,
-						"minecraft:spruce_leaves": 145,
-						"domum_ornamentum:blockpaperwall@@minecraft:spruce_wood": 37
-					}
-				}
-			],
 			"render": true,
 			"rooftop": true
 		},
@@ -2237,23 +418,6 @@
 			"h": 5,
 			"category": "decoration",
 			"emoji": "🌿",
-			"levels": [
-				{
-					"level": 1,
-					"materials": {
-						"domum_ornamentum:vanilla_wall_compat": 21,
-						"domum_ornamentum:blockpaperwall@@minecraft:spruce_wood": 8,
-						"minecraft:spruce_wood": 14,
-						"minecraft:spruce_leaves": 98
-					},
-					"upgradeCost": {
-						"domum_ornamentum:vanilla_wall_compat": 21,
-						"domum_ornamentum:blockpaperwall@@minecraft:spruce_wood": 8,
-						"minecraft:spruce_wood": 14,
-						"minecraft:spruce_leaves": 98
-					}
-				}
-			],
 			"render": true,
 			"rooftop": true
 		},
@@ -2264,29 +428,6 @@
 			"h": 11,
 			"category": "decoration",
 			"emoji": "🌿",
-			"levels": [
-				{
-					"level": 1,
-					"materials": {
-						"minecraft:oak_wood": 7,
-						"domum_ornamentum:blockpaperwall@@minecraft:oak_wood": 43,
-						"domum_ornamentum:vanilla_wall_compat": 28,
-						"domum_ornamentum:vanilla_stairs_compat": 20,
-						"minecraft:cherry_leaves": 5,
-						"minecraft:oak_leaves": 139,
-						"domum_ornamentum:vanilla_slab_compat": 58
-					},
-					"upgradeCost": {
-						"minecraft:oak_wood": 7,
-						"domum_ornamentum:blockpaperwall@@minecraft:oak_wood": 43,
-						"domum_ornamentum:vanilla_wall_compat": 28,
-						"domum_ornamentum:vanilla_stairs_compat": 20,
-						"minecraft:cherry_leaves": 5,
-						"minecraft:oak_leaves": 139,
-						"domum_ornamentum:vanilla_slab_compat": 58
-					}
-				}
-			],
 			"render": true,
 			"rooftop": true
 		},
@@ -2297,31 +438,6 @@
 			"h": 8,
 			"category": "decoration",
 			"emoji": "🌿",
-			"levels": [
-				{
-					"level": 1,
-					"materials": {
-						"minecraft:oak_wood": 4,
-						"domum_ornamentum:blockpaperwall@@minecraft:oak_wood": 10,
-						"domum_ornamentum:vanilla_wall_compat": 25,
-						"minecraft:oak_leaves": 101,
-						"domum_ornamentum:post@@minecraft:oak_wood": 4,
-						"domum_ornamentum:vanilla_slab_compat": 37,
-						"domum_ornamentum:vanilla_stairs_compat": 11,
-						"minecraft:cherry_leaves": 6
-					},
-					"upgradeCost": {
-						"minecraft:oak_wood": 4,
-						"domum_ornamentum:blockpaperwall@@minecraft:oak_wood": 10,
-						"domum_ornamentum:vanilla_wall_compat": 25,
-						"minecraft:oak_leaves": 101,
-						"domum_ornamentum:post@@minecraft:oak_wood": 4,
-						"domum_ornamentum:vanilla_slab_compat": 37,
-						"domum_ornamentum:vanilla_stairs_compat": 11,
-						"minecraft:cherry_leaves": 6
-					}
-				}
-			],
 			"render": true,
 			"rooftop": true
 		},
@@ -2332,29 +448,6 @@
 			"h": 15,
 			"category": "decoration",
 			"emoji": "🌿",
-			"levels": [
-				{
-					"level": 1,
-					"materials": {
-						"minecraft:dark_oak_wood": 33,
-						"domum_ornamentum:panel@@minecraft:azalea_leaves": 60,
-						"domum_ornamentum:vanilla_slab_compat": 38,
-						"domum_ornamentum:vanilla_wall_compat": 51,
-						"minecraft:azalea_leaves": 591,
-						"domum_ornamentum:blockpaperwall@@minecraft:dark_oak_wood": 90,
-						"domum_ornamentum:vanilla_stairs_compat": 16
-					},
-					"upgradeCost": {
-						"minecraft:dark_oak_wood": 33,
-						"domum_ornamentum:panel@@minecraft:azalea_leaves": 60,
-						"domum_ornamentum:vanilla_slab_compat": 38,
-						"domum_ornamentum:vanilla_wall_compat": 51,
-						"minecraft:azalea_leaves": 591,
-						"domum_ornamentum:blockpaperwall@@minecraft:dark_oak_wood": 90,
-						"domum_ornamentum:vanilla_stairs_compat": 16
-					}
-				}
-			],
 			"render": true,
 			"rooftop": true
 		},
@@ -2365,29 +458,6 @@
 			"h": 8,
 			"category": "decoration",
 			"emoji": "🌿",
-			"levels": [
-				{
-					"level": 1,
-					"materials": {
-						"domum_ornamentum:vanilla_wall_compat": 26,
-						"minecraft:mangrove_wood": 12,
-						"domum_ornamentum:vanilla_stairs_compat": 18,
-						"domum_ornamentum:vanilla_slab_compat": 30,
-						"domum_ornamentum:blockpaperwall@@minecraft:mangrove_wood": 2,
-						"minecraft:cherry_leaves": 83,
-						"domum_ornamentum:post@@minecraft:mangrove_wood": 13
-					},
-					"upgradeCost": {
-						"domum_ornamentum:vanilla_wall_compat": 26,
-						"minecraft:mangrove_wood": 12,
-						"domum_ornamentum:vanilla_stairs_compat": 18,
-						"domum_ornamentum:vanilla_slab_compat": 30,
-						"domum_ornamentum:blockpaperwall@@minecraft:mangrove_wood": 2,
-						"minecraft:cherry_leaves": 83,
-						"domum_ornamentum:post@@minecraft:mangrove_wood": 13
-					}
-				}
-			],
 			"render": true,
 			"rooftop": true
 		},
@@ -2398,29 +468,6 @@
 			"h": 21,
 			"category": "decoration",
 			"emoji": "🌿",
-			"levels": [
-				{
-					"level": 1,
-					"materials": {
-						"domum_ornamentum:vanilla_stairs_compat": 4,
-						"minecraft:mangrove_wood": 39,
-						"domum_ornamentum:vanilla_wall_compat": 73,
-						"domum_ornamentum:vanilla_slab_compat": 1,
-						"domum_ornamentum:blockpaperwall@@minecraft:mangrove_wood": 81,
-						"domum_ornamentum:post@@minecraft:mangrove_wood": 38,
-						"minecraft:cherry_leaves": 476
-					},
-					"upgradeCost": {
-						"domum_ornamentum:vanilla_stairs_compat": 4,
-						"minecraft:mangrove_wood": 39,
-						"domum_ornamentum:vanilla_wall_compat": 73,
-						"domum_ornamentum:vanilla_slab_compat": 1,
-						"domum_ornamentum:blockpaperwall@@minecraft:mangrove_wood": 81,
-						"domum_ornamentum:post@@minecraft:mangrove_wood": 38,
-						"minecraft:cherry_leaves": 476
-					}
-				}
-			],
 			"render": true,
 			"rooftop": true
 		},
@@ -2431,29 +478,6 @@
 			"h": 8,
 			"category": "decoration",
 			"emoji": "🌿",
-			"levels": [
-				{
-					"level": 1,
-					"materials": {
-						"minecraft:mangrove_wood": 4,
-						"domum_ornamentum:vanilla_wall_compat": 13,
-						"domum_ornamentum:vanilla_stairs_compat": 7,
-						"domum_ornamentum:vanilla_slab_compat": 10,
-						"domum_ornamentum:post@@minecraft:mangrove_wood": 2,
-						"domum_ornamentum:blockpaperwall@@minecraft:mangrove_wood": 16,
-						"minecraft:cherry_leaves": 48
-					},
-					"upgradeCost": {
-						"minecraft:mangrove_wood": 4,
-						"domum_ornamentum:vanilla_wall_compat": 13,
-						"domum_ornamentum:vanilla_stairs_compat": 7,
-						"domum_ornamentum:vanilla_slab_compat": 10,
-						"domum_ornamentum:post@@minecraft:mangrove_wood": 2,
-						"domum_ornamentum:blockpaperwall@@minecraft:mangrove_wood": 16,
-						"minecraft:cherry_leaves": 48
-					}
-				}
-			],
 			"render": true,
 			"rooftop": true
 		},
@@ -2464,27 +488,6 @@
 			"h": 7,
 			"category": "decoration",
 			"emoji": "🌿",
-			"levels": [
-				{
-					"level": 1,
-					"materials": {
-						"minecraft:cherry_wood": 12,
-						"domum_ornamentum:vanilla_wall_compat": 29,
-						"domum_ornamentum:vanilla_stairs_compat": 34,
-						"domum_ornamentum:blockpaperwall@@minecraft:cherry_wood": 2,
-						"domum_ornamentum:vanilla_slab_compat": 20,
-						"minecraft:cherry_leaves": 61
-					},
-					"upgradeCost": {
-						"minecraft:cherry_wood": 12,
-						"domum_ornamentum:vanilla_wall_compat": 29,
-						"domum_ornamentum:vanilla_stairs_compat": 34,
-						"domum_ornamentum:blockpaperwall@@minecraft:cherry_wood": 2,
-						"domum_ornamentum:vanilla_slab_compat": 20,
-						"minecraft:cherry_leaves": 61
-					}
-				}
-			],
 			"render": true,
 			"rooftop": true
 		},
@@ -2495,25 +498,6 @@
 			"h": 9,
 			"category": "decoration",
 			"emoji": "🌿",
-			"levels": [
-				{
-					"level": 1,
-					"materials": {
-						"domum_ornamentum:vanilla_stairs_compat": 61,
-						"domum_ornamentum:vanilla_wall_compat": 39,
-						"domum_ornamentum:vanilla_slab_compat": 16,
-						"minecraft:cherry_wood": 16,
-						"minecraft:cherry_leaves": 88
-					},
-					"upgradeCost": {
-						"domum_ornamentum:vanilla_stairs_compat": 61,
-						"domum_ornamentum:vanilla_wall_compat": 39,
-						"domum_ornamentum:vanilla_slab_compat": 16,
-						"minecraft:cherry_wood": 16,
-						"minecraft:cherry_leaves": 88
-					}
-				}
-			],
 			"render": true,
 			"rooftop": true
 		},
@@ -2524,27 +508,6 @@
 			"h": 6,
 			"category": "decoration",
 			"emoji": "🌿",
-			"levels": [
-				{
-					"level": 1,
-					"materials": {
-						"minecraft:cherry_wood": 3,
-						"domum_ornamentum:vanilla_stairs_compat": 11,
-						"minecraft:cherry_leaves": 50,
-						"domum_ornamentum:vanilla_wall_compat": 9,
-						"domum_ornamentum:vanilla_slab_compat": 1,
-						"domum_ornamentum:blockpaperwall@@minecraft:cherry_wood": 11
-					},
-					"upgradeCost": {
-						"minecraft:cherry_wood": 3,
-						"domum_ornamentum:vanilla_stairs_compat": 11,
-						"minecraft:cherry_leaves": 50,
-						"domum_ornamentum:vanilla_wall_compat": 9,
-						"domum_ornamentum:vanilla_slab_compat": 1,
-						"domum_ornamentum:blockpaperwall@@minecraft:cherry_wood": 11
-					}
-				}
-			],
 			"render": true,
 			"rooftop": true
 		},
@@ -2555,23 +518,6 @@
 			"h": 18,
 			"category": "decoration",
 			"emoji": "🌿",
-			"levels": [
-				{
-					"level": 1,
-					"materials": {
-						"domum_ornamentum:vanilla_wall_compat": 101,
-						"domum_ornamentum:post@@minecraft:oak_wood": 99,
-						"minecraft:oak_wood": 47,
-						"minecraft:oak_leaves": 480
-					},
-					"upgradeCost": {
-						"domum_ornamentum:vanilla_wall_compat": 101,
-						"domum_ornamentum:post@@minecraft:oak_wood": 99,
-						"minecraft:oak_wood": 47,
-						"minecraft:oak_leaves": 480
-					}
-				}
-			],
 			"render": true,
 			"rooftop": true
 		},
@@ -2582,23 +528,6 @@
 			"h": 7,
 			"category": "decoration",
 			"emoji": "🌿",
-			"levels": [
-				{
-					"level": 1,
-					"materials": {
-						"domum_ornamentum:vanilla_wall_compat": 23,
-						"minecraft:oak_wood": 14,
-						"domum_ornamentum:post@@minecraft:oak_wood": 43,
-						"minecraft:oak_leaves": 87
-					},
-					"upgradeCost": {
-						"domum_ornamentum:vanilla_wall_compat": 23,
-						"minecraft:oak_wood": 14,
-						"domum_ornamentum:post@@minecraft:oak_wood": 43,
-						"minecraft:oak_leaves": 87
-					}
-				}
-			],
 			"render": true,
 			"rooftop": true
 		},
@@ -2609,21 +538,6 @@
 			"h": 8,
 			"category": "decoration",
 			"emoji": "🌿",
-			"levels": [
-				{
-					"level": 1,
-					"materials": {
-						"domum_ornamentum:vanilla_wall_compat": 7,
-						"minecraft:dark_oak_log": 12,
-						"minecraft:dark_oak_leaves": 72
-					},
-					"upgradeCost": {
-						"domum_ornamentum:vanilla_wall_compat": 7,
-						"minecraft:dark_oak_log": 12,
-						"minecraft:dark_oak_leaves": 72
-					}
-				}
-			],
 			"render": true,
 			"rooftop": true
 		},
@@ -2634,21 +548,6 @@
 			"h": 11,
 			"category": "decoration",
 			"emoji": "🌿",
-			"levels": [
-				{
-					"level": 1,
-					"materials": {
-						"domum_ornamentum:vanilla_wall_compat": 13,
-						"minecraft:dark_oak_wood": 48,
-						"minecraft:dark_oak_leaves": 221
-					},
-					"upgradeCost": {
-						"domum_ornamentum:vanilla_wall_compat": 13,
-						"minecraft:dark_oak_wood": 48,
-						"minecraft:dark_oak_leaves": 221
-					}
-				}
-			],
 			"render": true,
 			"rooftop": true
 		},
@@ -2659,21 +558,6 @@
 			"h": 5,
 			"category": "decoration",
 			"emoji": "🌿",
-			"levels": [
-				{
-					"level": 1,
-					"materials": {
-						"domum_ornamentum:vanilla_wall_compat": 3,
-						"minecraft:dark_oak_wood": 8,
-						"minecraft:dark_oak_leaves": 41
-					},
-					"upgradeCost": {
-						"domum_ornamentum:vanilla_wall_compat": 3,
-						"minecraft:dark_oak_wood": 8,
-						"minecraft:dark_oak_leaves": 41
-					}
-				}
-			],
 			"render": true,
 			"rooftop": true
 		},
@@ -2684,21 +568,6 @@
 			"h": 4,
 			"category": "decoration",
 			"emoji": "🌿",
-			"levels": [
-				{
-					"level": 1,
-					"materials": {
-						"minecraft:spruce_wood": 3,
-						"minecraft:spruce_leaves": 24,
-						"domum_ornamentum:vanilla_wall_compat": 12
-					},
-					"upgradeCost": {
-						"minecraft:spruce_wood": 3,
-						"minecraft:spruce_leaves": 24,
-						"domum_ornamentum:vanilla_wall_compat": 12
-					}
-				}
-			],
 			"render": true,
 			"rooftop": true
 		},
@@ -2709,21 +578,6 @@
 			"h": 9,
 			"category": "decoration",
 			"emoji": "🌿",
-			"levels": [
-				{
-					"level": 1,
-					"materials": {
-						"minecraft:spruce_wood": 34,
-						"domum_ornamentum:vanilla_wall_compat": 61,
-						"minecraft:spruce_leaves": 120
-					},
-					"upgradeCost": {
-						"minecraft:spruce_wood": 34,
-						"domum_ornamentum:vanilla_wall_compat": 61,
-						"minecraft:spruce_leaves": 120
-					}
-				}
-			],
 			"render": true,
 			"rooftop": true
 		},
@@ -2734,21 +588,6 @@
 			"h": 10,
 			"category": "decoration",
 			"emoji": "🌿",
-			"levels": [
-				{
-					"level": 1,
-					"materials": {
-						"minecraft:spruce_wood": 21,
-						"domum_ornamentum:vanilla_wall_compat": 53,
-						"minecraft:spruce_leaves": 89
-					},
-					"upgradeCost": {
-						"minecraft:spruce_wood": 21,
-						"domum_ornamentum:vanilla_wall_compat": 53,
-						"minecraft:spruce_leaves": 89
-					}
-				}
-			],
 			"render": true,
 			"rooftop": true
 		},
@@ -2759,21 +598,6 @@
 			"h": 4,
 			"category": "decoration",
 			"emoji": "🌿",
-			"levels": [
-				{
-					"level": 1,
-					"materials": {
-						"minecraft:spruce_wood": 3,
-						"minecraft:spruce_leaves": 25,
-						"domum_ornamentum:vanilla_wall_compat": 12
-					},
-					"upgradeCost": {
-						"minecraft:spruce_wood": 3,
-						"minecraft:spruce_leaves": 25,
-						"domum_ornamentum:vanilla_wall_compat": 12
-					}
-				}
-			],
 			"render": true,
 			"rooftop": true
 		},
@@ -2784,41 +608,6 @@
 			"h": 3,
 			"category": "infrastructure",
 			"emoji": "🛣️",
-			"levels": [
-				{
-					"level": 1,
-					"materials": {
-						"minecraft:water": 22,
-						"minecraft:gravel": 7,
-						"minecraft:cobblestone": 1,
-						"minecraft:mossy_cobblestone": 1,
-						"minecraft:andesite": 2,
-						"minecraft:mossy_cobblestone_stairs": 6,
-						"minecraft:stone_bricks": 1,
-						"minecolonies:decorationcontroller": 1,
-						"minecraft:mossy_cobblestone_wall": 2,
-						"minecraft:mossy_cobblestone_slab": 3,
-						"domum_ornamentum:blockypillar@@minecraft:stone_bricks": 1,
-						"domum_ornamentum:fancy_light@@minecraft:shroomlight,minecraft:stone_bricks": 1,
-						"domum_ornamentum:shingle_slab@@minecraft:stone_bricks": 1
-					},
-					"upgradeCost": {
-						"minecraft:water": 22,
-						"minecraft:gravel": 7,
-						"minecraft:cobblestone": 1,
-						"minecraft:mossy_cobblestone": 1,
-						"minecraft:andesite": 2,
-						"minecraft:mossy_cobblestone_stairs": 6,
-						"minecraft:stone_bricks": 1,
-						"minecolonies:decorationcontroller": 1,
-						"minecraft:mossy_cobblestone_wall": 2,
-						"minecraft:mossy_cobblestone_slab": 3,
-						"domum_ornamentum:blockypillar@@minecraft:stone_bricks": 1,
-						"domum_ornamentum:fancy_light@@minecraft:shroomlight,minecraft:stone_bricks": 1,
-						"domum_ornamentum:shingle_slab@@minecraft:stone_bricks": 1
-					}
-				}
-			],
 			"render": true,
 			"rooftop": true
 		},
@@ -2829,41 +618,6 @@
 			"h": 6,
 			"category": "infrastructure",
 			"emoji": "🛣️",
-			"levels": [
-				{
-					"level": 1,
-					"materials": {
-						"minecraft:water": 34,
-						"minecraft:mossy_cobblestone": 1,
-						"minecraft:mossy_cobblestone_stairs": 2,
-						"minecraft:gravel": 6,
-						"minecraft:cobblestone": 3,
-						"minecraft:cobblestone_stairs": 2,
-						"minecraft:stone_bricks": 1,
-						"minecraft:mossy_cobblestone_slab": 2,
-						"minecraft:mossy_cobblestone_wall": 1,
-						"domum_ornamentum:blockypillar@@minecraft:stone_bricks": 1,
-						"minecolonies:decorationcontroller": 1,
-						"domum_ornamentum:fancy_light@@minecraft:shroomlight,minecraft:stone_bricks": 1,
-						"domum_ornamentum:shingle_slab@@minecraft:stone_bricks": 1
-					},
-					"upgradeCost": {
-						"minecraft:water": 34,
-						"minecraft:mossy_cobblestone": 1,
-						"minecraft:mossy_cobblestone_stairs": 2,
-						"minecraft:gravel": 6,
-						"minecraft:cobblestone": 3,
-						"minecraft:cobblestone_stairs": 2,
-						"minecraft:stone_bricks": 1,
-						"minecraft:mossy_cobblestone_slab": 2,
-						"minecraft:mossy_cobblestone_wall": 1,
-						"domum_ornamentum:blockypillar@@minecraft:stone_bricks": 1,
-						"minecolonies:decorationcontroller": 1,
-						"domum_ornamentum:fancy_light@@minecraft:shroomlight,minecraft:stone_bricks": 1,
-						"domum_ornamentum:shingle_slab@@minecraft:stone_bricks": 1
-					}
-				}
-			],
 			"render": true,
 			"rooftop": true
 		},
@@ -2874,41 +628,6 @@
 			"h": 3,
 			"category": "infrastructure",
 			"emoji": "🛣️",
-			"levels": [
-				{
-					"level": 1,
-					"materials": {
-						"minecraft:water": 30,
-						"minecraft:mossy_cobblestone": 1,
-						"minecraft:mossy_cobblestone_stairs": 2,
-						"minecraft:cobblestone": 2,
-						"minecraft:cobblestone_stairs": 1,
-						"minecraft:gravel": 6,
-						"minecraft:stone_bricks": 1,
-						"minecraft:mossy_cobblestone_slab": 2,
-						"minecraft:mossy_cobblestone_wall": 2,
-						"domum_ornamentum:blockypillar@@minecraft:stone_bricks": 1,
-						"domum_ornamentum:fancy_light@@minecraft:shroomlight,minecraft:stone_bricks": 1,
-						"minecolonies:decorationcontroller": 1,
-						"domum_ornamentum:shingle_slab@@minecraft:stone_bricks": 1
-					},
-					"upgradeCost": {
-						"minecraft:water": 30,
-						"minecraft:mossy_cobblestone": 1,
-						"minecraft:mossy_cobblestone_stairs": 2,
-						"minecraft:cobblestone": 2,
-						"minecraft:cobblestone_stairs": 1,
-						"minecraft:gravel": 6,
-						"minecraft:stone_bricks": 1,
-						"minecraft:mossy_cobblestone_slab": 2,
-						"minecraft:mossy_cobblestone_wall": 2,
-						"domum_ornamentum:blockypillar@@minecraft:stone_bricks": 1,
-						"domum_ornamentum:fancy_light@@minecraft:shroomlight,minecraft:stone_bricks": 1,
-						"minecolonies:decorationcontroller": 1,
-						"domum_ornamentum:shingle_slab@@minecraft:stone_bricks": 1
-					}
-				}
-			],
 			"render": true,
 			"rooftop": true
 		},
@@ -2919,41 +638,6 @@
 			"h": 6,
 			"category": "infrastructure",
 			"emoji": "🛣️",
-			"levels": [
-				{
-					"level": 1,
-					"materials": {
-						"minecraft:water": 35,
-						"minecraft:mossy_cobblestone_stairs": 5,
-						"minecraft:andesite": 2,
-						"minecraft:gravel": 7,
-						"minecraft:mossy_cobblestone": 1,
-						"minecraft:cobblestone": 1,
-						"minecraft:stone_bricks": 1,
-						"minecraft:mossy_cobblestone_slab": 2,
-						"minecraft:mossy_cobblestone_wall": 2,
-						"domum_ornamentum:blockypillar@@minecraft:stone_bricks": 1,
-						"minecolonies:decorationcontroller": 1,
-						"domum_ornamentum:fancy_light@@minecraft:shroomlight,minecraft:stone_bricks": 1,
-						"domum_ornamentum:shingle_slab@@minecraft:stone_bricks": 1
-					},
-					"upgradeCost": {
-						"minecraft:water": 35,
-						"minecraft:mossy_cobblestone_stairs": 5,
-						"minecraft:andesite": 2,
-						"minecraft:gravel": 7,
-						"minecraft:mossy_cobblestone": 1,
-						"minecraft:cobblestone": 1,
-						"minecraft:stone_bricks": 1,
-						"minecraft:mossy_cobblestone_slab": 2,
-						"minecraft:mossy_cobblestone_wall": 2,
-						"domum_ornamentum:blockypillar@@minecraft:stone_bricks": 1,
-						"minecolonies:decorationcontroller": 1,
-						"domum_ornamentum:fancy_light@@minecraft:shroomlight,minecraft:stone_bricks": 1,
-						"domum_ornamentum:shingle_slab@@minecraft:stone_bricks": 1
-					}
-				}
-			],
 			"render": true,
 			"rooftop": true
 		},
@@ -2964,43 +648,6 @@
 			"h": 6,
 			"category": "infrastructure",
 			"emoji": "🛣️",
-			"levels": [
-				{
-					"level": 1,
-					"materials": {
-						"minecraft:water": 113,
-						"minecraft:gravel": 25,
-						"minecraft:mossy_cobblestone_stairs": 10,
-						"minecraft:mossy_cobblestone": 5,
-						"minecraft:cobblestone": 10,
-						"minecraft:cobblestone_slab": 6,
-						"minecraft:cobblestone_stairs": 5,
-						"minecraft:mossy_cobblestone_wall": 4,
-						"minecraft:mossy_cobblestone_slab": 4,
-						"minecraft:polished_diorite_slab": 10,
-						"domum_ornamentum:blockypillar@@minecraft:stone_bricks": 2,
-						"minecolonies:decorationcontroller": 1,
-						"domum_ornamentum:fancy_light@@minecraft:shroomlight,minecraft:stone_bricks": 2,
-						"domum_ornamentum:shingle_slab@@minecraft:stone_bricks": 2
-					},
-					"upgradeCost": {
-						"minecraft:water": 113,
-						"minecraft:gravel": 25,
-						"minecraft:mossy_cobblestone_stairs": 10,
-						"minecraft:mossy_cobblestone": 5,
-						"minecraft:cobblestone": 10,
-						"minecraft:cobblestone_slab": 6,
-						"minecraft:cobblestone_stairs": 5,
-						"minecraft:mossy_cobblestone_wall": 4,
-						"minecraft:mossy_cobblestone_slab": 4,
-						"minecraft:polished_diorite_slab": 10,
-						"domum_ornamentum:blockypillar@@minecraft:stone_bricks": 2,
-						"minecolonies:decorationcontroller": 1,
-						"domum_ornamentum:fancy_light@@minecraft:shroomlight,minecraft:stone_bricks": 2,
-						"domum_ornamentum:shingle_slab@@minecraft:stone_bricks": 2
-					}
-				}
-			],
 			"render": true,
 			"rooftop": true
 		},
@@ -3011,43 +658,6 @@
 			"h": 6,
 			"category": "infrastructure",
 			"emoji": "🛣️",
-			"levels": [
-				{
-					"level": 1,
-					"materials": {
-						"minecraft:water": 53,
-						"minecraft:mossy_cobblestone": 2,
-						"minecraft:mossy_cobblestone_stairs": 8,
-						"minecraft:cobblestone": 3,
-						"minecraft:cobblestone_stairs": 1,
-						"minecraft:gravel": 7,
-						"minecraft:stone_bricks": 1,
-						"minecraft:mossy_cobblestone_slab": 5,
-						"minecraft:mossy_cobblestone_wall": 4,
-						"minecraft:andesite": 2,
-						"domum_ornamentum:blockypillar@@minecraft:stone_bricks": 1,
-						"minecolonies:decorationcontroller": 1,
-						"domum_ornamentum:fancy_light@@minecraft:shroomlight,minecraft:stone_bricks": 1,
-						"domum_ornamentum:shingle_slab@@minecraft:stone_bricks": 1
-					},
-					"upgradeCost": {
-						"minecraft:water": 53,
-						"minecraft:mossy_cobblestone": 2,
-						"minecraft:mossy_cobblestone_stairs": 8,
-						"minecraft:cobblestone": 3,
-						"minecraft:cobblestone_stairs": 1,
-						"minecraft:gravel": 7,
-						"minecraft:stone_bricks": 1,
-						"minecraft:mossy_cobblestone_slab": 5,
-						"minecraft:mossy_cobblestone_wall": 4,
-						"minecraft:andesite": 2,
-						"domum_ornamentum:blockypillar@@minecraft:stone_bricks": 1,
-						"minecolonies:decorationcontroller": 1,
-						"domum_ornamentum:fancy_light@@minecraft:shroomlight,minecraft:stone_bricks": 1,
-						"domum_ornamentum:shingle_slab@@minecraft:stone_bricks": 1
-					}
-				}
-			],
 			"render": true,
 			"rooftop": true
 		},
@@ -3058,41 +668,6 @@
 			"h": 7,
 			"category": "infrastructure",
 			"emoji": "🛣️",
-			"levels": [
-				{
-					"level": 1,
-					"materials": {
-						"minecraft:water": 32,
-						"minecraft:gravel": 11,
-						"minecraft:mossy_cobblestone": 2,
-						"minecraft:mossy_cobblestone_stairs": 1,
-						"minecraft:cobblestone_stairs": 4,
-						"minecraft:mossy_cobblestone_slab": 1,
-						"minecraft:cobblestone": 3,
-						"minecraft:cobblestone_slab": 1,
-						"domum_ornamentum:blockypillar@@minecraft:stone_bricks": 1,
-						"minecraft:mossy_cobblestone_wall": 3,
-						"minecolonies:decorationcontroller": 1,
-						"domum_ornamentum:fancy_light@@minecraft:shroomlight,minecraft:stone_bricks": 1,
-						"domum_ornamentum:shingle_slab@@minecraft:stone_bricks": 1
-					},
-					"upgradeCost": {
-						"minecraft:water": 32,
-						"minecraft:gravel": 11,
-						"minecraft:mossy_cobblestone": 2,
-						"minecraft:mossy_cobblestone_stairs": 1,
-						"minecraft:cobblestone_stairs": 4,
-						"minecraft:mossy_cobblestone_slab": 1,
-						"minecraft:cobblestone": 3,
-						"minecraft:cobblestone_slab": 1,
-						"domum_ornamentum:blockypillar@@minecraft:stone_bricks": 1,
-						"minecraft:mossy_cobblestone_wall": 3,
-						"minecolonies:decorationcontroller": 1,
-						"domum_ornamentum:fancy_light@@minecraft:shroomlight,minecraft:stone_bricks": 1,
-						"domum_ornamentum:shingle_slab@@minecraft:stone_bricks": 1
-					}
-				}
-			],
 			"render": true,
 			"rooftop": true
 		},
@@ -3103,37 +678,6 @@
 			"h": 6,
 			"category": "infrastructure",
 			"emoji": "🛣️",
-			"levels": [
-				{
-					"level": 1,
-					"materials": {
-						"minecraft:water": 41,
-						"minecraft:cobblestone": 5,
-						"minecraft:gravel": 3,
-						"minecraft:cobblestone_stairs": 2,
-						"minecraft:mossy_cobblestone_stairs": 1,
-						"minecraft:cobblestone_slab": 3,
-						"minecraft:mossy_cobblestone_wall": 1,
-						"domum_ornamentum:blockypillar@@minecraft:stone_bricks": 1,
-						"domum_ornamentum:fancy_light@@minecraft:shroomlight,minecraft:stone_bricks": 1,
-						"minecolonies:decorationcontroller": 1,
-						"domum_ornamentum:shingle_slab@@minecraft:stone_bricks": 1
-					},
-					"upgradeCost": {
-						"minecraft:water": 41,
-						"minecraft:cobblestone": 5,
-						"minecraft:gravel": 3,
-						"minecraft:cobblestone_stairs": 2,
-						"minecraft:mossy_cobblestone_stairs": 1,
-						"minecraft:cobblestone_slab": 3,
-						"minecraft:mossy_cobblestone_wall": 1,
-						"domum_ornamentum:blockypillar@@minecraft:stone_bricks": 1,
-						"domum_ornamentum:fancy_light@@minecraft:shroomlight,minecraft:stone_bricks": 1,
-						"minecolonies:decorationcontroller": 1,
-						"domum_ornamentum:shingle_slab@@minecraft:stone_bricks": 1
-					}
-				}
-			],
 			"render": true,
 			"rooftop": true
 		},
@@ -3144,43 +688,6 @@
 			"h": 10,
 			"category": "infrastructure",
 			"emoji": "🛣️",
-			"levels": [
-				{
-					"level": 1,
-					"materials": {
-						"minecraft:water": 53,
-						"minecraft:mossy_cobblestone": 2,
-						"minecraft:mossy_cobblestone_stairs": 8,
-						"minecraft:gravel": 13,
-						"minecraft:cobblestone": 4,
-						"minecraft:cobblestone_stairs": 2,
-						"minecraft:stone_bricks": 1,
-						"minecraft:andesite": 2,
-						"minecraft:mossy_cobblestone_slab": 5,
-						"minecraft:mossy_cobblestone_wall": 3,
-						"domum_ornamentum:blockypillar@@minecraft:stone_bricks": 1,
-						"minecolonies:decorationcontroller": 1,
-						"domum_ornamentum:fancy_light@@minecraft:shroomlight,minecraft:stone_bricks": 1,
-						"domum_ornamentum:shingle_slab@@minecraft:stone_bricks": 1
-					},
-					"upgradeCost": {
-						"minecraft:water": 53,
-						"minecraft:mossy_cobblestone": 2,
-						"minecraft:mossy_cobblestone_stairs": 8,
-						"minecraft:gravel": 13,
-						"minecraft:cobblestone": 4,
-						"minecraft:cobblestone_stairs": 2,
-						"minecraft:stone_bricks": 1,
-						"minecraft:andesite": 2,
-						"minecraft:mossy_cobblestone_slab": 5,
-						"minecraft:mossy_cobblestone_wall": 3,
-						"domum_ornamentum:blockypillar@@minecraft:stone_bricks": 1,
-						"minecolonies:decorationcontroller": 1,
-						"domum_ornamentum:fancy_light@@minecraft:shroomlight,minecraft:stone_bricks": 1,
-						"domum_ornamentum:shingle_slab@@minecraft:stone_bricks": 1
-					}
-				}
-			],
 			"render": true,
 			"rooftop": true
 		},
@@ -3191,39 +698,6 @@
 			"h": 9,
 			"category": "infrastructure",
 			"emoji": "🛣️",
-			"levels": [
-				{
-					"level": 1,
-					"materials": {
-						"minecraft:water": 70,
-						"minecraft:stone_bricks": 2,
-						"minecraft:gravel": 14,
-						"minecraft:cobblestone": 7,
-						"minecraft:mossy_cobblestone": 5,
-						"minecraft:mossy_cobblestone_wall": 2,
-						"minecraft:cobblestone_slab": 5,
-						"minecraft:mossy_cobblestone_stairs": 5,
-						"domum_ornamentum:blockypillar@@minecraft:stone_bricks": 1,
-						"minecolonies:decorationcontroller": 1,
-						"domum_ornamentum:fancy_light@@minecraft:shroomlight,minecraft:stone_bricks": 1,
-						"domum_ornamentum:shingle_slab@@minecraft:stone_bricks": 1
-					},
-					"upgradeCost": {
-						"minecraft:water": 70,
-						"minecraft:stone_bricks": 2,
-						"minecraft:gravel": 14,
-						"minecraft:cobblestone": 7,
-						"minecraft:mossy_cobblestone": 5,
-						"minecraft:mossy_cobblestone_wall": 2,
-						"minecraft:cobblestone_slab": 5,
-						"minecraft:mossy_cobblestone_stairs": 5,
-						"domum_ornamentum:blockypillar@@minecraft:stone_bricks": 1,
-						"minecolonies:decorationcontroller": 1,
-						"domum_ornamentum:fancy_light@@minecraft:shroomlight,minecraft:stone_bricks": 1,
-						"domum_ornamentum:shingle_slab@@minecraft:stone_bricks": 1
-					}
-				}
-			],
 			"render": true,
 			"rooftop": true
 		},
@@ -3234,35 +708,6 @@
 			"h": 4,
 			"category": "infrastructure",
 			"emoji": "🛣️",
-			"levels": [
-				{
-					"level": 1,
-					"materials": {
-						"minecraft:water": 29,
-						"minecraft:mossy_cobblestone_slab": 4,
-						"minecraft:andesite": 6,
-						"minecraft:cobblestone_slab": 5,
-						"minecraft:mossy_cobblestone_stairs": 8,
-						"domum_ornamentum:blockypillar@@minecraft:stone_bricks": 1,
-						"minecolonies:decorationcontroller": 1,
-						"minecraft:cobblestone_stairs": 3,
-						"domum_ornamentum:fancy_light@@minecraft:shroomlight,minecraft:stone_bricks": 1,
-						"domum_ornamentum:shingle_slab@@minecraft:stone_bricks": 1
-					},
-					"upgradeCost": {
-						"minecraft:water": 29,
-						"minecraft:mossy_cobblestone_slab": 4,
-						"minecraft:andesite": 6,
-						"minecraft:cobblestone_slab": 5,
-						"minecraft:mossy_cobblestone_stairs": 8,
-						"domum_ornamentum:blockypillar@@minecraft:stone_bricks": 1,
-						"minecolonies:decorationcontroller": 1,
-						"minecraft:cobblestone_stairs": 3,
-						"domum_ornamentum:fancy_light@@minecraft:shroomlight,minecraft:stone_bricks": 1,
-						"domum_ornamentum:shingle_slab@@minecraft:stone_bricks": 1
-					}
-				}
-			],
 			"render": true,
 			"rooftop": true
 		},
@@ -3273,37 +718,6 @@
 			"h": 7,
 			"category": "infrastructure",
 			"emoji": "🛣️",
-			"levels": [
-				{
-					"level": 1,
-					"materials": {
-						"minecraft:water": 44,
-						"minecraft:gravel": 15,
-						"domum_ornamentum:blockypillar@@minecraft:stone_bricks": 1,
-						"minecraft:andesite": 10,
-						"minecraft:mossy_cobblestone_stairs": 12,
-						"minecraft:mossy_cobblestone_slab": 8,
-						"domum_ornamentum:fancy_light@@minecraft:shroomlight,minecraft:stone_bricks": 1,
-						"minecraft:cobblestone_stairs": 9,
-						"minecraft:cobblestone_slab": 13,
-						"minecolonies:decorationcontroller": 1,
-						"domum_ornamentum:shingle_slab@@minecraft:stone_bricks": 1
-					},
-					"upgradeCost": {
-						"minecraft:water": 44,
-						"minecraft:gravel": 15,
-						"domum_ornamentum:blockypillar@@minecraft:stone_bricks": 1,
-						"minecraft:andesite": 10,
-						"minecraft:mossy_cobblestone_stairs": 12,
-						"minecraft:mossy_cobblestone_slab": 8,
-						"domum_ornamentum:fancy_light@@minecraft:shroomlight,minecraft:stone_bricks": 1,
-						"minecraft:cobblestone_stairs": 9,
-						"minecraft:cobblestone_slab": 13,
-						"minecolonies:decorationcontroller": 1,
-						"domum_ornamentum:shingle_slab@@minecraft:stone_bricks": 1
-					}
-				}
-			],
 			"render": true,
 			"rooftop": true
 		},
@@ -3314,35 +728,6 @@
 			"h": 4,
 			"category": "infrastructure",
 			"emoji": "🛣️",
-			"levels": [
-				{
-					"level": 1,
-					"materials": {
-						"minecraft:water": 33,
-						"minecraft:mossy_cobblestone_stairs": 15,
-						"minecraft:andesite": 10,
-						"minecraft:mossy_cobblestone_slab": 7,
-						"minecraft:cobblestone_slab": 14,
-						"domum_ornamentum:blockypillar@@minecraft:stone_bricks": 1,
-						"minecraft:cobblestone_stairs": 14,
-						"minecolonies:decorationcontroller": 1,
-						"domum_ornamentum:fancy_light@@minecraft:shroomlight,minecraft:stone_bricks": 1,
-						"domum_ornamentum:shingle_slab@@minecraft:stone_bricks": 1
-					},
-					"upgradeCost": {
-						"minecraft:water": 33,
-						"minecraft:mossy_cobblestone_stairs": 15,
-						"minecraft:andesite": 10,
-						"minecraft:mossy_cobblestone_slab": 7,
-						"minecraft:cobblestone_slab": 14,
-						"domum_ornamentum:blockypillar@@minecraft:stone_bricks": 1,
-						"minecraft:cobblestone_stairs": 14,
-						"minecolonies:decorationcontroller": 1,
-						"domum_ornamentum:fancy_light@@minecraft:shroomlight,minecraft:stone_bricks": 1,
-						"domum_ornamentum:shingle_slab@@minecraft:stone_bricks": 1
-					}
-				}
-			],
 			"render": true,
 			"rooftop": true
 		},
@@ -3353,37 +738,6 @@
 			"h": 8,
 			"category": "infrastructure",
 			"emoji": "🛣️",
-			"levels": [
-				{
-					"level": 1,
-					"materials": {
-						"minecraft:water": 58,
-						"minecraft:gravel": 12,
-						"domum_ornamentum:blockypillar@@minecraft:stone_bricks": 1,
-						"minecraft:mossy_cobblestone_stairs": 16,
-						"minecraft:andesite": 2,
-						"minecraft:mossy_cobblestone_slab": 7,
-						"minecraft:cobblestone_slab": 2,
-						"domum_ornamentum:fancy_light@@minecraft:shroomlight,minecraft:stone_bricks": 1,
-						"minecolonies:decorationcontroller": 2,
-						"minecraft:cobblestone_stairs": 1,
-						"domum_ornamentum:shingle_slab@@minecraft:stone_bricks": 1
-					},
-					"upgradeCost": {
-						"minecraft:water": 58,
-						"minecraft:gravel": 12,
-						"domum_ornamentum:blockypillar@@minecraft:stone_bricks": 1,
-						"minecraft:mossy_cobblestone_stairs": 16,
-						"minecraft:andesite": 2,
-						"minecraft:mossy_cobblestone_slab": 7,
-						"minecraft:cobblestone_slab": 2,
-						"domum_ornamentum:fancy_light@@minecraft:shroomlight,minecraft:stone_bricks": 1,
-						"minecolonies:decorationcontroller": 2,
-						"minecraft:cobblestone_stairs": 1,
-						"domum_ornamentum:shingle_slab@@minecraft:stone_bricks": 1
-					}
-				}
-			],
 			"render": true,
 			"rooftop": true
 		},
@@ -3394,39 +748,6 @@
 			"h": 8,
 			"category": "infrastructure",
 			"emoji": "🛣️",
-			"levels": [
-				{
-					"level": 1,
-					"materials": {
-						"minecraft:water": 136,
-						"minecraft:stone_bricks": 2,
-						"minecraft:andesite": 26,
-						"minecraft:mossy_cobblestone_stairs": 48,
-						"minecraft:polished_diorite_slab": 20,
-						"minecraft:cobblestone_slab": 28,
-						"minecraft:mossy_cobblestone_slab": 19,
-						"domum_ornamentum:blockypillar@@minecraft:stone_bricks": 2,
-						"minecraft:cobblestone_stairs": 19,
-						"domum_ornamentum:fancy_light@@minecraft:shroomlight,minecraft:stone_bricks": 2,
-						"domum_ornamentum:shingle_slab@@minecraft:stone_bricks": 2,
-						"minecolonies:decorationcontroller": 1
-					},
-					"upgradeCost": {
-						"minecraft:water": 136,
-						"minecraft:stone_bricks": 2,
-						"minecraft:andesite": 26,
-						"minecraft:mossy_cobblestone_stairs": 48,
-						"minecraft:polished_diorite_slab": 20,
-						"minecraft:cobblestone_slab": 28,
-						"minecraft:mossy_cobblestone_slab": 19,
-						"domum_ornamentum:blockypillar@@minecraft:stone_bricks": 2,
-						"minecraft:cobblestone_stairs": 19,
-						"domum_ornamentum:fancy_light@@minecraft:shroomlight,minecraft:stone_bricks": 2,
-						"domum_ornamentum:shingle_slab@@minecraft:stone_bricks": 2,
-						"minecolonies:decorationcontroller": 1
-					}
-				}
-			],
 			"render": true,
 			"rooftop": true
 		},
@@ -3437,37 +758,6 @@
 			"h": 8,
 			"category": "infrastructure",
 			"emoji": "🛣️",
-			"levels": [
-				{
-					"level": 1,
-					"materials": {
-						"minecraft:water": 57,
-						"minecraft:stone_bricks": 1,
-						"minecraft:mossy_cobblestone_stairs": 23,
-						"minecraft:andesite": 16,
-						"minecraft:mossy_cobblestone_slab": 11,
-						"minecraft:cobblestone_slab": 19,
-						"domum_ornamentum:blockypillar@@minecraft:stone_bricks": 1,
-						"minecraft:cobblestone_stairs": 17,
-						"domum_ornamentum:fancy_light@@minecraft:shroomlight,minecraft:stone_bricks": 1,
-						"minecolonies:decorationcontroller": 1,
-						"domum_ornamentum:shingle_slab@@minecraft:stone_bricks": 1
-					},
-					"upgradeCost": {
-						"minecraft:water": 57,
-						"minecraft:stone_bricks": 1,
-						"minecraft:mossy_cobblestone_stairs": 23,
-						"minecraft:andesite": 16,
-						"minecraft:mossy_cobblestone_slab": 11,
-						"minecraft:cobblestone_slab": 19,
-						"domum_ornamentum:blockypillar@@minecraft:stone_bricks": 1,
-						"minecraft:cobblestone_stairs": 17,
-						"domum_ornamentum:fancy_light@@minecraft:shroomlight,minecraft:stone_bricks": 1,
-						"minecolonies:decorationcontroller": 1,
-						"domum_ornamentum:shingle_slab@@minecraft:stone_bricks": 1
-					}
-				}
-			],
 			"render": true,
 			"rooftop": true
 		},
@@ -3478,37 +768,6 @@
 			"h": 8,
 			"category": "infrastructure",
 			"emoji": "🛣️",
-			"levels": [
-				{
-					"level": 1,
-					"materials": {
-						"minecraft:water": 46,
-						"minecraft:gravel": 19,
-						"minecraft:mossy_cobblestone_slab": 9,
-						"minecraft:mossy_cobblestone_stairs": 24,
-						"minecraft:andesite": 8,
-						"minecraft:cobblestone_slab": 15,
-						"domum_ornamentum:blockypillar@@minecraft:stone_bricks": 1,
-						"minecraft:cobblestone_stairs": 15,
-						"minecolonies:decorationcontroller": 1,
-						"domum_ornamentum:fancy_light@@minecraft:shroomlight,minecraft:stone_bricks": 1,
-						"domum_ornamentum:shingle_slab@@minecraft:stone_bricks": 1
-					},
-					"upgradeCost": {
-						"minecraft:water": 46,
-						"minecraft:gravel": 19,
-						"minecraft:mossy_cobblestone_slab": 9,
-						"minecraft:mossy_cobblestone_stairs": 24,
-						"minecraft:andesite": 8,
-						"minecraft:cobblestone_slab": 15,
-						"domum_ornamentum:blockypillar@@minecraft:stone_bricks": 1,
-						"minecraft:cobblestone_stairs": 15,
-						"minecolonies:decorationcontroller": 1,
-						"domum_ornamentum:fancy_light@@minecraft:shroomlight,minecraft:stone_bricks": 1,
-						"domum_ornamentum:shingle_slab@@minecraft:stone_bricks": 1
-					}
-				}
-			],
 			"render": true,
 			"rooftop": true
 		},
@@ -3519,39 +778,6 @@
 			"h": 8,
 			"category": "infrastructure",
 			"emoji": "🛣️",
-			"levels": [
-				{
-					"level": 1,
-					"materials": {
-						"minecraft:water": 66,
-						"minecraft:stone_bricks": 2,
-						"minecraft:gravel": 10,
-						"minecraft:mossy_cobblestone_stairs": 16,
-						"minecraft:cobblestone_slab": 13,
-						"minecraft:cobblestone_stairs": 8,
-						"minecraft:andesite": 8,
-						"minecraft:mossy_cobblestone_slab": 6,
-						"domum_ornamentum:blockypillar@@minecraft:stone_bricks": 1,
-						"minecolonies:decorationcontroller": 1,
-						"domum_ornamentum:fancy_light@@minecraft:shroomlight,minecraft:stone_bricks": 1,
-						"domum_ornamentum:shingle_slab@@minecraft:stone_bricks": 1
-					},
-					"upgradeCost": {
-						"minecraft:water": 66,
-						"minecraft:stone_bricks": 2,
-						"minecraft:gravel": 10,
-						"minecraft:mossy_cobblestone_stairs": 16,
-						"minecraft:cobblestone_slab": 13,
-						"minecraft:cobblestone_stairs": 8,
-						"minecraft:andesite": 8,
-						"minecraft:mossy_cobblestone_slab": 6,
-						"domum_ornamentum:blockypillar@@minecraft:stone_bricks": 1,
-						"minecolonies:decorationcontroller": 1,
-						"domum_ornamentum:fancy_light@@minecraft:shroomlight,minecraft:stone_bricks": 1,
-						"domum_ornamentum:shingle_slab@@minecraft:stone_bricks": 1
-					}
-				}
-			],
 			"render": true,
 			"rooftop": true
 		},
@@ -3562,37 +788,6 @@
 			"h": 13,
 			"category": "infrastructure",
 			"emoji": "🛣️",
-			"levels": [
-				{
-					"level": 1,
-					"materials": {
-						"minecraft:water": 75,
-						"minecraft:gravel": 35,
-						"minecraft:andesite": 12,
-						"minecraft:mossy_cobblestone_stairs": 28,
-						"minecraft:mossy_cobblestone_slab": 15,
-						"domum_ornamentum:blockypillar@@minecraft:stone_bricks": 2,
-						"minecraft:cobblestone_slab": 15,
-						"minecraft:cobblestone_stairs": 10,
-						"domum_ornamentum:fancy_light@@minecraft:shroomlight,minecraft:stone_bricks": 2,
-						"minecolonies:decorationcontroller": 2,
-						"domum_ornamentum:shingle_slab@@minecraft:stone_bricks": 2
-					},
-					"upgradeCost": {
-						"minecraft:water": 75,
-						"minecraft:gravel": 35,
-						"minecraft:andesite": 12,
-						"minecraft:mossy_cobblestone_stairs": 28,
-						"minecraft:mossy_cobblestone_slab": 15,
-						"domum_ornamentum:blockypillar@@minecraft:stone_bricks": 2,
-						"minecraft:cobblestone_slab": 15,
-						"minecraft:cobblestone_stairs": 10,
-						"domum_ornamentum:fancy_light@@minecraft:shroomlight,minecraft:stone_bricks": 2,
-						"minecolonies:decorationcontroller": 2,
-						"domum_ornamentum:shingle_slab@@minecraft:stone_bricks": 2
-					}
-				}
-			],
 			"render": true,
 			"rooftop": true
 		},
@@ -3603,39 +798,6 @@
 			"h": 10,
 			"category": "infrastructure",
 			"emoji": "🛣️",
-			"levels": [
-				{
-					"level": 1,
-					"materials": {
-						"minecraft:water": 85,
-						"minecraft:stone_bricks": 2,
-						"minecraft:gravel": 24,
-						"minecraft:cobblestone_slab": 7,
-						"minecraft:andesite": 7,
-						"minecraft:mossy_cobblestone_slab": 13,
-						"minecraft:mossy_cobblestone_stairs": 15,
-						"domum_ornamentum:blockypillar@@minecraft:stone_bricks": 1,
-						"minecraft:cobblestone_stairs": 5,
-						"minecolonies:decorationcontroller": 1,
-						"domum_ornamentum:fancy_light@@minecraft:shroomlight,minecraft:stone_bricks": 1,
-						"domum_ornamentum:shingle_slab@@minecraft:stone_bricks": 1
-					},
-					"upgradeCost": {
-						"minecraft:water": 85,
-						"minecraft:stone_bricks": 2,
-						"minecraft:gravel": 24,
-						"minecraft:cobblestone_slab": 7,
-						"minecraft:andesite": 7,
-						"minecraft:mossy_cobblestone_slab": 13,
-						"minecraft:mossy_cobblestone_stairs": 15,
-						"domum_ornamentum:blockypillar@@minecraft:stone_bricks": 1,
-						"minecraft:cobblestone_stairs": 5,
-						"minecolonies:decorationcontroller": 1,
-						"domum_ornamentum:fancy_light@@minecraft:shroomlight,minecraft:stone_bricks": 1,
-						"domum_ornamentum:shingle_slab@@minecraft:stone_bricks": 1
-					}
-				}
-			],
 			"render": true,
 			"rooftop": true
 		},
@@ -3646,37 +808,6 @@
 			"h": 15,
 			"category": "infrastructure",
 			"emoji": "🛣️",
-			"levels": [
-				{
-					"level": 1,
-					"materials": {
-						"minecraft:water": 58,
-						"minecraft:stone_bricks": 2,
-						"minecraft:mossy_cobblestone_stairs": 24,
-						"minecraft:andesite": 28,
-						"minecraft:cobblestone_stairs": 18,
-						"domum_ornamentum:blockypillar@@minecraft:stone_bricks": 1,
-						"minecolonies:decorationcontroller": 1,
-						"domum_ornamentum:fancy_light@@minecraft:shroomlight,minecraft:stone_bricks": 1,
-						"minecraft:mossy_cobblestone_wall": 5,
-						"minecraft:cobblestone_wall": 2,
-						"domum_ornamentum:shingle_slab@@minecraft:stone_bricks": 1
-					},
-					"upgradeCost": {
-						"minecraft:water": 58,
-						"minecraft:stone_bricks": 2,
-						"minecraft:mossy_cobblestone_stairs": 24,
-						"minecraft:andesite": 28,
-						"minecraft:cobblestone_stairs": 18,
-						"domum_ornamentum:blockypillar@@minecraft:stone_bricks": 1,
-						"minecolonies:decorationcontroller": 1,
-						"domum_ornamentum:fancy_light@@minecraft:shroomlight,minecraft:stone_bricks": 1,
-						"minecraft:mossy_cobblestone_wall": 5,
-						"minecraft:cobblestone_wall": 2,
-						"domum_ornamentum:shingle_slab@@minecraft:stone_bricks": 1
-					}
-				}
-			],
 			"render": true,
 			"rooftop": true
 		},
@@ -3687,37 +818,6 @@
 			"h": 15,
 			"category": "infrastructure",
 			"emoji": "🛣️",
-			"levels": [
-				{
-					"level": 1,
-					"materials": {
-						"minecraft:water": 54,
-						"minecraft:stone_bricks": 2,
-						"minecraft:andesite": 27,
-						"minecraft:cobblestone_stairs": 18,
-						"minecraft:mossy_cobblestone_stairs": 21,
-						"domum_ornamentum:blockypillar@@minecraft:stone_bricks": 1,
-						"minecolonies:decorationcontroller": 1,
-						"minecraft:mossy_cobblestone_wall": 4,
-						"domum_ornamentum:fancy_light@@minecraft:shroomlight,minecraft:stone_bricks": 1,
-						"minecraft:cobblestone_wall": 1,
-						"domum_ornamentum:shingle_slab@@minecraft:stone_bricks": 1
-					},
-					"upgradeCost": {
-						"minecraft:water": 54,
-						"minecraft:stone_bricks": 2,
-						"minecraft:andesite": 27,
-						"minecraft:cobblestone_stairs": 18,
-						"minecraft:mossy_cobblestone_stairs": 21,
-						"domum_ornamentum:blockypillar@@minecraft:stone_bricks": 1,
-						"minecolonies:decorationcontroller": 1,
-						"minecraft:mossy_cobblestone_wall": 4,
-						"domum_ornamentum:fancy_light@@minecraft:shroomlight,minecraft:stone_bricks": 1,
-						"minecraft:cobblestone_wall": 1,
-						"domum_ornamentum:shingle_slab@@minecraft:stone_bricks": 1
-					}
-				}
-			],
 			"render": true,
 			"rooftop": true
 		},
@@ -3728,37 +828,6 @@
 			"h": 15,
 			"category": "infrastructure",
 			"emoji": "🛣️",
-			"levels": [
-				{
-					"level": 1,
-					"materials": {
-						"minecraft:water": 54,
-						"minecraft:stone_bricks": 2,
-						"minecraft:andesite": 27,
-						"minecraft:cobblestone_stairs": 18,
-						"minecraft:mossy_cobblestone_stairs": 21,
-						"domum_ornamentum:blockypillar@@minecraft:stone_bricks": 1,
-						"minecolonies:decorationcontroller": 1,
-						"minecraft:mossy_cobblestone_wall": 4,
-						"domum_ornamentum:fancy_light@@minecraft:shroomlight,minecraft:stone_bricks": 1,
-						"minecraft:cobblestone_wall": 1,
-						"domum_ornamentum:shingle_slab@@minecraft:stone_bricks": 1
-					},
-					"upgradeCost": {
-						"minecraft:water": 54,
-						"minecraft:stone_bricks": 2,
-						"minecraft:andesite": 27,
-						"minecraft:cobblestone_stairs": 18,
-						"minecraft:mossy_cobblestone_stairs": 21,
-						"domum_ornamentum:blockypillar@@minecraft:stone_bricks": 1,
-						"minecolonies:decorationcontroller": 1,
-						"minecraft:mossy_cobblestone_wall": 4,
-						"domum_ornamentum:fancy_light@@minecraft:shroomlight,minecraft:stone_bricks": 1,
-						"minecraft:cobblestone_wall": 1,
-						"domum_ornamentum:shingle_slab@@minecraft:stone_bricks": 1
-					}
-				}
-			],
 			"render": true,
 			"rooftop": true
 		},
@@ -3769,37 +838,6 @@
 			"h": 15,
 			"category": "infrastructure",
 			"emoji": "🛣️",
-			"levels": [
-				{
-					"level": 1,
-					"materials": {
-						"minecraft:water": 58,
-						"minecraft:stone_bricks": 2,
-						"minecraft:mossy_cobblestone_stairs": 24,
-						"minecraft:andesite": 28,
-						"minecraft:cobblestone_stairs": 18,
-						"domum_ornamentum:blockypillar@@minecraft:stone_bricks": 1,
-						"minecolonies:decorationcontroller": 1,
-						"domum_ornamentum:fancy_light@@minecraft:shroomlight,minecraft:stone_bricks": 1,
-						"minecraft:mossy_cobblestone_wall": 5,
-						"minecraft:cobblestone_wall": 2,
-						"domum_ornamentum:shingle_slab@@minecraft:stone_bricks": 1
-					},
-					"upgradeCost": {
-						"minecraft:water": 58,
-						"minecraft:stone_bricks": 2,
-						"minecraft:mossy_cobblestone_stairs": 24,
-						"minecraft:andesite": 28,
-						"minecraft:cobblestone_stairs": 18,
-						"domum_ornamentum:blockypillar@@minecraft:stone_bricks": 1,
-						"minecolonies:decorationcontroller": 1,
-						"domum_ornamentum:fancy_light@@minecraft:shroomlight,minecraft:stone_bricks": 1,
-						"minecraft:mossy_cobblestone_wall": 5,
-						"minecraft:cobblestone_wall": 2,
-						"domum_ornamentum:shingle_slab@@minecraft:stone_bricks": 1
-					}
-				}
-			],
 			"render": true,
 			"rooftop": true
 		},
@@ -3810,43 +848,6 @@
 			"h": 31,
 			"category": "infrastructure",
 			"emoji": "🛣️",
-			"levels": [
-				{
-					"level": 1,
-					"materials": {
-						"minecraft:water": 149,
-						"minecraft:gravel": 29,
-						"minecraft:stone_bricks": 1,
-						"minecraft:andesite": 183,
-						"minecraft:cobblestone_wall": 40,
-						"minecraft:mossy_cobblestone_stairs": 48,
-						"minecraft:cobblestone_stairs": 86,
-						"minecraft:mossy_cobblestone_wall": 30,
-						"domum_ornamentum:blockypillar@@minecraft:stone_bricks": 3,
-						"minecraft:polished_diorite_slab": 10,
-						"minecraft:polished_diorite": 4,
-						"domum_ornamentum:fancy_light@@minecraft:shroomlight,minecraft:stone_bricks": 3,
-						"domum_ornamentum:shingle_slab@@minecraft:stone_bricks": 3,
-						"minecolonies:decorationcontroller": 1
-					},
-					"upgradeCost": {
-						"minecraft:water": 149,
-						"minecraft:gravel": 29,
-						"minecraft:stone_bricks": 1,
-						"minecraft:andesite": 183,
-						"minecraft:cobblestone_wall": 40,
-						"minecraft:mossy_cobblestone_stairs": 48,
-						"minecraft:cobblestone_stairs": 86,
-						"minecraft:mossy_cobblestone_wall": 30,
-						"domum_ornamentum:blockypillar@@minecraft:stone_bricks": 3,
-						"minecraft:polished_diorite_slab": 10,
-						"minecraft:polished_diorite": 4,
-						"domum_ornamentum:fancy_light@@minecraft:shroomlight,minecraft:stone_bricks": 3,
-						"domum_ornamentum:shingle_slab@@minecraft:stone_bricks": 3,
-						"minecolonies:decorationcontroller": 1
-					}
-				}
-			],
 			"render": true,
 			"rooftop": true
 		},
@@ -3857,37 +858,6 @@
 			"h": 9,
 			"category": "infrastructure",
 			"emoji": "🛣️",
-			"levels": [
-				{
-					"level": 1,
-					"materials": {
-						"minecraft:water": 36,
-						"minecraft:gravel": 9,
-						"minecraft:andesite": 59,
-						"minecraft:cobblestone_wall": 13,
-						"minecraft:cobblestone_stairs": 22,
-						"minecraft:mossy_cobblestone_stairs": 11,
-						"minecraft:mossy_cobblestone_wall": 12,
-						"domum_ornamentum:blockypillar@@minecraft:stone_bricks": 1,
-						"domum_ornamentum:fancy_light@@minecraft:shroomlight,minecraft:stone_bricks": 1,
-						"minecolonies:decorationcontroller": 1,
-						"domum_ornamentum:shingle_slab@@minecraft:stone_bricks": 1
-					},
-					"upgradeCost": {
-						"minecraft:water": 36,
-						"minecraft:gravel": 9,
-						"minecraft:andesite": 59,
-						"minecraft:cobblestone_wall": 13,
-						"minecraft:cobblestone_stairs": 22,
-						"minecraft:mossy_cobblestone_stairs": 11,
-						"minecraft:mossy_cobblestone_wall": 12,
-						"domum_ornamentum:blockypillar@@minecraft:stone_bricks": 1,
-						"domum_ornamentum:fancy_light@@minecraft:shroomlight,minecraft:stone_bricks": 1,
-						"minecolonies:decorationcontroller": 1,
-						"domum_ornamentum:shingle_slab@@minecraft:stone_bricks": 1
-					}
-				}
-			],
 			"render": true,
 			"rooftop": true
 		},
@@ -3898,39 +868,6 @@
 			"h": 11,
 			"category": "infrastructure",
 			"emoji": "🛣️",
-			"levels": [
-				{
-					"level": 1,
-					"materials": {
-						"minecraft:water": 103,
-						"minecraft:andesite": 64,
-						"minecraft:gravel": 11,
-						"minecraft:stone_bricks": 1,
-						"minecraft:mossy_cobblestone_stairs": 34,
-						"minecraft:cobblestone_stairs": 67,
-						"minecraft:cobblestone_wall": 25,
-						"domum_ornamentum:blockypillar@@minecraft:stone_bricks": 3,
-						"minecraft:mossy_cobblestone_wall": 15,
-						"domum_ornamentum:fancy_light@@minecraft:shroomlight,minecraft:stone_bricks": 3,
-						"minecolonies:decorationcontroller": 1,
-						"domum_ornamentum:shingle_slab@@minecraft:stone_bricks": 3
-					},
-					"upgradeCost": {
-						"minecraft:water": 103,
-						"minecraft:andesite": 64,
-						"minecraft:gravel": 11,
-						"minecraft:stone_bricks": 1,
-						"minecraft:mossy_cobblestone_stairs": 34,
-						"minecraft:cobblestone_stairs": 67,
-						"minecraft:cobblestone_wall": 25,
-						"domum_ornamentum:blockypillar@@minecraft:stone_bricks": 3,
-						"minecraft:mossy_cobblestone_wall": 15,
-						"domum_ornamentum:fancy_light@@minecraft:shroomlight,minecraft:stone_bricks": 3,
-						"minecolonies:decorationcontroller": 1,
-						"domum_ornamentum:shingle_slab@@minecraft:stone_bricks": 3
-					}
-				}
-			],
 			"render": true,
 			"rooftop": true
 		},
@@ -3941,39 +878,6 @@
 			"h": 10,
 			"category": "infrastructure",
 			"emoji": "🛣️",
-			"levels": [
-				{
-					"level": 1,
-					"materials": {
-						"minecraft:water": 127,
-						"minecraft:gravel": 12,
-						"minecraft:stone_bricks": 1,
-						"minecraft:cobblestone_stairs": 58,
-						"minecraft:andesite": 53,
-						"minecraft:cobblestone_wall": 20,
-						"minecraft:mossy_cobblestone_stairs": 24,
-						"domum_ornamentum:blockypillar@@minecraft:stone_bricks": 3,
-						"minecraft:mossy_cobblestone_wall": 11,
-						"domum_ornamentum:fancy_light@@minecraft:shroomlight,minecraft:stone_bricks": 3,
-						"minecolonies:decorationcontroller": 1,
-						"domum_ornamentum:shingle_slab@@minecraft:stone_bricks": 3
-					},
-					"upgradeCost": {
-						"minecraft:water": 127,
-						"minecraft:gravel": 12,
-						"minecraft:stone_bricks": 1,
-						"minecraft:cobblestone_stairs": 58,
-						"minecraft:andesite": 53,
-						"minecraft:cobblestone_wall": 20,
-						"minecraft:mossy_cobblestone_stairs": 24,
-						"domum_ornamentum:blockypillar@@minecraft:stone_bricks": 3,
-						"minecraft:mossy_cobblestone_wall": 11,
-						"domum_ornamentum:fancy_light@@minecraft:shroomlight,minecraft:stone_bricks": 3,
-						"minecolonies:decorationcontroller": 1,
-						"domum_ornamentum:shingle_slab@@minecraft:stone_bricks": 3
-					}
-				}
-			],
 			"render": true,
 			"rooftop": true
 		},
@@ -3984,39 +888,6 @@
 			"h": 13,
 			"category": "infrastructure",
 			"emoji": "🛣️",
-			"levels": [
-				{
-					"level": 1,
-					"materials": {
-						"minecraft:water": 119,
-						"minecraft:gravel": 10,
-						"minecraft:stone_bricks": 1,
-						"minecraft:cobblestone_stairs": 52,
-						"minecraft:andesite": 112,
-						"minecraft:mossy_cobblestone_stairs": 36,
-						"minecraft:mossy_cobblestone_wall": 17,
-						"domum_ornamentum:blockypillar@@minecraft:stone_bricks": 4,
-						"minecraft:cobblestone_wall": 25,
-						"minecolonies:decorationcontroller": 1,
-						"domum_ornamentum:fancy_light@@minecraft:shroomlight,minecraft:stone_bricks": 4,
-						"domum_ornamentum:shingle_slab@@minecraft:stone_bricks": 4
-					},
-					"upgradeCost": {
-						"minecraft:water": 119,
-						"minecraft:gravel": 10,
-						"minecraft:stone_bricks": 1,
-						"minecraft:cobblestone_stairs": 52,
-						"minecraft:andesite": 112,
-						"minecraft:mossy_cobblestone_stairs": 36,
-						"minecraft:mossy_cobblestone_wall": 17,
-						"domum_ornamentum:blockypillar@@minecraft:stone_bricks": 4,
-						"minecraft:cobblestone_wall": 25,
-						"minecolonies:decorationcontroller": 1,
-						"domum_ornamentum:fancy_light@@minecraft:shroomlight,minecraft:stone_bricks": 4,
-						"domum_ornamentum:shingle_slab@@minecraft:stone_bricks": 4
-					}
-				}
-			],
 			"render": true,
 			"rooftop": true
 		},
@@ -4027,37 +898,6 @@
 			"h": 15,
 			"category": "infrastructure",
 			"emoji": "🛣️",
-			"levels": [
-				{
-					"level": 1,
-					"materials": {
-						"minecraft:water": 81,
-						"minecraft:stone_bricks": 4,
-						"minecraft:mossy_cobblestone_stairs": 47,
-						"minecraft:andesite": 55,
-						"minecraft:cobblestone_stairs": 36,
-						"domum_ornamentum:blockypillar@@minecraft:stone_bricks": 2,
-						"minecolonies:decorationcontroller": 1,
-						"domum_ornamentum:fancy_light@@minecraft:shroomlight,minecraft:stone_bricks": 2,
-						"minecraft:mossy_cobblestone_wall": 9,
-						"minecraft:cobblestone_wall": 3,
-						"domum_ornamentum:shingle_slab@@minecraft:stone_bricks": 2
-					},
-					"upgradeCost": {
-						"minecraft:water": 81,
-						"minecraft:stone_bricks": 4,
-						"minecraft:mossy_cobblestone_stairs": 47,
-						"minecraft:andesite": 55,
-						"minecraft:cobblestone_stairs": 36,
-						"domum_ornamentum:blockypillar@@minecraft:stone_bricks": 2,
-						"minecolonies:decorationcontroller": 1,
-						"domum_ornamentum:fancy_light@@minecraft:shroomlight,minecraft:stone_bricks": 2,
-						"minecraft:mossy_cobblestone_wall": 9,
-						"minecraft:cobblestone_wall": 3,
-						"domum_ornamentum:shingle_slab@@minecraft:stone_bricks": 2
-					}
-				}
-			],
 			"render": true,
 			"rooftop": true
 		},
@@ -4068,41 +908,6 @@
 			"h": 13,
 			"category": "infrastructure",
 			"emoji": "🛣️",
-			"levels": [
-				{
-					"level": 1,
-					"materials": {
-						"minecraft:water": 129,
-						"minecraft:stone_bricks": 2,
-						"minecraft:andesite": 26,
-						"minecraft:mossy_cobblestone_stairs": 30,
-						"minecraft:sand": 4,
-						"minecraft:gravel": 3,
-						"minecraft:cobblestone_stairs": 31,
-						"minecraft:mossy_cobblestone_wall": 7,
-						"domum_ornamentum:blockypillar@@minecraft:stone_bricks": 1,
-						"minecraft:cobblestone_wall": 7,
-						"minecolonies:decorationcontroller": 1,
-						"domum_ornamentum:fancy_light@@minecraft:shroomlight,minecraft:stone_bricks": 1,
-						"domum_ornamentum:shingle_slab@@minecraft:stone_bricks": 1
-					},
-					"upgradeCost": {
-						"minecraft:water": 129,
-						"minecraft:stone_bricks": 2,
-						"minecraft:andesite": 26,
-						"minecraft:mossy_cobblestone_stairs": 30,
-						"minecraft:sand": 4,
-						"minecraft:gravel": 3,
-						"minecraft:cobblestone_stairs": 31,
-						"minecraft:mossy_cobblestone_wall": 7,
-						"domum_ornamentum:blockypillar@@minecraft:stone_bricks": 1,
-						"minecraft:cobblestone_wall": 7,
-						"minecolonies:decorationcontroller": 1,
-						"domum_ornamentum:fancy_light@@minecraft:shroomlight,minecraft:stone_bricks": 1,
-						"domum_ornamentum:shingle_slab@@minecraft:stone_bricks": 1
-					}
-				}
-			],
 			"render": true,
 			"rooftop": true
 		},
@@ -4113,31 +918,6 @@
 			"h": 3,
 			"category": "infrastructure",
 			"emoji": "🛣️",
-			"levels": [
-				{
-					"level": 1,
-					"materials": {
-						"minecraft:water": 20,
-						"minecraft:gravel": 8,
-						"minecraft:sand": 9,
-						"minecraft:stone_bricks": 1,
-						"domum_ornamentum:blockypillar@@minecraft:stone_bricks": 1,
-						"minecolonies:decorationcontroller": 1,
-						"domum_ornamentum:fancy_light@@minecraft:shroomlight,minecraft:stone_bricks": 1,
-						"domum_ornamentum:shingle_slab@@minecraft:stone_bricks": 1
-					},
-					"upgradeCost": {
-						"minecraft:water": 20,
-						"minecraft:gravel": 8,
-						"minecraft:sand": 9,
-						"minecraft:stone_bricks": 1,
-						"domum_ornamentum:blockypillar@@minecraft:stone_bricks": 1,
-						"minecolonies:decorationcontroller": 1,
-						"domum_ornamentum:fancy_light@@minecraft:shroomlight,minecraft:stone_bricks": 1,
-						"domum_ornamentum:shingle_slab@@minecraft:stone_bricks": 1
-					}
-				}
-			],
 			"render": true,
 			"rooftop": true
 		},
@@ -4148,29 +928,6 @@
 			"h": 5,
 			"category": "infrastructure",
 			"emoji": "🛣️",
-			"levels": [
-				{
-					"level": 1,
-					"materials": {
-						"minecraft:water": 31,
-						"minecraft:sand": 5,
-						"minecraft:gravel": 7,
-						"domum_ornamentum:blockypillar@@minecraft:stone_bricks": 1,
-						"minecolonies:decorationcontroller": 1,
-						"domum_ornamentum:fancy_light@@minecraft:shroomlight,minecraft:stone_bricks": 1,
-						"domum_ornamentum:shingle_slab@@minecraft:stone_bricks": 1
-					},
-					"upgradeCost": {
-						"minecraft:water": 31,
-						"minecraft:sand": 5,
-						"minecraft:gravel": 7,
-						"domum_ornamentum:blockypillar@@minecraft:stone_bricks": 1,
-						"minecolonies:decorationcontroller": 1,
-						"domum_ornamentum:fancy_light@@minecraft:shroomlight,minecraft:stone_bricks": 1,
-						"domum_ornamentum:shingle_slab@@minecraft:stone_bricks": 1
-					}
-				}
-			],
 			"render": true,
 			"rooftop": true
 		},
@@ -4181,29 +938,6 @@
 			"h": 3,
 			"category": "infrastructure",
 			"emoji": "🛣️",
-			"levels": [
-				{
-					"level": 1,
-					"materials": {
-						"minecraft:water": 32,
-						"minecraft:sand": 6,
-						"minecraft:gravel": 7,
-						"domum_ornamentum:blockypillar@@minecraft:stone_bricks": 1,
-						"minecolonies:decorationcontroller": 1,
-						"domum_ornamentum:fancy_light@@minecraft:shroomlight,minecraft:stone_bricks": 1,
-						"domum_ornamentum:shingle_slab@@minecraft:stone_bricks": 1
-					},
-					"upgradeCost": {
-						"minecraft:water": 32,
-						"minecraft:sand": 6,
-						"minecraft:gravel": 7,
-						"domum_ornamentum:blockypillar@@minecraft:stone_bricks": 1,
-						"minecolonies:decorationcontroller": 1,
-						"domum_ornamentum:fancy_light@@minecraft:shroomlight,minecraft:stone_bricks": 1,
-						"domum_ornamentum:shingle_slab@@minecraft:stone_bricks": 1
-					}
-				}
-			],
 			"render": true,
 			"rooftop": true
 		},
@@ -4214,29 +948,6 @@
 			"h": 6,
 			"category": "infrastructure",
 			"emoji": "🛣️",
-			"levels": [
-				{
-					"level": 1,
-					"materials": {
-						"minecraft:water": 39,
-						"minecraft:gravel": 6,
-						"minecraft:sand": 9,
-						"domum_ornamentum:blockypillar@@minecraft:stone_bricks": 1,
-						"minecolonies:decorationcontroller": 1,
-						"domum_ornamentum:fancy_light@@minecraft:shroomlight,minecraft:stone_bricks": 1,
-						"domum_ornamentum:shingle_slab@@minecraft:stone_bricks": 1
-					},
-					"upgradeCost": {
-						"minecraft:water": 39,
-						"minecraft:gravel": 6,
-						"minecraft:sand": 9,
-						"domum_ornamentum:blockypillar@@minecraft:stone_bricks": 1,
-						"minecolonies:decorationcontroller": 1,
-						"domum_ornamentum:fancy_light@@minecraft:shroomlight,minecraft:stone_bricks": 1,
-						"domum_ornamentum:shingle_slab@@minecraft:stone_bricks": 1
-					}
-				}
-			],
 			"render": true,
 			"rooftop": true
 		},
@@ -4247,33 +958,6 @@
 			"h": 6,
 			"category": "infrastructure",
 			"emoji": "🛣️",
-			"levels": [
-				{
-					"level": 1,
-					"materials": {
-						"minecraft:water": 99,
-						"minecraft:gravel": 20,
-						"minecraft:sand": 33,
-						"minecraft:stone_bricks": 2,
-						"minecraft:dark_oak_slab": 10,
-						"domum_ornamentum:blockypillar@@minecraft:stone_bricks": 2,
-						"minecolonies:decorationcontroller": 1,
-						"domum_ornamentum:fancy_light@@minecraft:shroomlight,minecraft:stone_bricks": 2,
-						"domum_ornamentum:shingle_slab@@minecraft:stone_bricks": 2
-					},
-					"upgradeCost": {
-						"minecraft:water": 99,
-						"minecraft:gravel": 20,
-						"minecraft:sand": 33,
-						"minecraft:stone_bricks": 2,
-						"minecraft:dark_oak_slab": 10,
-						"domum_ornamentum:blockypillar@@minecraft:stone_bricks": 2,
-						"minecolonies:decorationcontroller": 1,
-						"domum_ornamentum:fancy_light@@minecraft:shroomlight,minecraft:stone_bricks": 2,
-						"domum_ornamentum:shingle_slab@@minecraft:stone_bricks": 2
-					}
-				}
-			],
 			"render": true,
 			"rooftop": true
 		},
@@ -4284,29 +968,6 @@
 			"h": 6,
 			"category": "infrastructure",
 			"emoji": "🛣️",
-			"levels": [
-				{
-					"level": 1,
-					"materials": {
-						"minecraft:water": 53,
-						"minecraft:sand": 15,
-						"minecraft:gravel": 15,
-						"domum_ornamentum:blockypillar@@minecraft:stone_bricks": 1,
-						"minecolonies:decorationcontroller": 1,
-						"domum_ornamentum:fancy_light@@minecraft:shroomlight,minecraft:stone_bricks": 1,
-						"domum_ornamentum:shingle_slab@@minecraft:stone_bricks": 1
-					},
-					"upgradeCost": {
-						"minecraft:water": 53,
-						"minecraft:sand": 15,
-						"minecraft:gravel": 15,
-						"domum_ornamentum:blockypillar@@minecraft:stone_bricks": 1,
-						"minecolonies:decorationcontroller": 1,
-						"domum_ornamentum:fancy_light@@minecraft:shroomlight,minecraft:stone_bricks": 1,
-						"domum_ornamentum:shingle_slab@@minecraft:stone_bricks": 1
-					}
-				}
-			],
 			"render": true,
 			"rooftop": true
 		},
@@ -4317,29 +978,6 @@
 			"h": 6,
 			"category": "infrastructure",
 			"emoji": "🛣️",
-			"levels": [
-				{
-					"level": 1,
-					"materials": {
-						"minecraft:water": 33,
-						"minecraft:gravel": 10,
-						"minecraft:sand": 8,
-						"domum_ornamentum:blockypillar@@minecraft:stone_bricks": 1,
-						"domum_ornamentum:fancy_light@@minecraft:shroomlight,minecraft:stone_bricks": 1,
-						"minecolonies:decorationcontroller": 1,
-						"domum_ornamentum:shingle_slab@@minecraft:stone_bricks": 1
-					},
-					"upgradeCost": {
-						"minecraft:water": 33,
-						"minecraft:gravel": 10,
-						"minecraft:sand": 8,
-						"domum_ornamentum:blockypillar@@minecraft:stone_bricks": 1,
-						"domum_ornamentum:fancy_light@@minecraft:shroomlight,minecraft:stone_bricks": 1,
-						"minecolonies:decorationcontroller": 1,
-						"domum_ornamentum:shingle_slab@@minecraft:stone_bricks": 1
-					}
-				}
-			],
 			"render": true,
 			"rooftop": true
 		},
@@ -4350,31 +988,6 @@
 			"h": 6,
 			"category": "infrastructure",
 			"emoji": "🛣️",
-			"levels": [
-				{
-					"level": 1,
-					"materials": {
-						"minecraft:water": 42,
-						"minecraft:stone_bricks": 2,
-						"minecraft:gravel": 8,
-						"minecraft:sand": 3,
-						"domum_ornamentum:blockypillar@@minecraft:stone_bricks": 1,
-						"minecolonies:decorationcontroller": 1,
-						"domum_ornamentum:fancy_light@@minecraft:shroomlight,minecraft:stone_bricks": 1,
-						"domum_ornamentum:shingle_slab@@minecraft:stone_bricks": 1
-					},
-					"upgradeCost": {
-						"minecraft:water": 42,
-						"minecraft:stone_bricks": 2,
-						"minecraft:gravel": 8,
-						"minecraft:sand": 3,
-						"domum_ornamentum:blockypillar@@minecraft:stone_bricks": 1,
-						"minecolonies:decorationcontroller": 1,
-						"domum_ornamentum:fancy_light@@minecraft:shroomlight,minecraft:stone_bricks": 1,
-						"domum_ornamentum:shingle_slab@@minecraft:stone_bricks": 1
-					}
-				}
-			],
 			"render": true,
 			"rooftop": true
 		},
@@ -4385,29 +998,6 @@
 			"h": 10,
 			"category": "infrastructure",
 			"emoji": "🛣️",
-			"levels": [
-				{
-					"level": 1,
-					"materials": {
-						"minecraft:water": 56,
-						"minecraft:sand": 14,
-						"minecraft:gravel": 13,
-						"domum_ornamentum:blockypillar@@minecraft:stone_bricks": 1,
-						"minecolonies:decorationcontroller": 1,
-						"domum_ornamentum:fancy_light@@minecraft:shroomlight,minecraft:stone_bricks": 1,
-						"domum_ornamentum:shingle_slab@@minecraft:stone_bricks": 1
-					},
-					"upgradeCost": {
-						"minecraft:water": 56,
-						"minecraft:sand": 14,
-						"minecraft:gravel": 13,
-						"domum_ornamentum:blockypillar@@minecraft:stone_bricks": 1,
-						"minecolonies:decorationcontroller": 1,
-						"domum_ornamentum:fancy_light@@minecraft:shroomlight,minecraft:stone_bricks": 1,
-						"domum_ornamentum:shingle_slab@@minecraft:stone_bricks": 1
-					}
-				}
-			],
 			"render": true,
 			"rooftop": true
 		},
@@ -4418,31 +1008,6 @@
 			"h": 8,
 			"category": "infrastructure",
 			"emoji": "🛣️",
-			"levels": [
-				{
-					"level": 1,
-					"materials": {
-						"minecraft:water": 60,
-						"minecraft:stone_bricks": 2,
-						"minecraft:sand": 16,
-						"minecraft:gravel": 8,
-						"minecolonies:decorationcontroller": 1,
-						"domum_ornamentum:blockypillar@@minecraft:stone_bricks": 1,
-						"domum_ornamentum:fancy_light@@minecraft:shroomlight,minecraft:stone_bricks": 1,
-						"domum_ornamentum:shingle_slab@@minecraft:stone_bricks": 1
-					},
-					"upgradeCost": {
-						"minecraft:water": 60,
-						"minecraft:stone_bricks": 2,
-						"minecraft:sand": 16,
-						"minecraft:gravel": 8,
-						"minecolonies:decorationcontroller": 1,
-						"domum_ornamentum:blockypillar@@minecraft:stone_bricks": 1,
-						"domum_ornamentum:fancy_light@@minecraft:shroomlight,minecraft:stone_bricks": 1,
-						"domum_ornamentum:shingle_slab@@minecraft:stone_bricks": 1
-					}
-				}
-			],
 			"render": true,
 			"rooftop": true
 		},
@@ -4453,125 +1018,6 @@
 			"h": 41,
 			"category": "decoration",
 			"emoji": "🌿",
-			"levels": [
-				{
-					"level": 1,
-					"materials": {
-						"minecraft:water": 1027,
-						"minecraft:stone_bricks": 217,
-						"minecraft:podzol": 62,
-						"minecraft:sand": 52,
-						"minecraft:mossy_cobblestone_stairs": 43,
-						"minecraft:andesite": 33,
-						"minecraft:gravel": 71,
-						"minecraft:mossy_cobblestone": 2,
-						"minecraft:cobblestone": 107,
-						"minecraft:grass_block": 87,
-						"minecraft:cobblestone_slab": 14,
-						"minecraft:cobblestone_stairs": 23,
-						"minecraft:bamboo_sapling": 89,
-						"domum_ornamentum:blockypillar@@minecraft:stone_bricks": 9,
-						"minecraft:mossy_cobblestone_slab": 18,
-						"minecraft:mossy_cobblestone_wall": 7,
-						"minecraft:stone_brick_slab": 21,
-						"domum_ornamentum:vanilla_wall_compat": 154,
-						"minecraft:dark_oak_slab": 89,
-						"domum_ornamentum:light_brick@@minecraft:stone_bricks": 232,
-						"domum_ornamentum:center_light@@minecraft:shroomlight,minecraft:stone_bricks": 2,
-						"minecraft:polished_diorite_stairs": 10,
-						"domum_ornamentum:blockypillar@@minecraft:polished_diorite": 14,
-						"domum_ornamentum:fancy_light@@minecraft:shroomlight,minecraft:stone_bricks": 7,
-						"domum_ornamentum:post@@minecraft:oak_wood": 99,
-						"minecraft:oak_wood": 47,
-						"domum_ornamentum:panel@@minecraft:stone_bricks": 14,
-						"minecraft:stone_brick_wall": 26,
-						"minecraft:stripped_dark_oak_log": 70,
-						"domum_ornamentum:shingle_slab@@minecraft:stone_bricks": 7,
-						"minecraft:cobblestone_wall": 1,
-						"domum_ornamentum:horizontal_plain@@minecraft:polished_andesite,minecraft:polished_basalt": 8,
-						"domum_ornamentum:panel@@minecraft:polished_diorite": 20,
-						"minecraft:red_concrete": 76,
-						"domum_ornamentum:vanilla_stairs_compat": 108,
-						"domum_ornamentum:panel@@minecraft:red_concrete": 52,
-						"domum_ornamentum:post@@minecraft:stone_bricks": 2,
-						"minecraft:lantern": 13,
-						"minecolonies:decorationcontroller": 1,
-						"minecraft:oak_leaves": 480,
-						"minecraft:dark_oak_stairs": 62,
-						"domum_ornamentum:shingle_slab@@domum_ornamentum:blue_cobblestone_extra,minecraft:dark_oak_planks": 111,
-						"minecraft:dark_oak_planks": 247,
-						"minecraft:green_glazed_terracotta": 43,
-						"domum_ornamentum:panel@@minecraft:dark_oak_planks": 102,
-						"minecraft:lime_glazed_terracotta": 24,
-						"minecraft:cyan_glazed_terracotta": 8,
-						"domum_ornamentum:shingle_flat_lower@@domum_ornamentum:blue_cobblestone_extra,minecraft:dark_oak_planks": 72,
-						"domum_ornamentum:shingle_flat@@domum_ornamentum:blue_cobblestone_extra,minecraft:dark_oak_planks": 20,
-						"domum_ornamentum:shingle_flat@@domum_ornamentum:green_cobblestone_extra,minecraft:dark_oak_planks": 74,
-						"domum_ornamentum:vanilla_slab_compat": 110,
-						"domum_ornamentum:shingle_flat_lower@@domum_ornamentum:green_cobblestone_extra,minecraft:dark_oak_planks": 24,
-						"domum_ornamentum:panel@@minecraft:mangrove_planks": 8,
-						"domum_ornamentum:center_light@@domum_ornamentum:blue_cobblestone_extra,minecraft:shroomlight": 1,
-						"domum_ornamentum:post@@domum_ornamentum:blue_cobblestone_extra": 2
-					},
-					"upgradeCost": {
-						"minecraft:water": 1027,
-						"minecraft:stone_bricks": 217,
-						"minecraft:podzol": 62,
-						"minecraft:sand": 52,
-						"minecraft:mossy_cobblestone_stairs": 43,
-						"minecraft:andesite": 33,
-						"minecraft:gravel": 71,
-						"minecraft:mossy_cobblestone": 2,
-						"minecraft:cobblestone": 107,
-						"minecraft:grass_block": 87,
-						"minecraft:cobblestone_slab": 14,
-						"minecraft:cobblestone_stairs": 23,
-						"minecraft:bamboo_sapling": 89,
-						"domum_ornamentum:blockypillar@@minecraft:stone_bricks": 9,
-						"minecraft:mossy_cobblestone_slab": 18,
-						"minecraft:mossy_cobblestone_wall": 7,
-						"minecraft:stone_brick_slab": 21,
-						"domum_ornamentum:vanilla_wall_compat": 154,
-						"minecraft:dark_oak_slab": 89,
-						"domum_ornamentum:light_brick@@minecraft:stone_bricks": 232,
-						"domum_ornamentum:center_light@@minecraft:shroomlight,minecraft:stone_bricks": 2,
-						"minecraft:polished_diorite_stairs": 10,
-						"domum_ornamentum:blockypillar@@minecraft:polished_diorite": 14,
-						"domum_ornamentum:fancy_light@@minecraft:shroomlight,minecraft:stone_bricks": 7,
-						"domum_ornamentum:post@@minecraft:oak_wood": 99,
-						"minecraft:oak_wood": 47,
-						"domum_ornamentum:panel@@minecraft:stone_bricks": 14,
-						"minecraft:stone_brick_wall": 26,
-						"minecraft:stripped_dark_oak_log": 70,
-						"domum_ornamentum:shingle_slab@@minecraft:stone_bricks": 7,
-						"minecraft:cobblestone_wall": 1,
-						"domum_ornamentum:horizontal_plain@@minecraft:polished_andesite,minecraft:polished_basalt": 8,
-						"domum_ornamentum:panel@@minecraft:polished_diorite": 20,
-						"minecraft:red_concrete": 76,
-						"domum_ornamentum:vanilla_stairs_compat": 108,
-						"domum_ornamentum:panel@@minecraft:red_concrete": 52,
-						"domum_ornamentum:post@@minecraft:stone_bricks": 2,
-						"minecraft:lantern": 13,
-						"minecolonies:decorationcontroller": 1,
-						"minecraft:oak_leaves": 480,
-						"minecraft:dark_oak_stairs": 62,
-						"domum_ornamentum:shingle_slab@@domum_ornamentum:blue_cobblestone_extra,minecraft:dark_oak_planks": 111,
-						"minecraft:dark_oak_planks": 247,
-						"minecraft:green_glazed_terracotta": 43,
-						"domum_ornamentum:panel@@minecraft:dark_oak_planks": 102,
-						"minecraft:lime_glazed_terracotta": 24,
-						"minecraft:cyan_glazed_terracotta": 8,
-						"domum_ornamentum:shingle_flat_lower@@domum_ornamentum:blue_cobblestone_extra,minecraft:dark_oak_planks": 72,
-						"domum_ornamentum:shingle_flat@@domum_ornamentum:blue_cobblestone_extra,minecraft:dark_oak_planks": 20,
-						"domum_ornamentum:shingle_flat@@domum_ornamentum:green_cobblestone_extra,minecraft:dark_oak_planks": 74,
-						"domum_ornamentum:vanilla_slab_compat": 110,
-						"domum_ornamentum:shingle_flat_lower@@domum_ornamentum:green_cobblestone_extra,minecraft:dark_oak_planks": 24,
-						"domum_ornamentum:panel@@minecraft:mangrove_planks": 8,
-						"domum_ornamentum:center_light@@domum_ornamentum:blue_cobblestone_extra,minecraft:shroomlight": 1,
-						"domum_ornamentum:post@@domum_ornamentum:blue_cobblestone_extra": 2
-					}
-				}
-			],
 			"render": true,
 			"rooftop": true
 		},
@@ -4582,91 +1028,6 @@
 			"h": 28,
 			"category": "decoration",
 			"emoji": "🌿",
-			"levels": [
-				{
-					"level": 1,
-					"materials": {
-						"minecraft:water": 550,
-						"minecraft:stone_bricks": 35,
-						"minecraft:gravel": 67,
-						"minecraft:sand": 29,
-						"minecraft:mossy_cobblestone_stairs": 88,
-						"minecraft:andesite": 123,
-						"minecraft:cobblestone": 27,
-						"minecraft:cobblestone_stairs": 67,
-						"minecraft:mossy_cobblestone_wall": 25,
-						"minecraft:bamboo_sapling": 61,
-						"domum_ornamentum:blockypillar@@minecraft:stone_bricks": 7,
-						"minecraft:polished_diorite_slab": 69,
-						"minecraft:cobblestone_wall": 22,
-						"minecraft:lily_pad": 19,
-						"minecraft:cobblestone_slab": 13,
-						"domum_ornamentum:horizontal_plain@@minecraft:polished_andesite,minecraft:polished_basalt": 6,
-						"domum_ornamentum:center_light@@minecraft:shroomlight,minecraft:stone_bricks": 5,
-						"domum_ornamentum:fancy_light@@minecraft:shroomlight,minecraft:stone_bricks": 1,
-						"minecraft:stone_brick_wall": 5,
-						"minecraft:stripped_dark_oak_log": 12,
-						"minecraft:lantern": 1,
-						"minecolonies:decorationcontroller": 1,
-						"domum_ornamentum:shingle_slab@@minecraft:stone_bricks": 1,
-						"domum_ornamentum:post@@minecraft:stone_bricks": 5,
-						"minecraft:dark_oak_stairs": 24,
-						"minecraft:dark_oak_slab": 20,
-						"domum_ornamentum:panel@@minecraft:dark_oak_planks": 28,
-						"minecraft:dark_oak_planks": 29,
-						"minecraft:green_glazed_terracotta": 8,
-						"minecraft:lime_glazed_terracotta": 4,
-						"domum_ornamentum:vanilla_slab_compat": 24,
-						"domum_ornamentum:shingle_flat_lower@@domum_ornamentum:blue_cobblestone_extra,minecraft:dark_oak_planks": 20,
-						"domum_ornamentum:shingle_flat@@domum_ornamentum:blue_cobblestone_extra,minecraft:dark_oak_planks": 8,
-						"domum_ornamentum:shingle_flat@@domum_ornamentum:green_cobblestone_extra,minecraft:dark_oak_planks": 12,
-						"domum_ornamentum:shingle@@domum_ornamentum:blue_cobblestone_extra,minecraft:dark_oak_planks": 12,
-						"domum_ornamentum:shingle@@domum_ornamentum:green_cobblestone_extra,minecraft:dark_oak_planks": 4,
-						"domum_ornamentum:center_light@@domum_ornamentum:blue_cobblestone_extra,minecraft:shroomlight": 1,
-						"domum_ornamentum:vanilla_wall_compat": 2
-					},
-					"upgradeCost": {
-						"minecraft:water": 550,
-						"minecraft:stone_bricks": 35,
-						"minecraft:gravel": 67,
-						"minecraft:sand": 29,
-						"minecraft:mossy_cobblestone_stairs": 88,
-						"minecraft:andesite": 123,
-						"minecraft:cobblestone": 27,
-						"minecraft:cobblestone_stairs": 67,
-						"minecraft:mossy_cobblestone_wall": 25,
-						"minecraft:bamboo_sapling": 61,
-						"domum_ornamentum:blockypillar@@minecraft:stone_bricks": 7,
-						"minecraft:polished_diorite_slab": 69,
-						"minecraft:cobblestone_wall": 22,
-						"minecraft:lily_pad": 19,
-						"minecraft:cobblestone_slab": 13,
-						"domum_ornamentum:horizontal_plain@@minecraft:polished_andesite,minecraft:polished_basalt": 6,
-						"domum_ornamentum:center_light@@minecraft:shroomlight,minecraft:stone_bricks": 5,
-						"domum_ornamentum:fancy_light@@minecraft:shroomlight,minecraft:stone_bricks": 1,
-						"minecraft:stone_brick_wall": 5,
-						"minecraft:stripped_dark_oak_log": 12,
-						"minecraft:lantern": 1,
-						"minecolonies:decorationcontroller": 1,
-						"domum_ornamentum:shingle_slab@@minecraft:stone_bricks": 1,
-						"domum_ornamentum:post@@minecraft:stone_bricks": 5,
-						"minecraft:dark_oak_stairs": 24,
-						"minecraft:dark_oak_slab": 20,
-						"domum_ornamentum:panel@@minecraft:dark_oak_planks": 28,
-						"minecraft:dark_oak_planks": 29,
-						"minecraft:green_glazed_terracotta": 8,
-						"minecraft:lime_glazed_terracotta": 4,
-						"domum_ornamentum:vanilla_slab_compat": 24,
-						"domum_ornamentum:shingle_flat_lower@@domum_ornamentum:blue_cobblestone_extra,minecraft:dark_oak_planks": 20,
-						"domum_ornamentum:shingle_flat@@domum_ornamentum:blue_cobblestone_extra,minecraft:dark_oak_planks": 8,
-						"domum_ornamentum:shingle_flat@@domum_ornamentum:green_cobblestone_extra,minecraft:dark_oak_planks": 12,
-						"domum_ornamentum:shingle@@domum_ornamentum:blue_cobblestone_extra,minecraft:dark_oak_planks": 12,
-						"domum_ornamentum:shingle@@domum_ornamentum:green_cobblestone_extra,minecraft:dark_oak_planks": 4,
-						"domum_ornamentum:center_light@@domum_ornamentum:blue_cobblestone_extra,minecraft:shroomlight": 1,
-						"domum_ornamentum:vanilla_wall_compat": 2
-					}
-				}
-			],
 			"render": true,
 			"rooftop": true
 		},
@@ -4677,97 +1038,6 @@
 			"h": 42,
 			"category": "decoration",
 			"emoji": "🌿",
-			"levels": [
-				{
-					"level": 1,
-					"materials": {
-						"minecraft:grass_block": 42,
-						"minecraft:cobblestone": 69,
-						"minecraft:stone_bricks": 51,
-						"minecraft:mossy_cobblestone": 63,
-						"minecraft:spruce_wood": 132,
-						"minecraft:cobblestone_stairs": 54,
-						"minecraft:andesite": 4,
-						"domum_ornamentum:blockypillar@@minecraft:stone_bricks": 7,
-						"domum_ornamentum:vanilla_wall_compat": 299,
-						"domum_ornamentum:vanilla_slab_compat": 25,
-						"domum_ornamentum:vanilla_stairs_compat": 14,
-						"minecraft:cobblestone_wall": 17,
-						"domum_ornamentum:panel@@minecraft:stone_bricks": 11,
-						"domum_ornamentum:blockpaperwall@@minecraft:spruce_wood": 69,
-						"minecraft:stone_brick_slab": 15,
-						"minecraft:podzol": 28,
-						"minecraft:mossy_cobblestone_stairs": 49,
-						"minecraft:mossy_cobblestone_wall": 16,
-						"domum_ornamentum:fancy_light@@minecraft:shroomlight,minecraft:stone_bricks": 6,
-						"minecraft:bamboo_sapling": 28,
-						"minecraft:cobblestone_slab": 2,
-						"minecraft:mossy_cobblestone_slab": 7,
-						"domum_ornamentum:shingle_slab@@minecraft:stone_bricks": 6,
-						"minecraft:lantern": 3,
-						"minecraft:spruce_leaves": 1062,
-						"minecraft:smooth_stone": 9,
-						"domum_ornamentum:horizontal_plain@@minecraft:polished_andesite,minecraft:polished_basalt": 4,
-						"minecraft:stripped_dark_oak_log": 12,
-						"minecolonies:decorationcontroller": 1,
-						"minecraft:dark_oak_stairs": 24,
-						"minecraft:dark_oak_slab": 20,
-						"domum_ornamentum:panel@@minecraft:dark_oak_planks": 28,
-						"minecraft:dark_oak_planks": 29,
-						"minecraft:green_glazed_terracotta": 8,
-						"minecraft:lime_glazed_terracotta": 4,
-						"domum_ornamentum:shingle_flat_lower@@domum_ornamentum:blue_cobblestone_extra,minecraft:dark_oak_planks": 20,
-						"domum_ornamentum:shingle_flat@@domum_ornamentum:blue_cobblestone_extra,minecraft:dark_oak_planks": 8,
-						"domum_ornamentum:shingle_flat@@domum_ornamentum:green_cobblestone_extra,minecraft:dark_oak_planks": 12,
-						"domum_ornamentum:shingle@@domum_ornamentum:blue_cobblestone_extra,minecraft:dark_oak_planks": 12,
-						"domum_ornamentum:shingle@@domum_ornamentum:green_cobblestone_extra,minecraft:dark_oak_planks": 4,
-						"domum_ornamentum:center_light@@domum_ornamentum:blue_cobblestone_extra,minecraft:shroomlight": 1
-					},
-					"upgradeCost": {
-						"minecraft:grass_block": 42,
-						"minecraft:cobblestone": 69,
-						"minecraft:stone_bricks": 51,
-						"minecraft:mossy_cobblestone": 63,
-						"minecraft:spruce_wood": 132,
-						"minecraft:cobblestone_stairs": 54,
-						"minecraft:andesite": 4,
-						"domum_ornamentum:blockypillar@@minecraft:stone_bricks": 7,
-						"domum_ornamentum:vanilla_wall_compat": 299,
-						"domum_ornamentum:vanilla_slab_compat": 25,
-						"domum_ornamentum:vanilla_stairs_compat": 14,
-						"minecraft:cobblestone_wall": 17,
-						"domum_ornamentum:panel@@minecraft:stone_bricks": 11,
-						"domum_ornamentum:blockpaperwall@@minecraft:spruce_wood": 69,
-						"minecraft:stone_brick_slab": 15,
-						"minecraft:podzol": 28,
-						"minecraft:mossy_cobblestone_stairs": 49,
-						"minecraft:mossy_cobblestone_wall": 16,
-						"domum_ornamentum:fancy_light@@minecraft:shroomlight,minecraft:stone_bricks": 6,
-						"minecraft:bamboo_sapling": 28,
-						"minecraft:cobblestone_slab": 2,
-						"minecraft:mossy_cobblestone_slab": 7,
-						"domum_ornamentum:shingle_slab@@minecraft:stone_bricks": 6,
-						"minecraft:lantern": 3,
-						"minecraft:spruce_leaves": 1062,
-						"minecraft:smooth_stone": 9,
-						"domum_ornamentum:horizontal_plain@@minecraft:polished_andesite,minecraft:polished_basalt": 4,
-						"minecraft:stripped_dark_oak_log": 12,
-						"minecolonies:decorationcontroller": 1,
-						"minecraft:dark_oak_stairs": 24,
-						"minecraft:dark_oak_slab": 20,
-						"domum_ornamentum:panel@@minecraft:dark_oak_planks": 28,
-						"minecraft:dark_oak_planks": 29,
-						"minecraft:green_glazed_terracotta": 8,
-						"minecraft:lime_glazed_terracotta": 4,
-						"domum_ornamentum:shingle_flat_lower@@domum_ornamentum:blue_cobblestone_extra,minecraft:dark_oak_planks": 20,
-						"domum_ornamentum:shingle_flat@@domum_ornamentum:blue_cobblestone_extra,minecraft:dark_oak_planks": 8,
-						"domum_ornamentum:shingle_flat@@domum_ornamentum:green_cobblestone_extra,minecraft:dark_oak_planks": 12,
-						"domum_ornamentum:shingle@@domum_ornamentum:blue_cobblestone_extra,minecraft:dark_oak_planks": 12,
-						"domum_ornamentum:shingle@@domum_ornamentum:green_cobblestone_extra,minecraft:dark_oak_planks": 4,
-						"domum_ornamentum:center_light@@domum_ornamentum:blue_cobblestone_extra,minecraft:shroomlight": 1
-					}
-				}
-			],
 			"render": true,
 			"rooftop": true
 		},
@@ -4778,105 +1048,6 @@
 			"h": 45,
 			"category": "decoration",
 			"emoji": "🌿",
-			"levels": [
-				{
-					"level": 1,
-					"materials": {
-						"minecraft:water": 115,
-						"minecraft:stone_bricks": 169,
-						"minecraft:andesite": 111,
-						"minecraft:mossy_cobblestone_stairs": 63,
-						"minecraft:sand": 4,
-						"minecraft:gravel": 3,
-						"minecraft:cobblestone_stairs": 65,
-						"minecraft:cobblestone": 61,
-						"minecraft:grass_block": 68,
-						"minecraft:stone_brick_stairs": 6,
-						"minecraft:mossy_cobblestone_wall": 21,
-						"domum_ornamentum:vanilla_stairs_compat": 165,
-						"domum_ornamentum:blockypillar@@minecraft:stone_bricks": 10,
-						"minecraft:mangrove_wood": 141,
-						"domum_ornamentum:vanilla_wall_compat": 351,
-						"minecraft:cobblestone_wall": 31,
-						"domum_ornamentum:light_brick@@minecraft:stone_bricks": 294,
-						"minecraft:stone_brick_slab": 3,
-						"domum_ornamentum:fancy_light@@minecraft:shroomlight,minecraft:stone_bricks": 10,
-						"domum_ornamentum:vanilla_slab_compat": 311,
-						"minecolonies:decorationcontroller": 3,
-						"minecraft:stone_brick_wall": 6,
-						"domum_ornamentum:blockypillar@@minecraft:polished_diorite": 17,
-						"domum_ornamentum:horizontal_plain@@minecraft:polished_andesite,minecraft:polished_basalt": 6,
-						"minecraft:polished_diorite_stairs": 8,
-						"domum_ornamentum:panel@@minecraft:polished_diorite": 24,
-						"domum_ornamentum:shingle_slab@@minecraft:stone_bricks": 10,
-						"minecraft:red_concrete": 294,
-						"minecraft:lantern": 7,
-						"minecraft:stripped_dark_oak_log": 24,
-						"domum_ornamentum:blockpaperwall@@minecraft:mangrove_wood": 257,
-						"domum_ornamentum:post@@minecraft:mangrove_wood": 122,
-						"minecraft:cherry_leaves": 1390,
-						"domum_ornamentum:shingle_slab@@domum_ornamentum:blue_cobblestone_extra,minecraft:dark_oak_planks": 147,
-						"minecraft:dark_oak_stairs": 36,
-						"minecraft:dark_oak_slab": 44,
-						"minecraft:lime_glazed_terracotta": 16,
-						"minecraft:green_glazed_terracotta": 10,
-						"minecraft:cyan_glazed_terracotta": 8,
-						"domum_ornamentum:panel@@minecraft:dark_oak_planks": 46,
-						"minecraft:dark_oak_planks": 95,
-						"domum_ornamentum:shingle_flat_lower@@domum_ornamentum:blue_cobblestone_extra,minecraft:dark_oak_planks": 34,
-						"domum_ornamentum:shingle_flat@@domum_ornamentum:green_cobblestone_extra,minecraft:dark_oak_planks": 52,
-						"domum_ornamentum:shingle_flat_lower@@domum_ornamentum:green_cobblestone_extra,minecraft:dark_oak_planks": 20,
-						"domum_ornamentum:center_light@@domum_ornamentum:blue_cobblestone_extra,minecraft:shroomlight": 1
-					},
-					"upgradeCost": {
-						"minecraft:water": 115,
-						"minecraft:stone_bricks": 169,
-						"minecraft:andesite": 111,
-						"minecraft:mossy_cobblestone_stairs": 63,
-						"minecraft:sand": 4,
-						"minecraft:gravel": 3,
-						"minecraft:cobblestone_stairs": 65,
-						"minecraft:cobblestone": 61,
-						"minecraft:grass_block": 68,
-						"minecraft:stone_brick_stairs": 6,
-						"minecraft:mossy_cobblestone_wall": 21,
-						"domum_ornamentum:vanilla_stairs_compat": 165,
-						"domum_ornamentum:blockypillar@@minecraft:stone_bricks": 10,
-						"minecraft:mangrove_wood": 141,
-						"domum_ornamentum:vanilla_wall_compat": 351,
-						"minecraft:cobblestone_wall": 31,
-						"domum_ornamentum:light_brick@@minecraft:stone_bricks": 294,
-						"minecraft:stone_brick_slab": 3,
-						"domum_ornamentum:fancy_light@@minecraft:shroomlight,minecraft:stone_bricks": 10,
-						"domum_ornamentum:vanilla_slab_compat": 311,
-						"minecolonies:decorationcontroller": 3,
-						"minecraft:stone_brick_wall": 6,
-						"domum_ornamentum:blockypillar@@minecraft:polished_diorite": 17,
-						"domum_ornamentum:horizontal_plain@@minecraft:polished_andesite,minecraft:polished_basalt": 6,
-						"minecraft:polished_diorite_stairs": 8,
-						"domum_ornamentum:panel@@minecraft:polished_diorite": 24,
-						"domum_ornamentum:shingle_slab@@minecraft:stone_bricks": 10,
-						"minecraft:red_concrete": 294,
-						"minecraft:lantern": 7,
-						"minecraft:stripped_dark_oak_log": 24,
-						"domum_ornamentum:blockpaperwall@@minecraft:mangrove_wood": 257,
-						"domum_ornamentum:post@@minecraft:mangrove_wood": 122,
-						"minecraft:cherry_leaves": 1390,
-						"domum_ornamentum:shingle_slab@@domum_ornamentum:blue_cobblestone_extra,minecraft:dark_oak_planks": 147,
-						"minecraft:dark_oak_stairs": 36,
-						"minecraft:dark_oak_slab": 44,
-						"minecraft:lime_glazed_terracotta": 16,
-						"minecraft:green_glazed_terracotta": 10,
-						"minecraft:cyan_glazed_terracotta": 8,
-						"domum_ornamentum:panel@@minecraft:dark_oak_planks": 46,
-						"minecraft:dark_oak_planks": 95,
-						"domum_ornamentum:shingle_flat_lower@@domum_ornamentum:blue_cobblestone_extra,minecraft:dark_oak_planks": 34,
-						"domum_ornamentum:shingle_flat@@domum_ornamentum:green_cobblestone_extra,minecraft:dark_oak_planks": 52,
-						"domum_ornamentum:shingle_flat_lower@@domum_ornamentum:green_cobblestone_extra,minecraft:dark_oak_planks": 20,
-						"domum_ornamentum:center_light@@domum_ornamentum:blue_cobblestone_extra,minecraft:shroomlight": 1
-					}
-				}
-			],
 			"render": true,
 			"rooftop": true
 		},
@@ -4887,49 +1058,6 @@
 			"h": 42,
 			"category": "decoration",
 			"emoji": "🌿",
-			"levels": [
-				{
-					"level": 1,
-					"materials": {
-						"minecraft:cobblestone": 84,
-						"minecraft:chiseled_stone_bricks": 84,
-						"minecraft:stone_bricks": 126,
-						"domum_ornamentum:light_brick@@minecraft:stone_bricks": 168,
-						"minecraft:spruce_wood": 72,
-						"minecraft:mossy_cobblestone_wall": 12,
-						"minecraft:andesite_wall": 10,
-						"minecraft:andesite_stairs": 40,
-						"domum_ornamentum:blockpaperwall@@minecraft:spruce_wood": 36,
-						"minecraft:lantern": 12,
-						"domum_ornamentum:panel@@minecraft:andesite": 30,
-						"minecraft:andesite_slab": 20,
-						"minecraft:andesite": 20,
-						"minecraft:red_concrete": 168,
-						"domum_ornamentum:vanilla_wall_compat": 168,
-						"minecraft:spruce_leaves": 1368,
-						"domum_ornamentum:shingle_slab@@domum_ornamentum:blue_cobblestone_extra,minecraft:dark_oak_planks": 84
-					},
-					"upgradeCost": {
-						"minecraft:cobblestone": 84,
-						"minecraft:chiseled_stone_bricks": 84,
-						"minecraft:stone_bricks": 126,
-						"domum_ornamentum:light_brick@@minecraft:stone_bricks": 168,
-						"minecraft:spruce_wood": 72,
-						"minecraft:mossy_cobblestone_wall": 12,
-						"minecraft:andesite_wall": 10,
-						"minecraft:andesite_stairs": 40,
-						"domum_ornamentum:blockpaperwall@@minecraft:spruce_wood": 36,
-						"minecraft:lantern": 12,
-						"domum_ornamentum:panel@@minecraft:andesite": 30,
-						"minecraft:andesite_slab": 20,
-						"minecraft:andesite": 20,
-						"minecraft:red_concrete": 168,
-						"domum_ornamentum:vanilla_wall_compat": 168,
-						"minecraft:spruce_leaves": 1368,
-						"domum_ornamentum:shingle_slab@@domum_ornamentum:blue_cobblestone_extra,minecraft:dark_oak_planks": 84
-					}
-				}
-			],
 			"render": true,
 			"rooftop": true
 		},
@@ -4940,129 +1068,6 @@
 			"h": 38,
 			"category": "decoration",
 			"emoji": "🌿",
-			"levels": [
-				{
-					"level": 1,
-					"materials": {
-						"minecraft:water": 363,
-						"minecraft:stone_bricks": 291,
-						"minecraft:gravel": 161,
-						"domum_ornamentum:horizontal_plain@@minecraft:polished_andesite,minecraft:polished_basalt": 24,
-						"domum_ornamentum:light_brick@@minecraft:stone_bricks": 259,
-						"minecraft:grass_block": 121,
-						"domum_ornamentum:blockypillar@@minecraft:stone_bricks": 11,
-						"minecraft:polished_diorite": 70,
-						"minecraft:polished_andesite": 12,
-						"minecraft:mossy_cobblestone_stairs": 65,
-						"minecraft:andesite": 155,
-						"minecraft:peony": 16,
-						"minecraft:cobblestone_wall": 44,
-						"minecraft:lilac": 16,
-						"minecraft:cobblestone_stairs": 66,
-						"domum_ornamentum:fancy_light@@minecraft:shroomlight,minecraft:stone_bricks": 10,
-						"minecraft:mossy_cobblestone_wall": 54,
-						"minecraft:blue_orchid": 1,
-						"minecraft:stone_brick_slab": 25,
-						"minecraft:smooth_stone": 55,
-						"domum_ornamentum:panel@@minecraft:diorite": 60,
-						"minecraft:polished_diorite_slab": 15,
-						"domum_ornamentum:vanilla_wall_compat": 35,
-						"minecraft:dark_oak_wood": 17,
-						"minecraft:podzol": 21,
-						"domum_ornamentum:shingle_slab@@minecraft:stone_bricks": 10,
-						"minecraft:stripped_dark_oak_log": 80,
-						"minecraft:mangrove_stairs": 5,
-						"minecraft:stone_brick_wall": 8,
-						"domum_ornamentum:panel@@minecraft:mangrove_planks": 74,
-						"minecraft:red_concrete": 237,
-						"domum_ornamentum:vanilla_stairs_compat": 24,
-						"domum_ornamentum:panel@@minecraft:red_concrete": 12,
-						"minecraft:lantern": 9,
-						"minecolonies:decorationcontroller": 1,
-						"minecraft:dark_oak_leaves": 136,
-						"domum_ornamentum:shingle_slab@@domum_ornamentum:blue_cobblestone_extra,minecraft:dark_oak_planks": 124,
-						"minecraft:dark_oak_stairs": 48,
-						"minecraft:dark_oak_slab": 102,
-						"domum_ornamentum:panel@@minecraft:prismarine": 8,
-						"domum_ornamentum:panel@@minecraft:dark_oak_planks": 88,
-						"minecraft:dark_oak_planks": 264,
-						"minecraft:green_glazed_terracotta": 76,
-						"minecraft:lime_glazed_terracotta": 8,
-						"minecraft:mangrove_fence": 18,
-						"domum_ornamentum:fancy_light@@minecraft:mangrove_planks,minecraft:shroomlight": 2,
-						"domum_ornamentum:vanilla_slab_compat": 75,
-						"domum_ornamentum:shingle_flat_lower@@domum_ornamentum:blue_cobblestone_extra,minecraft:dark_oak_planks": 84,
-						"domum_ornamentum:shingle_flat@@domum_ornamentum:blue_cobblestone_extra,minecraft:dark_oak_planks": 28,
-						"domum_ornamentum:shingle_flat@@domum_ornamentum:green_cobblestone_extra,minecraft:dark_oak_planks": 90,
-						"domum_ornamentum:panel@@minecraft:end_stone": 2,
-						"domum_ornamentum:shingle@@domum_ornamentum:blue_cobblestone_extra,minecraft:dark_oak_planks": 20,
-						"domum_ornamentum:shingle@@domum_ornamentum:green_cobblestone_extra,minecraft:dark_oak_planks": 24,
-						"minecraft:dark_oak_fence": 14,
-						"minecraft:torch": 8,
-						"domum_ornamentum:shingle_flat_lower@@domum_ornamentum:green_cobblestone_extra,minecraft:dark_oak_planks": 42,
-						"domum_ornamentum:panel@@minecraft:stripped_mangrove_wood": 6
-					},
-					"upgradeCost": {
-						"minecraft:water": 363,
-						"minecraft:stone_bricks": 291,
-						"minecraft:gravel": 161,
-						"domum_ornamentum:horizontal_plain@@minecraft:polished_andesite,minecraft:polished_basalt": 24,
-						"domum_ornamentum:light_brick@@minecraft:stone_bricks": 259,
-						"minecraft:grass_block": 121,
-						"domum_ornamentum:blockypillar@@minecraft:stone_bricks": 11,
-						"minecraft:polished_diorite": 70,
-						"minecraft:polished_andesite": 12,
-						"minecraft:mossy_cobblestone_stairs": 65,
-						"minecraft:andesite": 155,
-						"minecraft:peony": 16,
-						"minecraft:cobblestone_wall": 44,
-						"minecraft:lilac": 16,
-						"minecraft:cobblestone_stairs": 66,
-						"domum_ornamentum:fancy_light@@minecraft:shroomlight,minecraft:stone_bricks": 10,
-						"minecraft:mossy_cobblestone_wall": 54,
-						"minecraft:blue_orchid": 1,
-						"minecraft:stone_brick_slab": 25,
-						"minecraft:smooth_stone": 55,
-						"domum_ornamentum:panel@@minecraft:diorite": 60,
-						"minecraft:polished_diorite_slab": 15,
-						"domum_ornamentum:vanilla_wall_compat": 35,
-						"minecraft:dark_oak_wood": 17,
-						"minecraft:podzol": 21,
-						"domum_ornamentum:shingle_slab@@minecraft:stone_bricks": 10,
-						"minecraft:stripped_dark_oak_log": 80,
-						"minecraft:mangrove_stairs": 5,
-						"minecraft:stone_brick_wall": 8,
-						"domum_ornamentum:panel@@minecraft:mangrove_planks": 74,
-						"minecraft:red_concrete": 237,
-						"domum_ornamentum:vanilla_stairs_compat": 24,
-						"domum_ornamentum:panel@@minecraft:red_concrete": 12,
-						"minecraft:lantern": 9,
-						"minecolonies:decorationcontroller": 1,
-						"minecraft:dark_oak_leaves": 136,
-						"domum_ornamentum:shingle_slab@@domum_ornamentum:blue_cobblestone_extra,minecraft:dark_oak_planks": 124,
-						"minecraft:dark_oak_stairs": 48,
-						"minecraft:dark_oak_slab": 102,
-						"domum_ornamentum:panel@@minecraft:prismarine": 8,
-						"domum_ornamentum:panel@@minecraft:dark_oak_planks": 88,
-						"minecraft:dark_oak_planks": 264,
-						"minecraft:green_glazed_terracotta": 76,
-						"minecraft:lime_glazed_terracotta": 8,
-						"minecraft:mangrove_fence": 18,
-						"domum_ornamentum:fancy_light@@minecraft:mangrove_planks,minecraft:shroomlight": 2,
-						"domum_ornamentum:vanilla_slab_compat": 75,
-						"domum_ornamentum:shingle_flat_lower@@domum_ornamentum:blue_cobblestone_extra,minecraft:dark_oak_planks": 84,
-						"domum_ornamentum:shingle_flat@@domum_ornamentum:blue_cobblestone_extra,minecraft:dark_oak_planks": 28,
-						"domum_ornamentum:shingle_flat@@domum_ornamentum:green_cobblestone_extra,minecraft:dark_oak_planks": 90,
-						"domum_ornamentum:panel@@minecraft:end_stone": 2,
-						"domum_ornamentum:shingle@@domum_ornamentum:blue_cobblestone_extra,minecraft:dark_oak_planks": 20,
-						"domum_ornamentum:shingle@@domum_ornamentum:green_cobblestone_extra,minecraft:dark_oak_planks": 24,
-						"minecraft:dark_oak_fence": 14,
-						"minecraft:torch": 8,
-						"domum_ornamentum:shingle_flat_lower@@domum_ornamentum:green_cobblestone_extra,minecraft:dark_oak_planks": 42,
-						"domum_ornamentum:panel@@minecraft:stripped_mangrove_wood": 6
-					}
-				}
-			],
 			"render": true,
 			"rooftop": true
 		}

@@ -1,1 +1,1 @@
-{"size_x":7,"size_z":1,"palette":[null,{"name":"domum_ornamentum:vanilla_fence_compat","icon":"images/materials/minecraft_block_stripped_oak_log.png","shape":null,"facingDarken":null,"fenceConnections":null,"wallConnections":null,"topper":null,"y":4}],"rows":[[1,1,1,1,1,1,1]]}
+{"v":2,"size_x":7,"size_z":1,"palette":[null,{"name":"domum_ornamentum:vanilla_fence_compat","icon":"minecraft_block_stripped_oak_log","y":4}],"rows":[[1,1,1,1,1,1,1]]}

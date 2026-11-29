@@ -1,1 +1,1 @@
-{"size_x":4,"size_z":1,"palette":[null,{"name":"minecraft:rail","icon":"images/materials/minecraft_block_rail.png","shape":null,"facingDarken":null,"fenceConnections":null,"wallConnections":null,"topper":null,"y":1}],"rows":[[1,1,1,1]]}
+{"v":2,"size_x":4,"size_z":1,"palette":[null,{"name":"minecraft:rail","icon":"minecraft_block_rail","y":1}],"rows":[[1,1,1,1]]}

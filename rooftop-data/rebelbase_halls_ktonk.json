@@ -1,1 +1,1 @@
-{"size_x":1,"size_z":3,"palette":[null,{"name":"minecolonies:gate_iron","icon":"images/materials/minecraft_item_cauldron.png","shape":null,"facingDarken":null,"fenceConnections":null,"wallConnections":null,"topper":null,"y":2}],"rows":[[1],[1],[1]]}
+{"v":2,"size_x":1,"size_z":3,"palette":[null,{"name":"minecolonies:gate_iron","icon":"minecraft_item_cauldron","y":2}],"rows":[[1],[1],[1]]}

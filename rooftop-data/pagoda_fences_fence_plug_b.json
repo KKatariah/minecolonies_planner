@@ -1,1 +1,1 @@
-{"size_x":1,"size_z":1,"palette":[null,{"name":"minecraft:spruce_slab","icon":"images/materials/minecraft_block_spruce_planks.png","shape":null,"facingDarken":null,"fenceConnections":null,"wallConnections":null,"topper":null,"y":4}],"rows":[[1]]}
+{"v":2,"size_x":1,"size_z":1,"palette":[null,{"name":"minecraft:spruce_slab","icon":"minecraft_block_spruce_planks","y":4}],"rows":[[1]]}

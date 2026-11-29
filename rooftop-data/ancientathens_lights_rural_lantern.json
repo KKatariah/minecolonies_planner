@@ -1,1 +1,1 @@
-{"size_x":1,"size_z":1,"palette":[null,{"name":"minecraft:lantern","icon":"images/materials/minecraft_item_lantern.png","shape":"lantern","facingDarken":null,"fenceConnections":null,"wallConnections":null,"topper":null,"y":3,"underlayIcon":"images/materials/minecraft_block_stripped_spruce_log.png","underlayY":2}],"rows":[[1]]}
+{"v":2,"size_x":1,"size_z":1,"palette":[null,{"name":"minecraft:lantern","icon":"minecraft_item_lantern","shape":"lantern","y":3,"underlayIcon":"minecraft_block_stripped_spruce_log","underlayY":2}],"rows":[[1]]}

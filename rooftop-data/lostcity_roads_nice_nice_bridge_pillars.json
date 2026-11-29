@@ -1,1 +1,1 @@
-{"size_x":1,"size_z":4,"palette":[null,{"name":"domum_ornamentum:horizontal_plain","icon":"images/materials/minecraft_block_brown_terracotta.png","shape":null,"facingDarken":null,"fenceConnections":null,"wallConnections":null,"topper":null,"y":3}],"rows":[[1],[0],[0],[1]]}
+{"v":2,"size_x":1,"size_z":4,"palette":[null,{"name":"domum_ornamentum:horizontal_plain","icon":"minecraft_block_brown_terracotta","y":3}],"rows":[[1],[0],[0],[1]]}

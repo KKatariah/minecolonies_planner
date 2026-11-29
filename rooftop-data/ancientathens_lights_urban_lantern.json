@@ -1,1 +1,1 @@
-{"size_x":1,"size_z":1,"palette":[null,{"name":"minecraft:lantern","icon":"images/materials/minecraft_item_lantern.png","shape":"lantern","facingDarken":null,"fenceConnections":null,"wallConnections":null,"topper":null,"y":4,"underlayIcon":"images/materials/domum_ornamentum_block_beige_stone_bricks.png","underlayY":3}],"rows":[[1]]}
+{"v":2,"size_x":1,"size_z":1,"palette":[null,{"name":"minecraft:lantern","icon":"minecraft_item_lantern","shape":"lantern","y":4,"underlayIcon":"domum_ornamentum_block_beige_stone_bricks","underlayY":3}],"rows":[[1]]}

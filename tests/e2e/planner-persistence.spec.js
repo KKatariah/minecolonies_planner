@@ -70,7 +70,8 @@ test.describe("autosave", () => {
 	// has opened yet still resolve (and keep their own footprint) on import.
 	test("an imported plan loads the styles its buildings use", async ({ page, planner }) => {
 		const shapes = JSON.parse(fs.readFileSync("styles/nile.json", "utf8")).shapes;
-		const shape = shapes.find((s) => s.levels.length === 5 && s.w !== s.h);
+		const levels = JSON.parse(fs.readFileSync("styles/nile.levels.json", "utf8"));
+		const shape = shapes.find((s) => levels[s.id]?.length === 5 && s.w !== s.h);
 		await importPlanFile(page, {
 			formatVersion: 1,
 			styleFile: "styles/caledonia.json",
