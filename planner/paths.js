@@ -23,7 +23,8 @@ import { cols, gridHeight, gridWidth, rows } from "./grid-view.js";
 import { pushUndoState } from "./history.js";
 import { grid, pathActionMenu } from "./layout.js";
 import { PATH_MAX_WIDTH, ROAD_TYPE_SOLID, isKnownRoadType, roadTypeColor } from "./road-types.js";
-import { fetchRooftopData, getRooftopDataPath, rooftopManifest } from "./rooftop.js";
+import { loadedShapes } from "./catalog.js";
+import { fetchRooftopData, getRooftopDataPath } from "./rooftop.js";
 import { hideActionMenu } from "./selection.js";
 
 export const paths = [];
@@ -129,12 +130,11 @@ function loadImageOrNull(src) {
 	});
 }
 
+// The first loaded style's <type>_long or <type>_straight piece with
+// top-down data (in practice Caledonia's, the default style, always loaded).
 function findPathTextureSource(type) {
-	for (const key of Object.keys(rooftopManifest)) {
-		if (key.endsWith(`::${type}_long`) || key.endsWith(`::${type}_straight`)) {
-			const [styleFile, id] = key.split("::");
-			return { styleFile, id };
-		}
+	for (const { shape, styleFile } of loadedShapes()) {
+		if ((shape.id === `${type}_long` || shape.id === `${type}_straight`) && shape.rooftop) return { styleFile, id: shape.id };
 	}
 	return null;
 }
@@ -157,7 +157,7 @@ function getPathTexture(type) {
 	}
 	const source = findPathTextureSource(type);
 	const dataPath = source && getRooftopDataPath(source);
-	if (!dataPath) return null; // the manifest may not have loaded yet - don't cache
+	if (!dataPath) return null; // its style may not have loaded yet - don't cache
 	pathTextureCache.set(type, "loading");
 	fetchRooftopData(dataPath)
 		.then(async (gridData) => {
@@ -465,8 +465,8 @@ export function initPaths() {
 		// Textures (top-down) and canal grid lines are drawn into the canvas.
 		if ((setting === "topDownRenders" || setting === "gridLines") && paths.length) rerenderAllPaths();
 	});
-	// Paths restored before the manifest loaded couldn't find their textures.
-	on("rooftop-manifest-loaded", () => {
+	// Paths drawn before a style with their texture loaded couldn't find it.
+	on("style-loaded", () => {
 		if (settings.topDownRenders.get() && paths.length) rerenderAllPaths();
 	});
 	// Path colors come from the theme.

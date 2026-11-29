@@ -10,7 +10,7 @@ import { activeStyleFile, getFrontImageCandidates, getStyleShapes } from "./cata
 import { STYLE_FILES } from "./config.js";
 import { settings } from "./display-settings.js";
 import { on } from "./events.js";
-import { getIsoRender, isoRendersLoaded, isoRendersReady } from "./iso-renders.js";
+import { getIsoRender } from "./iso-renders.js";
 import {
 	costBodyEl,
 	costCard,
@@ -113,9 +113,6 @@ async function updatePreviewSidebar() {
 	previewName.replaceChildren(shape.label || "Selected Building", style);
 	previewEmpty.style.display = "flex";
 	previewEmpty.textContent = "Loading preview...";
-	// Without the render list yet, every building would look render-less and
-	// probe for photos; initPreview() calls back here once it's in.
-	if (!isoRendersReady) return;
 	const views = { hasIso: Boolean(getIsoRender(shape)), hasRooftopData: hasTopDown(shape) };
 	updateViewButtons(views);
 	// The render shows the blueprint as it is now; the style's photos are
@@ -265,5 +262,4 @@ export function initPreview() {
 	});
 	updatePreviewSidebar();
 	loadMaterialIcons();
-	isoRendersLoaded.then(updatePreviewSidebar);
 }

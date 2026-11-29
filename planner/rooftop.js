@@ -1,37 +1,19 @@
-// Top-down render data (rooftop-data/*.json, made by
+// Top-down render data (rooftop-data/<style>_<shape id>.json, made by
 // scripts/generate_rooftop_renders.js). Only part of the catalog has renders,
 // so every lookup can come back empty.
 
 import { expandRooftopData } from "../lib/rooftop-data.js";
 import { renderGrid } from "../lib/rooftop-render.js";
-import { activeStyleFile } from "./catalog.js";
+import { getRooftopDataFile } from "./catalog.js";
 import { rotateFootprintPoint } from "./cell-geometry.js";
 import { cellSize } from "./config.js";
-import { emit } from "./events.js";
-import { getIsoRender, isoRendersLoaded } from "./iso-renders.js";
+import { getIsoRender } from "./iso-renders.js";
 
-// "<styleFile>::<shapeId>" -> data file path.
-export let rooftopManifest = {};
-
-export async function loadRooftopManifest() {
-	try {
-		const response = await fetch("rooftop-data/manifest.json");
-		rooftopManifest = response.ok ? await response.json() : {};
-	} catch {
-		// No manifest (e.g. the generator hasn't been run) just means no renders.
-	}
-	// The top-down pictures come from the 3D renders' list too: announced
-	// once both are in.
-	await isoRendersLoaded;
-	emit("rooftop-manifest-loaded");
-}
-
-// The data file for a shape, or null if it has no render. A shape without
-// its own styleFile is a tray shape from the active style.
+// The data file for a shape, or null if it has no render (or its style
+// isn't loaded). A shape without its own styleFile is a tray shape from the
+// active style.
 export function getRooftopDataPath(shape) {
-	if (!shape) return null;
-	const styleFile = shape.styleFile || activeStyleFile;
-	return rooftopManifest[`${styleFile}::${shape.id}`] || null;
+	return getRooftopDataFile(shape);
 }
 
 const rooftopDataCache = new Map(); // dataPath -> Promise<gridData>

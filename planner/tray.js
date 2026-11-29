@@ -7,6 +7,7 @@ import { readStored, writeStored } from "../lib/storage.js";
 import {
 	SUBCATEGORIES,
 	TABS,
+	activeStyleFile,
 	formatSubcategoryLabel,
 	getCategory,
 	getFrontImageCandidates,
@@ -16,7 +17,7 @@ import {
 	shapes,
 } from "./catalog.js";
 import { emit, on } from "./events.js";
-import { getIsoRender, isoRendersLoaded, isoRendersReady } from "./iso-renders.js";
+import { getIsoRender } from "./iso-renders.js";
 import { pathControls, shapeSearchInput, shapeTray, styleSelect, subTabBar, tabBar } from "./layout.js";
 import { pathToolActive, renderPathControls, setPathToolActive } from "./path-tool.js";
 
@@ -190,12 +191,12 @@ function setActiveSubcategory(sub) {
 // Shows the shape's front render as its thumbnail, else (no render) its
 // style photo, trying each candidate name in turn; with neither the flat
 // category color and label stay. Called once per tile, when it first scrolls
-// into view and the list of renders is in (see watchThumbnail).
+// into view (see watchThumbnail).
 function loadThumbnail(img, badge, shape) {
-	// The 3D render wherever there is one; a style photo only for the few
-	// buildings without a blueprint to render.
-	const render = getIsoRender(shape);
-	const candidates = render ? [render] : getFrontImageCandidates(shape);
+	// The 3D render's small copy wherever there is one (the full front if
+	// that's missing); a style photo only for the few buildings without a
+	// blueprint to render.
+	const candidates = getIsoRender(shape) ? [getIsoRender(shape, "thumb"), getIsoRender(shape)] : getFrontImageCandidates(shape);
 	let index = 0;
 	const tryNext = () => {
 		if (index < candidates.length) img.src = candidates[index++];
@@ -261,9 +262,6 @@ function startThumbnail(button, shape) {
 
 function watchThumbnail(button, shape) {
 	thumbnailsPending.set(button, shape);
-	// Until the list of renders is in, every shape would look render-less
-	// and probe for photos; initTray() starts the visible ones once it is.
-	if (!isoRendersReady) return;
 	if (thumbnailObserver) thumbnailObserver.observe(button);
 	else startThumbnail(button, shape); // no IntersectionObserver: load now
 }
@@ -288,7 +286,9 @@ function shapeTile(shape) {
 		button.addEventListener("click", () => selectShape(shape.id));
 		tile = { button, dimensions: button.querySelector(".shape-dimensions") };
 		tiles.set(shape, tile);
-		watchThumbnail(button, shape);
+		// Pinned to the style it was built for: its thumbnail may start after
+		// the tray has moved on to another style (a restored plan's, say).
+		watchThumbnail(button, { ...shape, styleFile: shape.styleFile || activeStyleFile });
 	}
 	const rotated = shape.id === selectedShapeId && pendingRotated;
 	const { w, h } = rotated ? { w: shape.h, h: shape.w } : shape;
@@ -373,10 +373,4 @@ export function initTray() {
 		} else {
 			updateShapeSelectionClasses();
 		}
-	});
-	// Tiles built before the list of renders came in start their
-	// thumbnails now.
-	isoRendersLoaded.then(() => {
-		for (const [button, shape] of thumbnailsPending) watchThumbnail(button, shape);
-	});
-}
+	});}

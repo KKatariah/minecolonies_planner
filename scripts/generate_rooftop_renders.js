@@ -5,6 +5,10 @@
 // turns that grid into an actual canvas image; this script only produces the
 // data, stored compactly (see lib/rooftop-data.js).
 //
+// Each building's data goes to rooftop-data/<style>_<shape id>.json, and
+// the shape is marked `"rooftop": true` in styles/<style>.json - the planner
+// finds the file from that.
+//
 // It also records where each building's hut block sits in its blueprint
 // (the `huts` field on each shape in styles/*.json: { size_x, size_z,
 // blocks: [{ x, z }] }, in the blueprint's own unrotated frame), which the
@@ -15,8 +19,7 @@
 //
 //   MINECOLONIES_BLUEPRINTS=/tmp/bp node scripts/generate_rooftop_renders.js [style ids...]
 //
-// With style ids, only those styles are redone; the rest of the manifest is
-// kept.
+// With style ids, only those styles are redone; the rest are left alone.
 //
 // Every rule below (fence/wall connections, door labeling, stair/shingle
 // facing, trapdoor/ladder/button edge-hugging, tile-entity retexturing,
@@ -1055,8 +1058,6 @@ function compositeHutBlueprint(parentPath, folderIndex, styleRoot) {
 }
 
 fs.mkdirSync(OUT_DIR, { recursive: true });
-const manifestPath = path.join(OUT_DIR, "manifest.json");
-const manifest = fs.existsSync(manifestPath) ? JSON.parse(fs.readFileSync(manifestPath, "utf8")) : {};
 const only = new Set(process.argv.slice(2));
 const targets = PACKS.filter((pack) => !only.size || only.has(pack.id));
 let successCount = 0;
@@ -1074,10 +1075,9 @@ for (const pack of targets) {
 	console.log(`\n--- ${styleFile} (${shapes.length} shapes) ---`);
 
 	// Redoing a style replaces all of its renders.
-	for (const [key, dataPath] of Object.entries(manifest)) {
-		if (!key.startsWith(`${styleFile}::`)) continue;
-		fs.rmSync(path.join(REPO_ROOT, dataPath), { force: true });
-		delete manifest[key];
+	for (const shape of shapes) {
+		if (shape.rooftop) fs.rmSync(path.join(OUT_DIR, `${pack.id}_${shape.id}.json`), { force: true });
+		delete shape.rooftop;
 	}
 
 	for (const shape of shapes) {
@@ -1096,10 +1096,10 @@ for (const pack of targets) {
 			skipCount++;
 			continue;
 		}
-		// Style-prefixed, so the many labels and ids styles share ("Cook",
-		// "Farmer") can't overwrite each other's files. Hand-sourced styles
-		// keep their original label-based names.
-		const outLabel = pack.handSourced ? `${pack.id}_${norm(shape.label) || shape.id}` : `${pack.id}_${shape.id}`;
+		// Style-prefixed, so the many ids styles share ("farmer") can't
+		// overwrite each other's files. The planner builds the same name from
+		// the `rooftop` flag (planner/catalog.js getRooftopDataFile).
+		const outLabel = `${pack.id}_${shape.id}`;
 		try {
 			const override = OVERRIDES[`${styleFile}::${shape.id}`];
 			let result;
@@ -1121,7 +1121,7 @@ for (const pack of targets) {
 			const unresolvedCount = result.grid.flat().filter((c) => c && !c.icon).length;
 			const totalCount = result.grid.flat().filter((c) => c).length;
 			console.log(`${shape.id}: ${result.size_x}x${result.size_z}, ${totalCount} occupied cells, ${unresolvedCount} unresolved (${relPath})`);
-			manifest[`${styleFile}::${shape.id}`] = `rooftop-data/${outLabel}.json`;
+			shape.rooftop = true;
 			successCount++;
 		} catch (err) {
 			console.error(`FAILED ${shape.id} (${relPath}): ${err.message}`);
@@ -1132,7 +1132,4 @@ for (const pack of targets) {
 	console.log(`${styleFile}: hut positions for ${shapes.filter((s) => s.huts).length}/${shapes.length} shapes`);
 }
 
-// Sorted, so a partial run doesn't reorder everything.
-const sortedManifest = Object.fromEntries(Object.entries(manifest).sort(([a], [b]) => a.localeCompare(b)));
-fs.writeFileSync(manifestPath, JSON.stringify(sortedManifest, null, "\t") + "\n");
-console.log(`\nWrote ${successCount} buildings + manifest.json to ${OUT_DIR} (${skipCount} skipped - see warnings above)`);
+console.log(`\nWrote ${successCount} buildings to ${OUT_DIR} (${skipCount} skipped - see warnings above)`);

@@ -126,31 +126,42 @@ test("lib/icons.js renders well-formed SVG and falls back for unknown keys", () 
 	}
 });
 
-test("rooftop manifest entries point at real shapes and real render files", () => {
-	const manifest = readJson("rooftop-data/manifest.json");
-	const shapeIdsByFile = new Map(styles.map(({ file, data }) => [file, new Set(data.shapes.map((s) => s.id))]));
-	assert.ok(Object.keys(manifest).length > 0);
-	for (const [key, dataPath] of Object.entries(manifest)) {
-		const [styleFile, shapeId] = key.split("::");
-		assert.ok(shapeIdsByFile.has(styleFile), `${key}: unknown style file`);
-		assert.ok(shapeIdsByFile.get(styleFile).has(shapeId), `${key}: no such shape in ${styleFile}`);
-		assert.match(dataPath, /^rooftop-data\/[a-z0-9_]+\.json$/, `${key}: path format`);
-		assert.ok(exists(dataPath), `${key}: ${dataPath} missing`);
+// Which renders a shape has comes from its `rooftop` / `render` flags; the
+// files' paths follow from the style and shape id, as planner/catalog.js
+// builds them (getRooftopDataFile, getRenderBase). "<styleFile>::<id>" ->
+// path, for every flagged shape.
+const styleIdOf = (file) => require("../../planner/config.js").STYLE_FILES.find((style) => style.file === file).id;
+const rooftopFiles = new Map();
+const renderBases = new Map();
+for (const { file, data } of styles) {
+	for (const shape of data.shapes) {
+		if (shape.rooftop) rooftopFiles.set(`${file}::${shape.id}`, `rooftop-data/${styleIdOf(file)}_${shape.id}.json`);
+		if (shape.render) renderBases.set(`${file}::${shape.id}`, `iso-renders/${styleIdOf(file)}/${shape.id}`);
 	}
+}
+
+test("render flags are true or absent, and every rooftop flag has its data file", () => {
+	assert.ok(rooftopFiles.size > 0 && renderBases.size > 0);
+	for (const { file, data } of styles) {
+		for (const shape of data.shapes) {
+			for (const flag of ["render", "rooftop"]) {
+				assert.ok(shape[flag] === undefined || shape[flag] === true, `${file}::${shape.id}: ${flag} must be true or absent`);
+			}
+		}
+	}
+	const missing = [...rooftopFiles].filter(([, dataPath]) => !exists(dataPath)).map(([key, dataPath]) => `${key}: ${dataPath}`);
+	assert.deepEqual(missing, []);
 });
 
-test("every rooftop render file is referenced by the manifest (no orphans)", () => {
-	const referenced = new Set(Object.values(readJson("rooftop-data/manifest.json")));
-	const orphans = fs
-		.readdirSync(path.join(REPO_ROOT, "rooftop-data"))
-		.filter((f) => f !== "manifest.json" && !referenced.has(`rooftop-data/${f}`));
+test("every rooftop render file belongs to a shape flagged to use it (no orphans)", () => {
+	const referenced = new Set(rooftopFiles.values());
+	const orphans = fs.readdirSync(path.join(REPO_ROOT, "rooftop-data")).filter((f) => !referenced.has(`rooftop-data/${f}`));
 	assert.deepEqual(orphans, []);
 });
 
 test("rooftop render grids match their declared size and reference real textures", () => {
-	const manifest = readJson("rooftop-data/manifest.json");
 	const missingTextures = new Set();
-	for (const dataPath of new Set(Object.values(manifest))) {
+	for (const dataPath of rooftopFiles.values()) {
 		const render = expandRooftopData(readJson(dataPath));
 		const sizeX = Number(render.size_x);
 		const sizeZ = Number(render.size_z);
@@ -170,9 +181,8 @@ test("rooftop render grids match their declared size and reference real textures
 });
 
 function footprintMismatches() {
-	const manifest = readJson("rooftop-data/manifest.json");
 	const mismatches = new Map();
-	for (const [key, dataPath] of Object.entries(manifest)) {
+	for (const [key, dataPath] of rooftopFiles) {
 		const [styleFile, shapeId] = key.split("::");
 		const shape = styles.find((s) => s.file === styleFile).data.shapes.find((s) => s.id === shapeId);
 		const render = readJson(dataPath);
@@ -251,18 +261,31 @@ test("material-icons.json maps ids to existing image files", () => {
 	assert.deepEqual(missing, []);
 });
 
-// Only the hand-sourced styles came with photos; the rest show their render.
-test("preview images are all named <name>_front.jpg or <name>_back.jpg", () => {
-	for (const styleId of ["caledonia", "medievalspruce"]) {
-		assert.ok(fs.existsSync(path.join(REPO_ROOT, "images", styleId)), `images/${styleId}/ missing`);
-	}
-	for (const { file } of styles) {
-		const styleId = path.basename(file, ".json");
-		const dir = path.join(REPO_ROOT, "images", styleId);
+// Photos are only for buildings with no render, in styles marked `photos`
+// (planner/config.js); a photo of a rendered building is never shown, so it
+// shouldn't be shipped.
+test("style photos are named <name>_front.jpg / _back.jpg and only for buildings with no render", () => {
+	const photoStyles = require("../../planner/config.js").STYLE_FILES.filter((style) => style.photos);
+	assert.ok(photoStyles.length > 0);
+	for (const { id, file } of require("../../planner/config.js").STYLE_FILES) {
+		const dir = path.join(REPO_ROOT, "images", id);
 		if (!fs.existsSync(dir)) continue;
+		assert.ok(photoStyles.some((style) => style.id === id), `images/${id}/ exists, but ${file} isn't marked photos: true`);
+		const unrendered = readJson(file).shapes.filter((shape) => !shape.render);
+		// The names getFrontImageCandidates (planner/catalog.js) tries.
+		const names = new Set(
+			unrendered.flatMap((shape) => {
+				const shapeId = shape.id.toLowerCase();
+				return [shapeId, shapeId.split("_").pop(), shape.label.trim().toLowerCase().replace(/\s+/g, "_")];
+			}),
+		);
 		const files = fs.readdirSync(dir).filter((f) => !f.startsWith("."));
-		assert.ok(files.length > 0);
-		for (const f of files) assert.match(f, /^[a-z0-9_]+_(front|back)\.jpg$/, `images/${styleId}/${f}`);
+		assert.ok(files.length > 0, `images/${id}/ is empty`);
+		for (const f of files) {
+			const match = f.match(/^([a-z0-9_]+)_(front|back)\.jpg$/);
+			assert.ok(match, `images/${id}/${f}: name`);
+			assert.ok(names.has(match[1]), `images/${id}/${f}: its building has a render, so the photo is never shown`);
+		}
 	}
 });
 
@@ -304,6 +327,41 @@ test("every page's module import graph resolves", () => {
 		}
 		assert.ok(seen.size > 1, `${page}: entry module imports nothing`);
 	}
+});
+
+// The deploy publishes only what scripts/build_site.js lists, so a file the
+// pages load but it leaves out would 404 on the live site only.
+test("the published site (scripts/build_site.js) has every file the pages load", () => {
+	const published = new Set(require("../../scripts/build_site.js").siteFiles());
+	const rel = (file) => path.relative(REPO_ROOT, file).split(path.sep).join("/");
+	const needed = new Set();
+	const importPattern = /(?:\bimport\s[^;]*?from\s*|\bimport\s*\(\s*|\bimport\s+|new URL\(\s*)["'](\.{1,2}\/[^"']+)["']/g;
+	for (const page of fs.readdirSync(REPO_ROOT).filter((f) => f.endsWith(".html"))) {
+		needed.add(page);
+		const html = fs.readFileSync(path.join(REPO_ROOT, page), "utf8");
+		for (const m of html.matchAll(/(?:src|href)="([^"#:]+)"/g)) needed.add(m[1]);
+		const queue = [path.join(REPO_ROOT, /<script[^>]*src="([^"]+)"/.exec(html)[1])];
+		while (queue.length) {
+			const file = queue.pop();
+			if (needed.has(rel(file))) continue;
+			needed.add(rel(file));
+			const code = fs.readFileSync(file, "utf8");
+			for (const m of code.matchAll(importPattern)) queue.push(path.join(path.dirname(file), m[1]));
+			// Data fetched by a fixed path (manifests, sample files).
+			for (const m of code.matchAll(/\bfetch\(\s*["']([^"']+)["']/g)) needed.add(m[1]);
+		}
+	}
+	const css = fs.readFileSync(path.join(REPO_ROOT, "styles.css"), "utf8");
+	for (const m of css.matchAll(/url\(["']?([^"')]+)["']?\)/g)) if (!m[1].startsWith("data:")) needed.add(m[1]);
+	for (const file of STYLE_FILES) needed.add(file);
+	for (const dataPath of rooftopFiles.values()) needed.add(dataPath);
+	for (const base of renderBases.values()) for (const view of ["front", "back", "top", "thumb"]) needed.add(`${base}_${view}.webp`);
+	for (const icon of Object.values(readJson("images/material-icons.json"))) needed.add(icon);
+	const missing = [...needed].filter((file) => !published.has(file)).sort();
+	assert.deepEqual(missing, [], "add these to PUBLISHED in scripts/build_site.js");
+	// And nothing that's only for development.
+	const devOnly = [...published].filter((file) => /^(tests|scripts|notes|conversation-logs|node_modules)\/|package(-lock)?\.json$/.test(file));
+	assert.deepEqual(devOnly, []);
 });
 
 test("every url() in styles.css points at a real file", () => {
@@ -380,18 +438,32 @@ test("rooftop data packs to a palette and expands back to the same grid", () => 
 	assert.equal(expandRooftopData(legacy), legacy);
 });
 
-test("isometric renders point at real shapes and have both views", () => {
-	const manifest = readJson("iso-renders/manifest.json");
-	const shapeIdsByFile = new Map(styles.map(({ file, data }) => [file, new Set(data.shapes.map((s) => s.id))]));
+// Every view, plus the tray's thumbnail (scripts/generate_thumbnails.js).
+const ISO_VIEWS = ["front", "back", "top", "thumb"];
+
+test("every shape flagged with a render has every view of it, as WebP", () => {
 	const problems = [];
-	for (const [key, base] of Object.entries(manifest)) {
-		const [styleFile, shapeId] = key.split("::");
-		if (!shapeIdsByFile.get(styleFile)?.has(shapeId)) problems.push(`${key}: no such shape`);
-		for (const view of ["front", "back"]) {
+	for (const base of renderBases.values()) {
+		for (const view of ISO_VIEWS) {
 			const file = `${base}_${view}.webp`;
 			if (!exists(file)) problems.push(`${file}: missing`);
 			else if (fs.readFileSync(path.join(REPO_ROOT, file)).subarray(8, 12).toString() !== "WEBP") problems.push(`${file}: not a WebP`);
 		}
 	}
 	assert.deepEqual(problems, []);
+});
+
+test("every isometric render file belongs to a shape flagged with a render (no orphans)", () => {
+	const expected = new Set([...renderBases.values()].flatMap((base) => ISO_VIEWS.map((view) => `${base}_${view}.webp`)));
+	const orphans = [];
+	for (const entry of fs.readdirSync(path.join(REPO_ROOT, "iso-renders"), { withFileTypes: true })) {
+		if (!entry.isDirectory()) {
+			orphans.push(`iso-renders/${entry.name}`);
+			continue;
+		}
+		for (const f of fs.readdirSync(path.join(REPO_ROOT, "iso-renders", entry.name))) {
+			if (!expected.has(`iso-renders/${entry.name}/${f}`)) orphans.push(`iso-renders/${entry.name}/${f}`);
+		}
+	}
+	assert.deepEqual(orphans, []);
 });

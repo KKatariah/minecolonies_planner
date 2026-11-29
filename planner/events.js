@@ -7,7 +7,8 @@
 //                         (autosave and the plan check listen)
 //   "selection-changed"   the selected building(s) or armed tray shape changed
 //   "display-changed"     a display setting changed - payload: setting name
-//   "rooftop-manifest-loaded"
+//   "style-loaded"        a style's catalog arrived (or failed to) - payload:
+//                         its file (catalog.js)
 
 const listeners = new Map(); // name -> Set<fn>
 

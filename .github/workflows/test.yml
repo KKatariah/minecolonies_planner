@@ -4,6 +4,13 @@ on:
   push:
     branches: [main]
   pull_request:
+  workflow_dispatch:
+
+# One deploy at a time; a newer push's waits rather than cancelling one
+# mid-way.
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: false
 
 jobs:
   test:
@@ -26,3 +33,40 @@ jobs:
           name: playwright-results
           path: test-results/
           retention-days: 7
+
+  # Publishes the site to GitHub Pages once the tests pass on main: only the
+  # files the pages use (scripts/build_site.js), not the whole repo. Needs
+  # the repo's Settings -> Pages -> Source set to "GitHub Actions".
+  deploy:
+    needs: test
+    if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - run: node scripts/build_site.js _site
+      # GitHub Pages refuses sites over 1 GB; fail here, with the size, a
+      # little before that.
+      - name: Check site size
+        run: |
+          # Bytes, not disk blocks: ~47k small files round up a lot.
+          size_mb=$(du -sm --apparent-size _site | cut -f1)
+          echo "Site is ${size_mb} MB (GitHub Pages limit: 1024 MB)"
+          if [ "$size_mb" -gt 960 ]; then
+            echo "::error::Site is ${size_mb} MB - too close to GitHub Pages' 1 GB limit"
+            exit 1
+          fi
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+      - id: deployment
+        uses: actions/deploy-pages@v4

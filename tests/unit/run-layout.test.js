@@ -11,8 +11,11 @@ const L = require("../../planner/run-layout.js");
 const { RUN_KITS } = require("../../planner/run-kits.js");
 
 const readJson = (rel) => JSON.parse(fs.readFileSync(path.join(REPO_ROOT, rel), "utf8"));
-const manifest = readJson("rooftop-data/manifest.json");
-const sizesFor = (styleFile) => new Map(readJson(styleFile).shapes.map((s) => [s.id, { w: s.w, h: s.h }]));
+const { STYLE_FILES } = require("../../planner/config.js");
+const sizesFor = (styleFile) => new Map(readJson(styleFile).shapes.map((s) => [s.id, { w: s.w, h: s.h, rooftop: s.rooftop }]));
+// A shape's top-down data file, as planner/catalog.js getRooftopDataFile finds it.
+const rooftopFileFor = (styleFile, shape) =>
+	shape.rooftop ? `rooftop-data/${STYLE_FILES.find((style) => style.file === styleFile).id}_${shape.id}.json` : null;
 
 const run = (axis, sx, sy, ex, ey) => ({ axis, start: { x: sx, y: sy }, end: { x: ex, y: ey } });
 const kitPieces = (kit) => [...kit.segments, kit.turn, kit.tee, kit.cross].filter(Boolean);
@@ -29,7 +32,7 @@ test("every kit piece is a real shape, its size matches its blueprint, and its c
 				// rotation would turn the wrong way.
 				// Every piece is a real blueprint (so it renders), and the style's
 				// w/h is its own orientation, or a rotation would turn the wrong way.
-				const renderPath = manifest[`${styleFile}::${piece.id}`];
+				const renderPath = rooftopFileFor(styleFile, { ...size, id: piece.id });
 				assert.ok(renderPath, `${where}: no blueprint render`);
 				const render = readJson(renderPath);
 				assert.deepEqual([render.size_x, render.size_z], [size.w, size.h], `${where}: style size vs blueprint`);

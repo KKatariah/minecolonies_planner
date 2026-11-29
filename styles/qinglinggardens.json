@@ -68,7 +68,9 @@
 						"minecraft:torch": 5
 					}
 				}
-			]
+			],
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "decoration_b97c6948",
@@ -133,7 +135,9 @@
 						"domum_ornamentum:center_light@@domum_ornamentum:blue_cobblestone_extra,minecraft:shroomlight": 1
 					}
 				}
-			]
+			],
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "decoration_81dbf790",
@@ -194,7 +198,9 @@
 						"domum_ornamentum:vanilla_wall_compat": 2
 					}
 				}
-			]
+			],
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "decoration_f208796e",
@@ -265,7 +271,9 @@
 						"domum_ornamentum:post@@domum_ornamentum:blue_cobblestone_extra": 2
 					}
 				}
-			]
+			],
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "decoration_4a702ff5",
@@ -332,7 +340,9 @@
 						"domum_ornamentum:center_light@@domum_ornamentum:blue_cobblestone_extra,minecraft:shroomlight": 1
 					}
 				}
-			]
+			],
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "decoration_abef6b2d",
@@ -395,7 +405,9 @@
 						"domum_ornamentum:center_light@@domum_ornamentum:blue_cobblestone_extra,minecraft:shroomlight": 1
 					}
 				}
-			]
+			],
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "decoration_6242789a",
@@ -482,7 +494,9 @@
 						"domum_ornamentum:vanilla_wall_compat": 2
 					}
 				}
-			]
+			],
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "decoration_ddbbce75",
@@ -581,7 +595,9 @@
 						"domum_ornamentum:center_light@@domum_ornamentum:blue_cobblestone_extra,minecraft:shroomlight": 1
 					}
 				}
-			]
+			],
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "decoration_f2a2239d",
@@ -656,7 +672,9 @@
 						"minecraft:torch": 6
 					}
 				}
-			]
+			],
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "decoration_75b66828",
@@ -749,7 +767,9 @@
 						"domum_ornamentum:post@@domum_ornamentum:blue_cobblestone_extra": 4
 					}
 				}
-			]
+			],
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "decoration_c26d0bea",
@@ -816,7 +836,9 @@
 						"domum_ornamentum:shingle_slab@@minecraft:polished_deepslate,minecraft:stone_bricks": 14
 					}
 				}
-			]
+			],
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "decoration_2763909c",
@@ -889,7 +911,9 @@
 						"domum_ornamentum:center_light@@domum_ornamentum:blue_cobblestone_extra,minecraft:shroomlight": 1
 					}
 				}
-			]
+			],
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "decoration_236413a6",
@@ -918,7 +942,9 @@
 						"minecolonies:decorationcontroller": 1
 					}
 				}
-			]
+			],
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "decoration_1e250cae",
@@ -945,7 +971,9 @@
 						"minecraft:mossy_cobblestone_wall": 21
 					}
 				}
-			]
+			],
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "decoration_3d0cd48c",
@@ -974,7 +1002,9 @@
 						"minecolonies:decorationcontroller": 1
 					}
 				}
-			]
+			],
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "decoration_1043efef",
@@ -1003,7 +1033,9 @@
 						"minecolonies:decorationcontroller": 1
 					}
 				}
-			]
+			],
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "decoration_79861683",
@@ -1032,7 +1064,9 @@
 						"minecolonies:decorationcontroller": 1
 					}
 				}
-			]
+			],
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "decoration_5bd2ae00",
@@ -1055,7 +1089,9 @@
 						"domum_ornamentum:shingle_slab@@domum_ornamentum:blue_cobblestone_extra,minecraft:dark_oak_planks": 37
 					}
 				}
-			]
+			],
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "decoration_48f3929b",
@@ -1078,7 +1114,9 @@
 						"domum_ornamentum:shingle_slab@@domum_ornamentum:blue_cobblestone_extra,minecraft:dark_oak_planks": 13
 					}
 				}
-			]
+			],
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "decoration_8543eb2a",
@@ -1105,7 +1143,9 @@
 						"domum_ornamentum:shingle_slab@@domum_ornamentum:blue_cobblestone_extra,minecraft:dark_oak_planks": 37
 					}
 				}
-			]
+			],
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "decoration_2b71027d",
@@ -1132,7 +1172,9 @@
 						"domum_ornamentum:shingle_slab@@domum_ornamentum:blue_cobblestone_extra,minecraft:dark_oak_planks": 13
 					}
 				}
-			]
+			],
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "decoration_69902b60",
@@ -1175,7 +1217,9 @@
 						"domum_ornamentum:shingle_flat@@domum_ornamentum:green_cobblestone_extra,minecraft:dark_oak_planks": 6
 					}
 				}
-			]
+			],
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "decoration_73fa8afd",
@@ -1222,7 +1266,9 @@
 						"domum_ornamentum:shingle_slab@@domum_ornamentum:blue_cobblestone_extra,minecraft:dark_oak_planks": 5
 					}
 				}
-			]
+			],
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "decoration_47407c56",
@@ -1253,7 +1299,9 @@
 						"domum_ornamentum:shingle_slab@@domum_ornamentum:blue_cobblestone_extra,minecraft:dark_oak_planks": 5
 					}
 				}
-			]
+			],
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "decoration_44c51359",
@@ -1314,7 +1362,9 @@
 						"domum_ornamentum:shingle_slab@@domum_ornamentum:blue_cobblestone_extra,minecraft:dark_oak_planks": 7
 					}
 				}
-			]
+			],
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "decoration_c21b9f12",
@@ -1369,7 +1419,9 @@
 						"domum_ornamentum:shingle_slab@@domum_ornamentum:blue_cobblestone_extra,minecraft:dark_oak_planks": 5
 					}
 				}
-			]
+			],
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "decoration_c2de6ab0",
@@ -1428,7 +1480,9 @@
 						"domum_ornamentum:shingle_slab@@domum_ornamentum:blue_cobblestone_extra,minecraft:dark_oak_planks": 13
 					}
 				}
-			]
+			],
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "decoration_a74a6656",
@@ -1489,7 +1543,9 @@
 						"domum_ornamentum:shingle_slab@@domum_ornamentum:blue_cobblestone_extra,minecraft:dark_oak_planks": 12
 					}
 				}
-			]
+			],
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "decoration_d3596691",
@@ -1550,7 +1606,9 @@
 						"domum_ornamentum:shingle_slab@@domum_ornamentum:blue_cobblestone_extra,minecraft:dark_oak_planks": 4
 					}
 				}
-			]
+			],
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "decoration_9b9a6e4f",
@@ -1605,7 +1663,9 @@
 						"domum_ornamentum:shingle_slab@@domum_ornamentum:blue_cobblestone_extra,minecraft:dark_oak_planks": 5
 					}
 				}
-			]
+			],
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "decoration_137d754e",
@@ -1658,7 +1718,9 @@
 						"domum_ornamentum:shingle_slab@@domum_ornamentum:blue_cobblestone_extra,minecraft:dark_oak_planks": 7
 					}
 				}
-			]
+			],
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "decoration_93974749",
@@ -1693,7 +1755,9 @@
 						"domum_ornamentum:shingle_slab@@domum_ornamentum:blue_cobblestone_extra,minecraft:dark_oak_planks": 9
 					}
 				}
-			]
+			],
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "decoration_5db9f5a7",
@@ -1734,7 +1798,9 @@
 						"minecraft:dark_oak_planks": 1
 					}
 				}
-			]
+			],
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "decoration_c315e0ef",
@@ -1801,7 +1867,9 @@
 						"domum_ornamentum:shingle_slab@@domum_ornamentum:blue_cobblestone_extra,minecraft:dark_oak_planks": 5
 					}
 				}
-			]
+			],
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "decoration_bf6ee512",
@@ -1868,7 +1936,9 @@
 						"domum_ornamentum:shingle_slab@@domum_ornamentum:blue_cobblestone_extra,minecraft:dark_oak_planks": 5
 					}
 				}
-			]
+			],
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "decoration_12f7e8ea",
@@ -1935,7 +2005,9 @@
 						"domum_ornamentum:shingle_slab@@domum_ornamentum:blue_cobblestone_extra,minecraft:dark_oak_planks": 5
 					}
 				}
-			]
+			],
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "decoration_8a94e7f7",
@@ -1996,7 +2068,9 @@
 						"domum_ornamentum:shingle_slab@@domum_ornamentum:blue_cobblestone_extra,minecraft:dark_oak_planks": 5
 					}
 				}
-			]
+			],
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "decoration_ae986fc0",
@@ -2063,7 +2137,9 @@
 						"domum_ornamentum:shingle_slab@@domum_ornamentum:blue_cobblestone_extra,minecraft:dark_oak_planks": 5
 					}
 				}
-			]
+			],
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "decoration_0b62702c",
@@ -2092,7 +2168,9 @@
 						"minecraft:flower_pot": 8
 					}
 				}
-			]
+			],
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "decoration_438a0499",
@@ -2117,7 +2195,9 @@
 						"minecraft:spruce_leaves": 114
 					}
 				}
-			]
+			],
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "decoration_9407f6ae",
@@ -2146,7 +2226,9 @@
 						"domum_ornamentum:blockpaperwall@@minecraft:spruce_wood": 37
 					}
 				}
-			]
+			],
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "decoration_cee4f07d",
@@ -2171,7 +2253,9 @@
 						"minecraft:spruce_leaves": 98
 					}
 				}
-			]
+			],
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "decoration_a4e57706",
@@ -2202,7 +2286,9 @@
 						"domum_ornamentum:vanilla_slab_compat": 58
 					}
 				}
-			]
+			],
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "decoration_4c314e2b",
@@ -2235,7 +2321,9 @@
 						"minecraft:cherry_leaves": 6
 					}
 				}
-			]
+			],
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "decoration_f15af5f2",
@@ -2266,7 +2354,9 @@
 						"domum_ornamentum:vanilla_stairs_compat": 16
 					}
 				}
-			]
+			],
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "decoration_7266bcfb",
@@ -2297,7 +2387,9 @@
 						"domum_ornamentum:post@@minecraft:mangrove_wood": 13
 					}
 				}
-			]
+			],
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "decoration_7c50427a",
@@ -2328,7 +2420,9 @@
 						"minecraft:cherry_leaves": 476
 					}
 				}
-			]
+			],
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "decoration_d75e069f",
@@ -2359,7 +2453,9 @@
 						"minecraft:cherry_leaves": 48
 					}
 				}
-			]
+			],
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "decoration_66bc4555",
@@ -2388,7 +2484,9 @@
 						"minecraft:cherry_leaves": 61
 					}
 				}
-			]
+			],
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "decoration_d4a15eb3",
@@ -2415,7 +2513,9 @@
 						"minecraft:cherry_leaves": 88
 					}
 				}
-			]
+			],
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "decoration_4900280c",
@@ -2444,7 +2544,9 @@
 						"domum_ornamentum:blockpaperwall@@minecraft:cherry_wood": 11
 					}
 				}
-			]
+			],
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "decoration_4261390e",
@@ -2469,7 +2571,9 @@
 						"minecraft:oak_leaves": 480
 					}
 				}
-			]
+			],
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "decoration_26d995c2",
@@ -2494,7 +2598,9 @@
 						"minecraft:oak_leaves": 87
 					}
 				}
-			]
+			],
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "decoration_d630c876",
@@ -2517,7 +2623,9 @@
 						"minecraft:dark_oak_leaves": 72
 					}
 				}
-			]
+			],
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "decoration_34234f13",
@@ -2540,7 +2648,9 @@
 						"minecraft:dark_oak_leaves": 221
 					}
 				}
-			]
+			],
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "decoration_231342e1",
@@ -2563,7 +2673,9 @@
 						"minecraft:dark_oak_leaves": 41
 					}
 				}
-			]
+			],
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "decoration_4621dd49",
@@ -2586,7 +2698,9 @@
 						"domum_ornamentum:vanilla_wall_compat": 12
 					}
 				}
-			]
+			],
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "decoration_097e7436",
@@ -2609,7 +2723,9 @@
 						"minecraft:spruce_leaves": 120
 					}
 				}
-			]
+			],
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "decoration_66c671e5",
@@ -2632,7 +2748,9 @@
 						"minecraft:spruce_leaves": 89
 					}
 				}
-			]
+			],
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "decoration_2440a63f",
@@ -2655,7 +2773,9 @@
 						"domum_ornamentum:vanilla_wall_compat": 12
 					}
 				}
-			]
+			],
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "infrastructure_44a05b07",
@@ -2698,7 +2818,9 @@
 						"domum_ornamentum:shingle_slab@@minecraft:stone_bricks": 1
 					}
 				}
-			]
+			],
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "infrastructure_5c227015",
@@ -2741,7 +2863,9 @@
 						"domum_ornamentum:shingle_slab@@minecraft:stone_bricks": 1
 					}
 				}
-			]
+			],
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "infrastructure_5f522afb",
@@ -2784,7 +2908,9 @@
 						"domum_ornamentum:shingle_slab@@minecraft:stone_bricks": 1
 					}
 				}
-			]
+			],
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "infrastructure_174357af",
@@ -2827,7 +2953,9 @@
 						"domum_ornamentum:shingle_slab@@minecraft:stone_bricks": 1
 					}
 				}
-			]
+			],
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "infrastructure",
@@ -2872,7 +3000,9 @@
 						"domum_ornamentum:shingle_slab@@minecraft:stone_bricks": 2
 					}
 				}
-			]
+			],
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "infrastructure_2",
@@ -2917,7 +3047,9 @@
 						"domum_ornamentum:shingle_slab@@minecraft:stone_bricks": 1
 					}
 				}
-			]
+			],
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "infrastructure_l",
@@ -2960,7 +3092,9 @@
 						"domum_ornamentum:shingle_slab@@minecraft:stone_bricks": 1
 					}
 				}
-			]
+			],
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "infrastructure_t",
@@ -2999,7 +3133,9 @@
 						"domum_ornamentum:shingle_slab@@minecraft:stone_bricks": 1
 					}
 				}
-			]
+			],
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "infrastructure_662d752b",
@@ -3044,7 +3180,9 @@
 						"domum_ornamentum:shingle_slab@@minecraft:stone_bricks": 1
 					}
 				}
-			]
+			],
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "infrastructure_9a9f19a7",
@@ -3085,7 +3223,9 @@
 						"domum_ornamentum:shingle_slab@@minecraft:stone_bricks": 1
 					}
 				}
-			]
+			],
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "infrastructure_a8861597",
@@ -3122,7 +3262,9 @@
 						"domum_ornamentum:shingle_slab@@minecraft:stone_bricks": 1
 					}
 				}
-			]
+			],
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "infrastructure_778db7af",
@@ -3161,7 +3303,9 @@
 						"domum_ornamentum:shingle_slab@@minecraft:stone_bricks": 1
 					}
 				}
-			]
+			],
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "infrastructure_ca190fe6",
@@ -3198,7 +3342,9 @@
 						"domum_ornamentum:shingle_slab@@minecraft:stone_bricks": 1
 					}
 				}
-			]
+			],
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "infrastructure_8e9880f0",
@@ -3237,7 +3383,9 @@
 						"domum_ornamentum:shingle_slab@@minecraft:stone_bricks": 1
 					}
 				}
-			]
+			],
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "infrastructure_3",
@@ -3278,7 +3426,9 @@
 						"minecolonies:decorationcontroller": 1
 					}
 				}
-			]
+			],
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "infrastructure_4",
@@ -3317,7 +3467,9 @@
 						"domum_ornamentum:shingle_slab@@minecraft:stone_bricks": 1
 					}
 				}
-			]
+			],
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "infrastructure_l_2",
@@ -3356,7 +3508,9 @@
 						"domum_ornamentum:shingle_slab@@minecraft:stone_bricks": 1
 					}
 				}
-			]
+			],
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "infrastructure_t_2",
@@ -3397,7 +3551,9 @@
 						"domum_ornamentum:shingle_slab@@minecraft:stone_bricks": 1
 					}
 				}
-			]
+			],
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "infrastructure_bdae0676",
@@ -3436,7 +3592,9 @@
 						"domum_ornamentum:shingle_slab@@minecraft:stone_bricks": 2
 					}
 				}
-			]
+			],
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "infrastructure_abc8f5f8",
@@ -3477,7 +3635,9 @@
 						"domum_ornamentum:shingle_slab@@minecraft:stone_bricks": 1
 					}
 				}
-			]
+			],
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "infrastructure_804447e7",
@@ -3516,7 +3676,9 @@
 						"domum_ornamentum:shingle_slab@@minecraft:stone_bricks": 1
 					}
 				}
-			]
+			],
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "infrastructure_0191a4fa",
@@ -3555,7 +3717,9 @@
 						"domum_ornamentum:shingle_slab@@minecraft:stone_bricks": 1
 					}
 				}
-			]
+			],
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "infrastructure_5e30b916",
@@ -3594,7 +3758,9 @@
 						"domum_ornamentum:shingle_slab@@minecraft:stone_bricks": 1
 					}
 				}
-			]
+			],
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "infrastructure_9e0602f6",
@@ -3633,7 +3799,9 @@
 						"domum_ornamentum:shingle_slab@@minecraft:stone_bricks": 1
 					}
 				}
-			]
+			],
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "infrastructure_5",
@@ -3678,7 +3846,9 @@
 						"minecolonies:decorationcontroller": 1
 					}
 				}
-			]
+			],
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "infrastructure_6",
@@ -3717,7 +3887,9 @@
 						"domum_ornamentum:shingle_slab@@minecraft:stone_bricks": 1
 					}
 				}
-			]
+			],
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "infrastructure_l_3",
@@ -3758,7 +3930,9 @@
 						"domum_ornamentum:shingle_slab@@minecraft:stone_bricks": 3
 					}
 				}
-			]
+			],
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "infrastructure_t_3",
@@ -3799,7 +3973,9 @@
 						"domum_ornamentum:shingle_slab@@minecraft:stone_bricks": 3
 					}
 				}
-			]
+			],
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "infrastructure_y",
@@ -3840,7 +4016,9 @@
 						"domum_ornamentum:shingle_slab@@minecraft:stone_bricks": 4
 					}
 				}
-			]
+			],
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "infrastructure_03f0fb34",
@@ -3879,7 +4057,9 @@
 						"domum_ornamentum:shingle_slab@@minecraft:stone_bricks": 2
 					}
 				}
-			]
+			],
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "infrastructure_e19aa248",
@@ -3922,7 +4102,9 @@
 						"domum_ornamentum:shingle_slab@@minecraft:stone_bricks": 1
 					}
 				}
-			]
+			],
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "infrastructure_c74d874b",
@@ -3955,7 +4137,9 @@
 						"domum_ornamentum:shingle_slab@@minecraft:stone_bricks": 1
 					}
 				}
-			]
+			],
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "infrastructure_643fa114",
@@ -3986,7 +4170,9 @@
 						"domum_ornamentum:shingle_slab@@minecraft:stone_bricks": 1
 					}
 				}
-			]
+			],
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "infrastructure_f145d63f",
@@ -4017,7 +4203,9 @@
 						"domum_ornamentum:shingle_slab@@minecraft:stone_bricks": 1
 					}
 				}
-			]
+			],
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "infrastructure_7734a28f",
@@ -4048,7 +4236,9 @@
 						"domum_ornamentum:shingle_slab@@minecraft:stone_bricks": 1
 					}
 				}
-			]
+			],
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "infrastructure_7",
@@ -4083,7 +4273,9 @@
 						"domum_ornamentum:shingle_slab@@minecraft:stone_bricks": 2
 					}
 				}
-			]
+			],
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "infrastructure_8",
@@ -4114,7 +4306,9 @@
 						"domum_ornamentum:shingle_slab@@minecraft:stone_bricks": 1
 					}
 				}
-			]
+			],
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "infrastructure_l_4",
@@ -4145,7 +4339,9 @@
 						"domum_ornamentum:shingle_slab@@minecraft:stone_bricks": 1
 					}
 				}
-			]
+			],
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "infrastructure_t_4",
@@ -4178,7 +4374,9 @@
 						"domum_ornamentum:shingle_slab@@minecraft:stone_bricks": 1
 					}
 				}
-			]
+			],
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "infrastructure_02812ec4",
@@ -4209,7 +4407,9 @@
 						"domum_ornamentum:shingle_slab@@minecraft:stone_bricks": 1
 					}
 				}
-			]
+			],
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "infrastructure_32cccff1",
@@ -4242,7 +4442,9 @@
 						"domum_ornamentum:shingle_slab@@minecraft:stone_bricks": 1
 					}
 				}
-			]
+			],
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "decoration_af47b7c7",
@@ -4369,7 +4571,9 @@
 						"domum_ornamentum:post@@domum_ornamentum:blue_cobblestone_extra": 2
 					}
 				}
-			]
+			],
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "decoration_a303bba3",
@@ -4462,7 +4666,9 @@
 						"domum_ornamentum:vanilla_wall_compat": 2
 					}
 				}
-			]
+			],
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "decoration_92d7d80d",
@@ -4561,7 +4767,9 @@
 						"domum_ornamentum:center_light@@domum_ornamentum:blue_cobblestone_extra,minecraft:shroomlight": 1
 					}
 				}
-			]
+			],
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "decoration_58a3dd27",
@@ -4668,7 +4876,9 @@
 						"domum_ornamentum:center_light@@domum_ornamentum:blue_cobblestone_extra,minecraft:shroomlight": 1
 					}
 				}
-			]
+			],
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "decoration_1c3af267",
@@ -4719,7 +4929,9 @@
 						"domum_ornamentum:shingle_slab@@domum_ornamentum:blue_cobblestone_extra,minecraft:dark_oak_planks": 84
 					}
 				}
-			]
+			],
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "decoration_29cf7ae8",
@@ -4850,7 +5062,9 @@
 						"domum_ornamentum:panel@@minecraft:stripped_mangrove_wood": 6
 					}
 				}
-			]
+			],
+			"render": true,
+			"rooftop": true
 		}
 	]
 }

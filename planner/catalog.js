@@ -9,8 +9,9 @@
 // never changes buildings already on the grid.
 
 import { STYLE_FILES } from "./config.js";
+import { emit } from "./events.js";
 
-const styleCache = new Map(); // file -> { id, shapes }
+const styleCache = new Map(); // file -> { id, shapes, byId }
 
 // The style the tray shows and new buildings are placed from.
 export let activeStyleFile = STYLE_FILES[0].file;
@@ -25,15 +26,19 @@ async function loadStyle(file) {
 }
 
 // A style that fails to load is cached as empty, so the rest still work.
+// Announces "style-loaded" (payload: the file) either way.
 async function ensureStyleLoaded(file) {
 	if (styleCache.has(file)) return;
 	const id = STYLE_FILES.find((entry) => entry.file === file)?.id;
+	let shapes = [];
 	try {
-		styleCache.set(file, { id, shapes: await loadStyle(file) });
+		shapes = await loadStyle(file);
 	} catch (error) {
 		console.error(`Failed to load style ${file}`, error);
-		styleCache.set(file, { id, shapes: [] });
 	}
+	if (styleCache.has(file)) return; // loaded meanwhile by a parallel call
+	styleCache.set(file, { id, shapes, byId: new Map(shapes.map((shape) => [shape.id, shape])) });
+	emit("style-loaded", file);
 }
 
 // Loads the given style files (unknown ones are ignored), e.g. every style a
@@ -55,6 +60,37 @@ export async function setActiveStyleFile(file) {
 
 export function getStyleShapes(file) {
 	return styleCache.get(file)?.shapes || [];
+}
+
+// The catalog's own entry for a shape, a placed building or anything else
+// with an id (and a styleFile, else the active style's), or null if that
+// style isn't loaded or has no such shape. It carries the catalog-only data,
+// like which renders the shape has.
+export function getCatalogShape(shape) {
+	if (!shape?.id) return null;
+	return styleCache.get(shape.styleFile || activeStyleFile)?.byId.get(shape.id) || null;
+}
+
+// The shape's renders, from the flags the generators set on it in
+// styles/*.json (paths follow from the style and shape id):
+// iso-renders/<style>/<id>_{front,back,top,thumb}.webp ("render": true,
+// scripts/generate_iso_renders.js) and rooftop-data/<style>_<id>.json
+// ("rooftop": true, scripts/generate_rooftop_renders.js).
+export function getRenderBase(shape) {
+	const entry = getCatalogShape(shape);
+	return entry?.render ? `iso-renders/${getStyleIdForFile(shape.styleFile || activeStyleFile)}/${entry.id}` : null;
+}
+
+export function getRooftopDataFile(shape) {
+	const entry = getCatalogShape(shape);
+	return entry?.rooftop ? `rooftop-data/${getStyleIdForFile(shape.styleFile || activeStyleFile)}_${entry.id}.json` : null;
+}
+
+// The shapes of every loaded style, styles in STYLE_FILES order.
+export function* loadedShapes() {
+	for (const { file } of STYLE_FILES) {
+		for (const shape of getStyleShapes(file)) yield { shape, styleFile: file };
+	}
 }
 
 // The style's folder name under images/ (e.g. "caledonia").

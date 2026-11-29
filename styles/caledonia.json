@@ -414,7 +414,9 @@
 						"z": 16
 					}
 				]
-			}
+			},
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "horticulture_composter",
@@ -633,7 +635,9 @@
 						"z": 14
 					}
 				]
-			}
+			},
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "horticulture_farmer",
@@ -928,7 +932,9 @@
 						"z": 3
 					}
 				]
-			}
+			},
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "horticulture_florist",
@@ -1243,7 +1249,9 @@
 						"z": 6
 					}
 				]
-			}
+			},
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "horticulture_plantation",
@@ -1582,7 +1590,9 @@
 						"z": 5
 					}
 				]
-			}
+			},
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "husbandry_beekeeper",
@@ -1870,7 +1880,9 @@
 						"z": 2
 					}
 				]
-			}
+			},
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "husbandry_chickenherder",
@@ -2233,7 +2245,9 @@
 						"z": 4
 					}
 				]
-			}
+			},
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "husbandry_cowboy",
@@ -2601,7 +2615,9 @@
 						"z": 4
 					}
 				]
-			}
+			},
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "husbandry_fisherman",
@@ -2818,7 +2834,9 @@
 						"z": 9
 					}
 				]
-			}
+			},
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "husbandry_rabbithutch",
@@ -3100,7 +3118,9 @@
 						"z": 4
 					}
 				]
-			}
+			},
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "husbandry_shepherd",
@@ -3445,7 +3465,9 @@
 						"z": 4
 					}
 				]
-			}
+			},
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "husbandry_swineherder",
@@ -3831,7 +3853,9 @@
 						"z": 4
 					}
 				]
-			}
+			},
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "carpentry_fletcher",
@@ -4197,7 +4221,9 @@
 						"z": 7
 					}
 				]
-			}
+			},
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "carpentry_sawmill",
@@ -4574,7 +4600,9 @@
 						"z": 14
 					}
 				]
-			}
+			},
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "luxury_alchemist",
@@ -5037,7 +5065,9 @@
 						"z": 5
 					}
 				]
-			}
+			},
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "luxury_baker",
@@ -5420,7 +5450,9 @@
 						"z": 7
 					}
 				]
-			}
+			},
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "luxury_concretemixer",
@@ -5693,7 +5725,9 @@
 						"z": 5
 					}
 				]
-			}
+			},
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "luxury_dyer",
@@ -6104,7 +6138,9 @@
 						"z": 1
 					}
 				]
-			}
+			},
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "luxury_glassblower",
@@ -6415,7 +6451,9 @@
 						"z": 4
 					}
 				]
-			}
+			},
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "luxury_kitchen",
@@ -6778,7 +6816,9 @@
 						"z": 3
 					}
 				]
-			}
+			},
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "masonry_crusher",
@@ -7255,7 +7295,9 @@
 						"z": 9
 					}
 				]
-			}
+			},
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "masonry_sifter",
@@ -7678,7 +7720,9 @@
 						"z": 11
 					}
 				]
-			}
+			},
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "masonry_stonemason",
@@ -8122,7 +8166,9 @@
 						"z": 4
 					}
 				]
-			}
+			},
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "masonry_stonesmeltery",
@@ -8545,7 +8591,9 @@
 						"z": 8
 					}
 				]
-			}
+			},
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "metallurgy_blacksmith",
@@ -8901,7 +8949,9 @@
 						"z": 6
 					}
 				]
-			}
+			},
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "metallurgy_mechanic",
@@ -9296,7 +9346,9 @@
 						"z": 10
 					}
 				]
-			}
+			},
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "metallurgy_smeltery",
@@ -9628,7 +9680,9 @@
 						"z": 4
 					}
 				]
-			}
+			},
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "storage_deliveryman",
@@ -9942,7 +9996,9 @@
 						"z": 6
 					}
 				]
-			}
+			},
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "storage_warehouse",
@@ -10263,7 +10319,9 @@
 						"z": 10
 					}
 				]
-			}
+			},
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "arches_double",
@@ -10306,7 +10364,9 @@
 						"minecraft:white_wall_banner": 12
 					}
 				}
-			]
+			],
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "arches_single",
@@ -10349,7 +10409,9 @@
 						"minecraft:white_wall_banner": 8
 					}
 				}
-			]
+			],
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "decorative_windmill",
@@ -10523,7 +10585,9 @@
 						"minecraft:chain": 2
 					}
 				}
-			]
+			],
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "planning_barracks",
@@ -10542,7 +10606,9 @@
 						"minecraft:dirt_path": 112
 					}
 				}
-			]
+			],
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "planning_large",
@@ -10561,7 +10627,9 @@
 						"minecraft:dirt_path": 72
 					}
 				}
-			]
+			],
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "planning_medium",
@@ -10580,7 +10648,9 @@
 						"minecraft:dirt_path": 60
 					}
 				}
-			]
+			],
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "planning_small",
@@ -10599,7 +10669,9 @@
 						"minecraft:dirt_path": 48
 					}
 				}
-			]
+			],
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "plaza_diorite_lrg",
@@ -10656,7 +10728,9 @@
 						"minecraft:potted_azure_bluet": 8
 					}
 				}
-			]
+			],
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "plaza_diorite_med",
@@ -10707,7 +10781,9 @@
 						"minecraft:potted_azure_bluet": 8
 					}
 				}
-			]
+			],
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "plaza_diorite_sml",
@@ -10754,7 +10830,9 @@
 						"minecraft:potted_azure_bluet": 4
 					}
 				}
-			]
+			],
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "plaza_garden_tower",
@@ -10853,7 +10931,9 @@
 						"domum_ornamentum:shingle_slab@@domum_ornamentum:blue_cobblestone_extra,minecraft:oak_planks": 13
 					}
 				}
-			]
+			],
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "plaza_lamp_plaza",
@@ -10902,7 +10982,9 @@
 						"minecraft:chain": 4
 					}
 				}
-			]
+			],
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "plaza_market_plaza",
@@ -11003,7 +11085,9 @@
 						"minecraft:chain": 5
 					}
 				}
-			]
+			],
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "plaza_sitting_plaza",
@@ -11048,7 +11132,9 @@
 						"minecraft:white_wall_banner": 4
 					}
 				}
-			]
+			],
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "plaza_waystone",
@@ -11164,7 +11250,9 @@
 						"minecraft:spruce_fence": 3
 					}
 				}
-			]
+			],
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "supplies_camp",
@@ -11263,7 +11351,9 @@
 						"minecraft:cyan_wool": 6
 					}
 				}
-			]
+			],
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "supplies_ship",
@@ -11362,7 +11452,9 @@
 						"minecraft:cyan_wool": 6
 					}
 				}
-			]
+			],
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "supplies_supplycamp",
@@ -11463,7 +11555,9 @@
 						"minecraft:cyan_wool": 6
 					}
 				}
-			]
+			],
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "supplies_supplyship",
@@ -11564,7 +11658,9 @@
 						"minecraft:cyan_wool": 6
 					}
 				}
-			]
+			],
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "utility_auto_smelter",
@@ -11686,7 +11782,9 @@
 						"domum_ornamentum:shingle_slab@@domum_ornamentum:cobblestone_extra,minecraft:oak_planks": 10
 					}
 				}
-			]
+			],
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "utility_concrete_machine",
@@ -11818,7 +11916,9 @@
 						"minecraft:chain": 2
 					}
 				}
-			]
+			],
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "utility_greenhouse_a",
@@ -11960,7 +12060,9 @@
 						"domum_ornamentum:shingle_slab@@domum_ornamentum:blue_cobblestone_extra,minecraft:oak_planks": 16
 					}
 				}
-			]
+			],
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "utility_greenhouse_b",
@@ -12088,7 +12190,9 @@
 						"domum_ornamentum:vanilla_fence_gate_compat": 6
 					}
 				}
-			]
+			],
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "utility_meat_grinder",
@@ -12211,7 +12315,9 @@
 						"minecraft:oak_planks": 5
 					}
 				}
-			]
+			],
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "education_library",
@@ -12581,7 +12687,9 @@
 						"z": 2
 					}
 				]
-			}
+			},
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "education_school",
@@ -12882,7 +12990,9 @@
 						"z": 3
 					}
 				]
-			}
+			},
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "education_university",
@@ -13267,7 +13377,9 @@
 						"z": 6
 					}
 				]
-			}
+			},
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "fundamentals_builder",
@@ -13862,7 +13974,9 @@
 						"z": 9
 					}
 				]
-			}
+			},
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "fundamentals_cook",
@@ -14273,7 +14387,9 @@
 						"z": 3
 					}
 				]
-			}
+			},
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "fundamentals_hospital",
@@ -14665,7 +14781,9 @@
 						"z": 3
 					}
 				]
-			}
+			},
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "fundamentals_lumberjack",
@@ -15004,7 +15122,9 @@
 						"z": 10
 					}
 				]
-			}
+			},
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "fundamentals_miner",
@@ -15373,7 +15493,9 @@
 						"z": 9
 					}
 				]
-			}
+			},
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "fundamentals_residence",
@@ -15876,7 +15998,9 @@
 						"z": 3
 					}
 				]
-			}
+			},
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "fundamentals_tavern",
@@ -16127,7 +16251,9 @@
 						"z": 3
 					}
 				]
-			}
+			},
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "fundamentals_townhall",
@@ -16441,7 +16567,9 @@
 						"z": 4
 					}
 				]
-			}
+			},
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "alleys_cross",
@@ -16462,7 +16590,9 @@
 						"minecraft:dirt_path": 21
 					}
 				}
-			]
+			],
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "alleys_down_a",
@@ -16485,7 +16615,9 @@
 						"minecraft:spruce_slab": 15
 					}
 				}
-			]
+			],
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "alleys_down_b",
@@ -16508,7 +16640,9 @@
 						"minecraft:spruce_slab": 4
 					}
 				}
-			]
+			],
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "alleys_long",
@@ -16529,7 +16663,9 @@
 						"minecraft:dirt_path": 39
 					}
 				}
-			]
+			],
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "alleys_short",
@@ -16550,7 +16686,9 @@
 						"minecraft:dirt_path": 21
 					}
 				}
-			]
+			],
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "alleys_tee",
@@ -16571,7 +16709,9 @@
 						"minecraft:dirt_path": 18
 					}
 				}
-			]
+			],
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "alleys_trans_nature",
@@ -16590,7 +16730,9 @@
 						"minecraft:dirt_path": 12
 					}
 				}
-			]
+			],
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "alleys_turn",
@@ -16611,7 +16753,9 @@
 						"minecraft:dirt_path": 15
 					}
 				}
-			]
+			],
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "avenues_cross",
@@ -16632,7 +16776,9 @@
 						"minecraft:dirt_path": 120
 					}
 				}
-			]
+			],
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "avenues_down_a",
@@ -16655,7 +16801,9 @@
 						"minecraft:spruce_slab": 24
 					}
 				}
-			]
+			],
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "avenues_down_b",
@@ -16678,7 +16826,9 @@
 						"minecraft:spruce_slab": 4
 					}
 				}
-			]
+			],
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "avenues_long",
@@ -16699,7 +16849,9 @@
 						"minecraft:dirt_path": 78
 					}
 				}
-			]
+			],
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "avenues_short",
@@ -16720,7 +16872,9 @@
 						"minecraft:dirt_path": 42
 					}
 				}
-			]
+			],
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "avenues_tee",
@@ -16741,7 +16895,9 @@
 						"minecraft:dirt_path": 114
 					}
 				}
-			]
+			],
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "avenues_trans_alley",
@@ -16762,7 +16918,9 @@
 						"minecraft:dirt_path": 45
 					}
 				}
-			]
+			],
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "avenues_trans_nature",
@@ -16783,7 +16941,9 @@
 						"minecraft:coarse_dirt": 6
 					}
 				}
-			]
+			],
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "avenues_turn",
@@ -16804,7 +16964,9 @@
 						"minecraft:dirt_path": 78
 					}
 				}
-			]
+			],
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "birail_cross",
@@ -16849,7 +17011,9 @@
 						"minecraft:redstone_torch": 4
 					}
 				}
-			]
+			],
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "birail_down_a",
@@ -16890,7 +17054,9 @@
 						"minecraft:lantern": 2
 					}
 				}
-			]
+			],
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "birail_down_b",
@@ -16933,7 +17099,9 @@
 						"minecraft:lantern": 2
 					}
 				}
-			]
+			],
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "birail_long",
@@ -16978,7 +17146,9 @@
 						"domum_ornamentum:vanilla_fence_compat": 2
 					}
 				}
-			]
+			],
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "birail_plug_b",
@@ -17019,7 +17189,9 @@
 						"domum_ornamentum:vanilla_fence_compat": 1
 					}
 				}
-			]
+			],
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "birail_plug_a",
@@ -17046,7 +17218,9 @@
 						"minecraft:chain": 2
 					}
 				}
-			]
+			],
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "birail_plug_c",
@@ -17071,7 +17245,9 @@
 						"minecraft:rail": 2
 					}
 				}
-			]
+			],
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "birail_short",
@@ -17118,7 +17294,9 @@
 						"domum_ornamentum:vanilla_fence_compat": 1
 					}
 				}
-			]
+			],
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "birail_station",
@@ -17173,7 +17351,9 @@
 						"domum_ornamentum:shingle_slab@@domum_ornamentum:cobblestone_extra,minecraft:oak_planks": 7
 					}
 				}
-			]
+			],
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "birail_tee",
@@ -17218,7 +17398,9 @@
 						"minecraft:redstone_torch": 4
 					}
 				}
-			]
+			],
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "birail_turn",
@@ -17263,7 +17445,9 @@
 						"minecraft:redstone_torch": 2
 					}
 				}
-			]
+			],
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "fields_field_big",
@@ -17416,7 +17600,9 @@
 						"z": 19
 					}
 				]
-			}
+			},
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "monorail_cross",
@@ -17455,7 +17641,9 @@
 						"minecraft:redstone_torch": 4
 					}
 				}
-			]
+			],
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "monorail_down_a",
@@ -17490,7 +17678,9 @@
 						"minecraft:lantern": 1
 					}
 				}
-			]
+			],
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "monorail_down_b",
@@ -17527,7 +17717,9 @@
 						"minecraft:birch_sign": 1
 					}
 				}
-			]
+			],
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "monorail_long",
@@ -17566,7 +17758,9 @@
 						"minecraft:redstone_torch": 2
 					}
 				}
-			]
+			],
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "monorail_plug_b",
@@ -17599,7 +17793,9 @@
 						"minecraft:redstone_torch": 1
 					}
 				}
-			]
+			],
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "monorail_plug_a",
@@ -17624,7 +17820,9 @@
 						"minecraft:rail": 1
 					}
 				}
-			]
+			],
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "monorail_short_a",
@@ -17745,7 +17943,9 @@
 						"minecraft:redstone_torch": 2
 					}
 				}
-			]
+			],
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "monorail_tee",
@@ -17782,7 +17982,9 @@
 						"minecraft:redstone_torch": 1
 					}
 				}
-			]
+			],
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "monorail_turn",
@@ -17821,7 +18023,9 @@
 						"minecraft:redstone_torch": 2
 					}
 				}
-			]
+			],
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "infra_plaza_large",
@@ -17842,7 +18046,9 @@
 						"minecraft:dirt_path": 220
 					}
 				}
-			]
+			],
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "infra_plaza_medium",
@@ -17863,7 +18069,9 @@
 						"minecraft:dirt_path": 164
 					}
 				}
-			]
+			],
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "infra_plaza_small",
@@ -17884,7 +18092,9 @@
 						"minecraft:dirt_path": 124
 					}
 				}
-			]
+			],
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "roads_corner",
@@ -17966,7 +18176,9 @@
 						"minecraft:iron_bars": 2
 					}
 				}
-			]
+			],
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "roads_cross",
@@ -18053,7 +18265,9 @@
 						"minecraft:iron_bars": 2
 					}
 				}
-			]
+			],
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "roads_long",
@@ -18135,7 +18349,9 @@
 						"minecraft:iron_bars": 6
 					}
 				}
-			]
+			],
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "roads_long_stair",
@@ -18214,7 +18430,9 @@
 						"minecraft:iron_bars": 6
 					}
 				}
-			]
+			],
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "roads_medium",
@@ -18296,7 +18514,9 @@
 						"minecraft:iron_bars": 4
 					}
 				}
-			]
+			],
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "roads_medium_stair",
@@ -18380,7 +18600,9 @@
 						"minecraft:iron_bars": 3
 					}
 				}
-			]
+			],
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "roads_plug_a",
@@ -18461,7 +18683,9 @@
 						"minecraft:iron_bars": 2
 					}
 				}
-			]
+			],
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "roads_plug_b",
@@ -18537,7 +18761,9 @@
 						"minecraft:iron_bars": 2
 					}
 				}
-			]
+			],
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "roads_short",
@@ -18619,7 +18845,9 @@
 						"minecraft:iron_bars": 2
 					}
 				}
-			]
+			],
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "roads_short_stair_a",
@@ -18701,7 +18929,9 @@
 						"minecraft:iron_bars": 1
 					}
 				}
-			]
+			],
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "roads_short_stair_b",
@@ -18785,7 +19015,9 @@
 						"minecraft:iron_bars": 2
 					}
 				}
-			]
+			],
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "roads_station_long",
@@ -18873,7 +19105,9 @@
 						"minecraft:iron_bars": 6
 					}
 				}
-			]
+			],
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "roads_station_medium",
@@ -18961,7 +19195,9 @@
 						"minecraft:iron_bars": 6
 					}
 				}
-			]
+			],
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "roads_station_short",
@@ -19049,7 +19285,9 @@
 						"minecraft:iron_bars": 2
 					}
 				}
-			]
+			],
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "roads_station_stair_l",
@@ -19139,7 +19377,9 @@
 						"minecraft:iron_bars": 6
 					}
 				}
-			]
+			],
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "roads_station_stair_m",
@@ -19229,7 +19469,9 @@
 						"minecraft:iron_bars": 3
 					}
 				}
-			]
+			],
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "roads_tee",
@@ -19314,7 +19556,9 @@
 						"minecraft:iron_bars": 2
 					}
 				}
-			]
+			],
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "military_altguardtower",
@@ -19643,7 +19887,9 @@
 						"z": 11
 					}
 				]
-			}
+			},
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "military_archery",
@@ -20053,7 +20299,9 @@
 						"z": 12
 					}
 				]
-			}
+			},
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "military_barracks",
@@ -20599,7 +20847,9 @@
 						"z": 23
 					}
 				]
-			}
+			},
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "military_combatacademy",
@@ -20985,7 +21235,9 @@
 						"z": 12
 					}
 				]
-			}
+			},
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "military_guardtower",
@@ -21405,7 +21657,9 @@
 						"z": 11
 					}
 				]
-			}
+			},
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "mystic_enchanter",
@@ -22045,7 +22299,9 @@
 						"z": 5
 					}
 				]
-			}
+			},
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "mystic_graveyard",
@@ -22321,7 +22577,9 @@
 						"z": 2
 					}
 				]
-			}
+			},
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "mystic_mysticalsite",
@@ -22552,7 +22810,9 @@
 						"z": 7
 					}
 				]
-			}
+			},
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "mystic_netherworker",
@@ -22924,7 +23184,9 @@
 						"z": 11
 					}
 				]
-			}
+			},
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "walls_corners_corner_a",
@@ -22957,7 +23219,9 @@
 						"minecraft:lantern": 3
 					}
 				}
-			]
+			],
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "walls_corners_corner_b",
@@ -22992,7 +23256,9 @@
 						"minecraft:lantern": 5
 					}
 				}
-			]
+			],
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "walls_corners_tower",
@@ -23047,7 +23313,9 @@
 						"domum_ornamentum:shingle_slab@@domum_ornamentum:blue_cobblestone_extra,minecraft:oak_planks": 1
 					}
 				}
-			]
+			],
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "walls_gates_double",
@@ -23126,7 +23394,9 @@
 						"minecraft:stone_brick_wall": 7
 					}
 				}
-			]
+			],
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "walls_gates_double_house",
@@ -23270,7 +23540,9 @@
 						"minecraft:ladder": 6
 					}
 				}
-			]
+			],
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "walls_gates_single",
@@ -23351,7 +23623,9 @@
 						"minecraft:iron_bars": 4
 					}
 				}
-			]
+			],
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "walls_gates_single_house",
@@ -23503,7 +23777,9 @@
 						"domum_ornamentum:horizontal_plain@@domum_ornamentum:paper_extra,minecraft:spruce_planks": 1
 					}
 				}
-			]
+			],
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "walls_misc_cross",
@@ -23532,7 +23808,9 @@
 						"minecraft:lantern": 1
 					}
 				}
-			]
+			],
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "walls_misc_diagonal",
@@ -23565,7 +23843,9 @@
 						"minecraft:lantern": 2
 					}
 				}
-			]
+			],
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "walls_misc_end_tower",
@@ -23622,7 +23902,9 @@
 						"domum_ornamentum:shingle_slab@@domum_ornamentum:blue_cobblestone_extra,minecraft:oak_planks": 1
 					}
 				}
-			]
+			],
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "walls_stairs_end",
@@ -23655,7 +23937,9 @@
 						"minecraft:diorite_wall": 8
 					}
 				}
-			]
+			],
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "walls_stairs_side",
@@ -23688,7 +23972,9 @@
 						"minecraft:diorite_wall": 5
 					}
 				}
-			]
+			],
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "walls_down_a",
@@ -23721,7 +24007,9 @@
 						"minecraft:lantern": 2
 					}
 				}
-			]
+			],
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "walls_down_b",
@@ -23756,7 +24044,9 @@
 						"minecraft:lantern": 2
 					}
 				}
-			]
+			],
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "walls_end",
@@ -23791,7 +24081,9 @@
 						"minecraft:lantern": 3
 					}
 				}
-			]
+			],
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "walls_long",
@@ -23824,7 +24116,9 @@
 						"minecraft:lantern": 6
 					}
 				}
-			]
+			],
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "walls_medium",
@@ -23857,7 +24151,9 @@
 						"minecraft:lantern": 4
 					}
 				}
-			]
+			],
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "walls_plug_a",
@@ -23878,7 +24174,9 @@
 						"minecraft:stone_brick_wall": 2
 					}
 				}
-			]
+			],
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "walls_plug_b",
@@ -23903,7 +24201,9 @@
 						"minecraft:diorite_wall": 4
 					}
 				}
-			]
+			],
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "walls_short",
@@ -23936,7 +24236,9 @@
 						"minecraft:lantern": 2
 					}
 				}
-			]
+			],
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "walls_tee",
@@ -23969,7 +24271,9 @@
 						"minecraft:lantern": 3
 					}
 				}
-			]
+			],
+			"render": true,
+			"rooftop": true
 		}
 	]
 }

@@ -2,9 +2,10 @@
 // blocks seen from outside, from the front corner and the back corner, for
 // the preview's Front and Back views. Writes
 // iso-renders/<style>/<shape id>_{front,back,top}.webp (top: straight down,
-// for the grid's and preview's top-down views) and
-// iso-renders/manifest.json ("<style file>::<shape id>" -> "iso-renders/
-// <style>/<shape id>", the pictures' common path).
+// for the grid's and preview's top-down views), plus the tray's small
+// <shape id>_thumb.webp (generate_thumbnails.js), and marks each rendered
+// shape `"render": true` in styles/<style>.json - the planner finds the
+// pictures from that.
 //
 //   MINECOLONIES_BLUEPRINTS=/tmp/bp MINECOLONIES_ASSETS=/tmp/assets \
 //     node scripts/generate_iso_renders.js [--with-photos] [--data DIR] <style ids...>
@@ -43,12 +44,16 @@ const { PACKS, REPO_ROOT, blueprintRoot, buildCatalog, loadBlueprint, unpackIndi
 const { assetsRoot, resolveBlockTexture, exportTexture } = require("./block-textures.js");
 const { bakeBlock, boxQuads, coversCell, normalOf } = require("./block-models.js");
 const { entityQuads } = require("./drawn-models.js");
+const { generateThumbnails } = require("./generate_thumbnails.js");
 
 const OUT_DIR = path.join(REPO_ROOT, "iso-renders");
 // The pictures' size limit, in pixels (the preview box at 2x, roughly), and
 // WebP quality. Small pieces stop at 32 pixels a block (twice the textures'
-// own): the preview scales them up from there, pixels kept sharp.
-const IMAGE = { maxWidth: 640, maxHeight: 480, maxScale: 32, quality: 0.85 };
+// own): the preview scales them up from there, pixels kept sharp. 0.75 is
+// ~20% smaller than 0.85 with little visible difference at preview size -
+// the published site must stay under GitHub Pages' 1 GB, and renders are
+// most of it.
+const IMAGE = { maxWidth: 640, maxHeight: 480, maxScale: 32, quality: 0.75 };
 // The top-down picture: straight down, 16 pixels a block (the textures' own
 // size), the blueprint's footprint exactly - the planner's grid draws it.
 const TOP_SCALE = 16;
@@ -466,8 +471,6 @@ async function main() {
 		process.exit(1);
 	}
 	if (dataDir) fs.mkdirSync(dataDir, { recursive: true });
-	const manifestPath = path.join(OUT_DIR, "manifest.json");
-	const manifest = fs.existsSync(manifestPath) ? JSON.parse(fs.readFileSync(manifestPath, "utf8")) : {};
 	const renderer = await startRenderer();
 
 	for (const pack of PACKS.filter((p) => only.has(p.id))) {
@@ -475,12 +478,16 @@ async function main() {
 		const styleDir = path.join(OUT_DIR, pack.id);
 		fs.rmSync(styleDir, { recursive: true, force: true });
 		fs.mkdirSync(styleDir, { recursive: true });
-		for (const key of Object.keys(manifest)) if (key.startsWith(`${styleFile}::`)) delete manifest[key];
 		const { catalog, blueprints } = buildCatalog(pack, root);
-		// Hand-sourced styles have their own shape ids; find each one's
-		// blueprint through the generated catalog (same id, an alias, or
-		// same label).
-		const shapes = pack.handSourced ? JSON.parse(fs.readFileSync(path.join(REPO_ROOT, styleFile), "utf8")).shapes : catalog.shapes;
+		// The style's file on disk gets the `render` flags; its shapes are
+		// the catalog's (generated styles' are written from the same
+		// blueprints by generate_style_catalogs.js). Hand-sourced styles have
+		// their own shape ids; find each one's blueprint through the
+		// generated catalog (same id, an alias, or same label).
+		const styleData = JSON.parse(fs.readFileSync(path.join(REPO_ROOT, styleFile), "utf8"));
+		for (const shape of styleData.shapes) delete shape.render;
+		const rendered = new Set();
+		const shapes = pack.handSourced ? styleData.shapes : catalog.shapes;
 		const generatedByLabel = new Map(catalog.shapes.map((s) => [s.label, s.id]));
 		const blueprintFor = (shape) => {
 			if (!pack.handSourced) return blueprints.get(shape.id);
@@ -504,15 +511,17 @@ async function main() {
 				fs.writeFileSync(path.join(styleDir, `${shape.id}_${view}.webp`), webp);
 				bytes += webp.length;
 			}
-			manifest[`${styleFile}::${shape.id}`] = `iso-renders/${pack.id}/${shape.id}`;
+			rendered.add(shape.id);
 			written++;
 		}
+		for (const shape of styleData.shapes) if (rendered.has(shape.id)) shape.render = true;
+		fs.writeFileSync(path.join(REPO_ROOT, styleFile), JSON.stringify(styleData, null, "\t") + "\n");
 		console.log(`${pack.id}: ${written} buildings, ${(bytes / 1024 / 1024).toFixed(1)} MB`);
 	}
 	await renderer.close();
 	if (drawnAsBoxes.size) console.log(`Drawn as rough boxes (no model): ${[...drawnAsBoxes].sort().join(", ")}`);
-	const sorted = Object.fromEntries(Object.entries(manifest).sort(([a], [b]) => a.localeCompare(b)));
-	fs.writeFileSync(manifestPath, JSON.stringify(sorted, null, "\t") + "\n");
+	const thumbs = await generateThumbnails([...only]);
+	console.log(`${thumbs.written} thumbnails, ${(thumbs.bytes / 1024 / 1024).toFixed(1)} MB`);
 }
 
 if (require.main === module) {

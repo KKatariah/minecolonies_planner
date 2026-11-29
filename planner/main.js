@@ -107,7 +107,6 @@ guardCoverage.initGuardCoverage();
 history.initHistory();
 persistence.initPersistence();
 namedPlans.initNamedPlans();
-rooftop.loadRooftopManifest(); // not awaited: renders appear when it arrives
 
 await tray.applyStyle(config.STYLE_FILES[0].file);
 await persistence.restoreAutosave();

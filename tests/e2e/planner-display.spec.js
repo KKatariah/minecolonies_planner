@@ -12,7 +12,7 @@ const DOORS = "horticulture_altfarmer"; // 39x26, five exterior doors facing bot
 
 test.beforeEach(async ({ planner }) => {
 	await planner.goto();
-	await planner.page.waitForFunction(() => Object.keys(__planner.rooftopManifest).length > 0);
+	await planner.page.waitForFunction((id) => __planner.getRooftopDataPath({ id }), FARMER);
 });
 
 test.describe("building preview pane", () => {
@@ -158,7 +158,7 @@ test.describe("top-down renders on the grid", () => {
 			for (const file of files) {
 				const style = { file };
 				for (const shape of __planner.getStyleShapes(style.file)) {
-					const dataPath = __planner.rooftopManifest[`${style.file}::${shape.id}`];
+					const dataPath = __planner.getRooftopDataPath({ id: shape.id, styleFile: style.file });
 					if (!dataPath) continue;
 					for (const rotated of [false, true]) {
 						// Positions don't matter (placeBuilding skips collision
@@ -215,7 +215,7 @@ test("display settings show their descriptions in a tooltip on hover, not under 
 
 test("a failed rooftop-data request is retried, not cached", async ({ page, planner, pageErrors }) => {
 	pageErrors.allow(/503/);
-	const dataPath = await page.evaluate((id) => __planner.rooftopManifest[`${__planner.styleSelect.value}::${id}`], FARMER);
+	const dataPath = await page.evaluate((id) => __planner.getRooftopDataPath({ id }), FARMER);
 	let failNext = true;
 	await page.route(`**/${dataPath}`, async (route) => {
 		if (failNext) {
@@ -416,8 +416,8 @@ test("guard coverage circles each guard building's patrol range and marks what i
 
 // Buildings with no front photo show an isometric render instead
 // (iso-renders/), with a Back view from the opposite corner.
-test("a building with no photo previews as an isometric view with a back", async ({ page }) => {
-	await page.locator(".style-select").selectOption("styles/rustic.json");
+test("a building with no photo previews as an isometric view with a back", async ({ page, planner }) => {
+	await planner.selectStyle("Rustic");
 	await page.locator(".shape-tray .shape-option").first().click();
 	const image = page.locator("[data-preview-image]");
 	const back = page.locator('[data-preview-view="back"]');
@@ -429,8 +429,8 @@ test("a building with no photo previews as an isometric view with a back", async
 	await expect(image).toHaveAttribute("src", /_back\.webp$/);
 	await page.locator('[data-preview-view="front"]').click();
 	await expect(image).toHaveAttribute("src", /_front\.webp$/);
-	// Its tray thumbnail is the render too.
-	await expect(page.locator(".shape-tray .shape-option").first().locator(".shape-preview__image")).toHaveAttribute("src", /_front\.webp$/);
+	// Its tray thumbnail is the render too (its small copy).
+	await expect(page.locator(".shape-tray .shape-option").first().locator(".shape-preview__image")).toHaveAttribute("src", /_thumb\.webp$/);
 });
 
 // A building with photos and a render shows only the render (the photos
@@ -450,16 +450,19 @@ test("a building with a render shows it instead of its photos, and top-down", as
 	await expect(page.locator("[data-preview-canvas]")).toBeHidden();
 });
 
-// With no render, a building's photos are its Front and Back.
-test("a building with no render shows its front and back photos", async ({ page }) => {
-	await page.route("**/iso-renders/manifest.json", (route) => route.fulfill({ json: {} }));
-	await page.reload();
-	await page.locator(".style-select").selectOption("styles/medievalspruce.json");
-	await page.locator(".shape-tray .shape-option").first().click();
+// With no render, a building's photo is its Front (and Back, where there's
+// one). Medieval Spruce's full University has no blueprint to render.
+test("a building with no render shows its photo", async ({ page, planner }) => {
+	await planner.selectStyle("Medieval Spruce");
+	await planner.armShape("education_universityfull");
 	const image = page.locator("[data-preview-image]");
-	await expect(image).toHaveAttribute("src", /_front\.jpg$/);
+	await expect(image).toHaveAttribute("src", /education_universityfull_front\.jpg$/);
 	await expect(page.locator('[data-preview-view="photo-front"]')).toHaveText("Front");
-	await page.locator('[data-preview-view="photo-back"]').click();
-	await expect(image).toHaveAttribute("src", /_back\.jpg$/);
+	await expect(page.locator('[data-preview-view="photo-back"]')).toBeHidden(); // no back photo
 	await expect(page.locator('[data-preview-view="front"]')).toBeHidden();
+	// Its tray thumbnail is the photo.
+	await expect(page.locator('.shape-option[data-shape-id="education_universityfull"] .shape-preview__image')).toHaveAttribute(
+		"src",
+		/education_universityfull_front\.jpg$/,
+	);
 });

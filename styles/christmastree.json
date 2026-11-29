@@ -255,7 +255,9 @@
 						"z": 81
 					}
 				]
-			}
+			},
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "tree_left_five",
@@ -385,7 +387,9 @@
 					}
 				}
 			],
-			"subcategory": "tree"
+			"subcategory": "tree",
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "tree_left_four",
@@ -489,7 +493,9 @@
 					}
 				}
 			],
-			"subcategory": "tree"
+			"subcategory": "tree",
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "tree_left_one",
@@ -601,7 +607,9 @@
 					}
 				}
 			],
-			"subcategory": "tree"
+			"subcategory": "tree",
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "tree_left_seven",
@@ -713,7 +721,9 @@
 					}
 				}
 			],
-			"subcategory": "tree"
+			"subcategory": "tree",
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "tree_left_six",
@@ -837,7 +847,9 @@
 					}
 				}
 			],
-			"subcategory": "tree"
+			"subcategory": "tree",
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "tree_left_three",
@@ -1003,7 +1015,9 @@
 					}
 				}
 			],
-			"subcategory": "tree"
+			"subcategory": "tree",
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "tree_left_two",
@@ -1135,7 +1149,9 @@
 					}
 				}
 			],
-			"subcategory": "tree"
+			"subcategory": "tree",
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "tree_right_five",
@@ -1291,7 +1307,9 @@
 					}
 				}
 			],
-			"subcategory": "tree"
+			"subcategory": "tree",
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "tree_right_four",
@@ -1401,7 +1419,9 @@
 					}
 				}
 			],
-			"subcategory": "tree"
+			"subcategory": "tree",
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "tree_right_one",
@@ -1535,7 +1555,9 @@
 					}
 				}
 			],
-			"subcategory": "tree"
+			"subcategory": "tree",
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "tree_right_seven",
@@ -1635,7 +1657,9 @@
 					}
 				}
 			],
-			"subcategory": "tree"
+			"subcategory": "tree",
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "tree_right_six",
@@ -1759,7 +1783,9 @@
 					}
 				}
 			],
-			"subcategory": "tree"
+			"subcategory": "tree",
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "tree_right_three",
@@ -1903,7 +1929,9 @@
 					}
 				}
 			],
-			"subcategory": "tree"
+			"subcategory": "tree",
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "tree_right_two",
@@ -2035,7 +2063,9 @@
 					}
 				}
 			],
-			"subcategory": "tree"
+			"subcategory": "tree",
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "tree_stem_five",
@@ -2097,7 +2127,9 @@
 					}
 				}
 			],
-			"subcategory": "tree"
+			"subcategory": "tree",
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "tree_stem_four",
@@ -2153,7 +2185,9 @@
 					}
 				}
 			],
-			"subcategory": "tree"
+			"subcategory": "tree",
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "tree_stem_one",
@@ -2213,7 +2247,9 @@
 					}
 				}
 			],
-			"subcategory": "tree"
+			"subcategory": "tree",
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "tree_stem_seven",
@@ -2275,7 +2311,9 @@
 					}
 				}
 			],
-			"subcategory": "tree"
+			"subcategory": "tree",
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "tree_stem_six",
@@ -2341,7 +2379,9 @@
 					}
 				}
 			],
-			"subcategory": "tree"
+			"subcategory": "tree",
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "tree_stem_three",
@@ -2401,7 +2441,9 @@
 					}
 				}
 			],
-			"subcategory": "tree"
+			"subcategory": "tree",
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "tree_stem_two",
@@ -2459,7 +2501,9 @@
 					}
 				}
 			],
-			"subcategory": "tree"
+			"subcategory": "tree",
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "tree_top",
@@ -2561,7 +2605,9 @@
 					}
 				}
 			],
-			"subcategory": "tree"
+			"subcategory": "tree",
+			"render": true,
+			"rooftop": true
 		}
 	]
 }

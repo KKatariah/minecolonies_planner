@@ -283,7 +283,9 @@
 						"z": 7
 					}
 				]
-			}
+			},
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "horticulture_farmer",
@@ -587,7 +589,9 @@
 						"z": 13
 					}
 				]
-			}
+			},
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "horticulture_florist",
@@ -860,7 +864,9 @@
 						"z": 8
 					}
 				]
-			}
+			},
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "horticulture_plantation",
@@ -1091,7 +1097,9 @@
 						"z": 2
 					}
 				]
-			}
+			},
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "husbandry_beekeeper",
@@ -1354,7 +1362,9 @@
 						"z": 8
 					}
 				]
-			}
+			},
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "husbandry_chickenherder",
@@ -1591,7 +1601,9 @@
 						"z": 11
 					}
 				]
-			}
+			},
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "husbandry_cowboy",
@@ -1922,7 +1934,9 @@
 						"z": 11
 					}
 				]
-			}
+			},
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "husbandry_fisherman",
@@ -2159,7 +2173,9 @@
 						"z": 5
 					}
 				]
-			}
+			},
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "husbandry_rabbithutch",
@@ -2448,7 +2464,9 @@
 						"z": 2
 					}
 				]
-			}
+			},
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "husbandry_shepherd",
@@ -2720,7 +2738,9 @@
 						"z": 11
 					}
 				]
-			}
+			},
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "husbandry_swineherder",
@@ -3008,7 +3028,9 @@
 						"z": 11
 					}
 				]
-			}
+			},
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "carpentry_fletcher",
@@ -3278,7 +3300,9 @@
 						"z": 8
 					}
 				]
-			}
+			},
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "carpentry_sawmill",
@@ -3554,7 +3578,9 @@
 						"z": 8
 					}
 				]
-			}
+			},
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "luxury_alchemist",
@@ -3965,7 +3991,9 @@
 						"z": 4
 					}
 				]
-			}
+			},
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "luxury_baker",
@@ -4197,7 +4225,9 @@
 						"z": 5
 					}
 				]
-			}
+			},
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "luxury_chefskitchen",
@@ -4479,7 +4509,9 @@
 						"z": 3
 					}
 				]
-			}
+			},
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "luxury_concretemixer",
@@ -4711,7 +4743,9 @@
 						"z": 3
 					}
 				]
-			}
+			},
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "luxury_dyer",
@@ -5146,7 +5180,9 @@
 						"z": 9
 					}
 				]
-			}
+			},
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "luxury_glassblower",
@@ -5382,7 +5418,9 @@
 						"z": 4
 					}
 				]
-			}
+			},
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "masonry_crusher",
@@ -5688,7 +5726,9 @@
 						"z": 4
 					}
 				]
-			}
+			},
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "masonry_sifter",
@@ -5989,7 +6029,9 @@
 						"z": 5
 					}
 				]
-			}
+			},
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "masonry_stonemason",
@@ -6314,7 +6356,9 @@
 						"z": 13
 					}
 				]
-			}
+			},
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "masonry_stonesmeltery",
@@ -6583,7 +6627,9 @@
 						"z": 7
 					}
 				]
-			}
+			},
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "metallurgy_blacksmith",
@@ -6865,7 +6911,9 @@
 						"z": 4
 					}
 				]
-			}
+			},
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "metallurgy_mechanic",
@@ -7205,7 +7253,9 @@
 						"z": 3
 					}
 				]
-			}
+			},
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "metallurgy_smeltery",
@@ -7481,7 +7531,9 @@
 						"z": 8
 					}
 				]
-			}
+			},
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "storage_deliveryman",
@@ -7609,7 +7661,9 @@
 						"z": 2
 					}
 				]
-			}
+			},
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "storage_warehouse",
@@ -7869,7 +7923,9 @@
 						"z": 5
 					}
 				]
-			}
+			},
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "platforms_largeplatformbricka",
@@ -7901,7 +7957,9 @@
 					}
 				}
 			],
-			"subcategory": "platforms"
+			"subcategory": "platforms",
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "platforms_largeplatformbrickb",
@@ -7933,7 +7991,9 @@
 					}
 				}
 			],
-			"subcategory": "platforms"
+			"subcategory": "platforms",
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "platforms_largeplatformbrickc",
@@ -7969,7 +8029,9 @@
 					}
 				}
 			],
-			"subcategory": "platforms"
+			"subcategory": "platforms",
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "platforms_largeplatformcobblea",
@@ -7999,7 +8061,9 @@
 					}
 				}
 			],
-			"subcategory": "platforms"
+			"subcategory": "platforms",
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "platforms_largeplatformcobbleb",
@@ -8029,7 +8093,9 @@
 					}
 				}
 			],
-			"subcategory": "platforms"
+			"subcategory": "platforms",
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "platforms_largeplatformcobblec",
@@ -8065,7 +8131,9 @@
 					}
 				}
 			],
-			"subcategory": "platforms"
+			"subcategory": "platforms",
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "platforms_largeplatformpatha",
@@ -8093,7 +8161,9 @@
 					}
 				}
 			],
-			"subcategory": "platforms"
+			"subcategory": "platforms",
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "platforms_largeplatformpathb",
@@ -8121,7 +8191,9 @@
 					}
 				}
 			],
-			"subcategory": "platforms"
+			"subcategory": "platforms",
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "platforms_largeplatformpathc",
@@ -8157,7 +8229,9 @@
 					}
 				}
 			],
-			"subcategory": "platforms"
+			"subcategory": "platforms",
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "platforms_smallplatformbricka",
@@ -8189,7 +8263,9 @@
 					}
 				}
 			],
-			"subcategory": "platforms"
+			"subcategory": "platforms",
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "platforms_smallplatformbrickb",
@@ -8221,7 +8297,9 @@
 					}
 				}
 			],
-			"subcategory": "platforms"
+			"subcategory": "platforms",
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "platforms_smallplatformbrickc",
@@ -8257,7 +8335,9 @@
 					}
 				}
 			],
-			"subcategory": "platforms"
+			"subcategory": "platforms",
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "platforms_smallplatformcobblea",
@@ -8287,7 +8367,9 @@
 					}
 				}
 			],
-			"subcategory": "platforms"
+			"subcategory": "platforms",
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "platforms_smallplatformcobbleb",
@@ -8317,7 +8399,9 @@
 					}
 				}
 			],
-			"subcategory": "platforms"
+			"subcategory": "platforms",
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "platforms_smallplatformcobblec",
@@ -8351,7 +8435,9 @@
 					}
 				}
 			],
-			"subcategory": "platforms"
+			"subcategory": "platforms",
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "platforms_smallplatformpatha",
@@ -8379,7 +8465,9 @@
 					}
 				}
 			],
-			"subcategory": "platforms"
+			"subcategory": "platforms",
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "platforms_smallplatformpathb",
@@ -8407,7 +8495,9 @@
 					}
 				}
 			],
-			"subcategory": "platforms"
+			"subcategory": "platforms",
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "platforms_smallplatformpathc",
@@ -8441,7 +8531,9 @@
 					}
 				}
 			],
-			"subcategory": "platforms"
+			"subcategory": "platforms",
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "supplies_camp",
@@ -8527,7 +8619,9 @@
 					}
 				}
 			],
-			"subcategory": "supplies"
+			"subcategory": "supplies",
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "supplies_ship",
@@ -8601,7 +8695,9 @@
 					}
 				}
 			],
-			"subcategory": "supplies"
+			"subcategory": "supplies",
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "supplies_supplycamp",
@@ -8693,7 +8789,9 @@
 					}
 				}
 			],
-			"subcategory": "supplies"
+			"subcategory": "supplies",
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "supplies_supplyship",
@@ -8773,7 +8871,9 @@
 					}
 				}
 			],
-			"subcategory": "supplies"
+			"subcategory": "supplies",
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "education_library",
@@ -8944,7 +9044,9 @@
 						"z": 5
 					}
 				]
-			}
+			},
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "education_school",
@@ -9112,7 +9214,9 @@
 						"z": 5
 					}
 				]
-			}
+			},
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "education_university",
@@ -9454,7 +9558,9 @@
 						"z": 10
 					}
 				]
-			}
+			},
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "fundamentals_builder",
@@ -9802,7 +9908,9 @@
 						"z": 5
 					}
 				]
-			}
+			},
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "fundamentals_cook",
@@ -10115,7 +10223,9 @@
 						"z": 18
 					}
 				]
-			}
+			},
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "fundamentals_hospital",
@@ -10391,7 +10501,9 @@
 						"z": 5
 					}
 				]
-			}
+			},
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "fundamentals_house",
@@ -10682,7 +10794,9 @@
 						"z": 3
 					}
 				]
-			}
+			},
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "fundamentals_lumberjack",
@@ -10976,7 +11090,9 @@
 						"z": 8
 					}
 				]
-			}
+			},
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "fundamentals_miner",
@@ -11218,7 +11334,9 @@
 						"z": 13
 					}
 				]
-			}
+			},
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "fundamentals_residence",
@@ -11518,7 +11636,9 @@
 						"z": 7
 					}
 				]
-			}
+			},
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "fundamentals_tavern",
@@ -11691,7 +11811,9 @@
 						"z": 6
 					}
 				]
-			}
+			},
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "fundamentals_townhall",
@@ -12536,7 +12658,9 @@
 						"z": 12
 					}
 				]
-			}
+			},
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "bridges_longbridge",
@@ -12558,7 +12682,9 @@
 					}
 				}
 			],
-			"subcategory": "bridges"
+			"subcategory": "bridges",
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "bridges_mediumbridge",
@@ -12578,7 +12704,9 @@
 					}
 				}
 			],
-			"subcategory": "bridges"
+			"subcategory": "bridges",
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "bridges_shortbridge",
@@ -12598,7 +12726,9 @@
 					}
 				}
 			],
-			"subcategory": "bridges"
+			"subcategory": "bridges",
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "fields_largefield",
@@ -12636,7 +12766,9 @@
 						"z": 6
 					}
 				]
-			}
+			},
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "fields_mediumfield",
@@ -12674,7 +12806,9 @@
 						"z": 6
 					}
 				]
-			}
+			},
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "fields_smallfield",
@@ -12712,7 +12846,9 @@
 						"z": 5
 					}
 				]
-			}
+			},
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "mineshafts_minermainshaft",
@@ -12744,7 +12880,9 @@
 					}
 				}
 			],
-			"subcategory": "mineshafts"
+			"subcategory": "mineshafts",
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "mineshafts_minerx2left",
@@ -12768,7 +12906,9 @@
 					}
 				}
 			],
-			"subcategory": "mineshafts"
+			"subcategory": "mineshafts",
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "mineshafts_minerx2right",
@@ -12792,7 +12932,9 @@
 					}
 				}
 			],
-			"subcategory": "mineshafts"
+			"subcategory": "mineshafts",
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "mineshafts_minerx2top",
@@ -12816,7 +12958,9 @@
 					}
 				}
 			],
-			"subcategory": "mineshafts"
+			"subcategory": "mineshafts",
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "mineshafts_minerx3leftright",
@@ -12840,7 +12984,9 @@
 					}
 				}
 			],
-			"subcategory": "mineshafts"
+			"subcategory": "mineshafts",
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "mineshafts_minerx3topleft",
@@ -12864,7 +13010,9 @@
 					}
 				}
 			],
-			"subcategory": "mineshafts"
+			"subcategory": "mineshafts",
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "mineshafts_minerx3topright",
@@ -12888,7 +13036,9 @@
 					}
 				}
 			],
-			"subcategory": "mineshafts"
+			"subcategory": "mineshafts",
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "mineshafts_minerx4",
@@ -12912,7 +13062,9 @@
 					}
 				}
 			],
-			"subcategory": "mineshafts"
+			"subcategory": "mineshafts",
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "roads_brick_bricklong",
@@ -12940,7 +13092,9 @@
 					}
 				}
 			],
-			"subcategory": "roads"
+			"subcategory": "roads",
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "roads_brick_brickmini",
@@ -12962,7 +13116,9 @@
 					}
 				}
 			],
-			"subcategory": "roads"
+			"subcategory": "roads",
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "roads_brick_brickshort",
@@ -12990,7 +13146,9 @@
 					}
 				}
 			],
-			"subcategory": "roads"
+			"subcategory": "roads",
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "roads_brick_brickstairs",
@@ -13010,7 +13168,9 @@
 					}
 				}
 			],
-			"subcategory": "roads"
+			"subcategory": "roads",
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "roads_brick_brickstepup",
@@ -13030,7 +13190,9 @@
 					}
 				}
 			],
-			"subcategory": "roads"
+			"subcategory": "roads",
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "roads_cobble_cobblelong",
@@ -13058,7 +13220,9 @@
 					}
 				}
 			],
-			"subcategory": "roads"
+			"subcategory": "roads",
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "roads_cobble_cobblemini",
@@ -13078,7 +13242,9 @@
 					}
 				}
 			],
-			"subcategory": "roads"
+			"subcategory": "roads",
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "roads_cobble_cobbleshort",
@@ -13106,7 +13272,9 @@
 					}
 				}
 			],
-			"subcategory": "roads"
+			"subcategory": "roads",
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "roads_cobble_cobblestairs",
@@ -13126,7 +13294,9 @@
 					}
 				}
 			],
-			"subcategory": "roads"
+			"subcategory": "roads",
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "roads_cobble_cobblestepup",
@@ -13146,7 +13316,9 @@
 					}
 				}
 			],
-			"subcategory": "roads"
+			"subcategory": "roads",
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "roads_fancy_fancylong",
@@ -13170,7 +13342,9 @@
 					}
 				}
 			],
-			"subcategory": "roads"
+			"subcategory": "roads",
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "roads_fancy_fancymini",
@@ -13194,7 +13368,9 @@
 					}
 				}
 			],
-			"subcategory": "roads"
+			"subcategory": "roads",
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "roads_fancy_fancyshort",
@@ -13218,7 +13394,9 @@
 					}
 				}
 			],
-			"subcategory": "roads"
+			"subcategory": "roads",
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "roads_fancy_fancystairs",
@@ -13246,7 +13424,9 @@
 					}
 				}
 			],
-			"subcategory": "roads"
+			"subcategory": "roads",
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "roads_fancy_fancystepup",
@@ -13274,7 +13454,9 @@
 					}
 				}
 			],
-			"subcategory": "roads"
+			"subcategory": "roads",
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "roads_fancy_fancyt",
@@ -13298,7 +13480,9 @@
 					}
 				}
 			],
-			"subcategory": "roads"
+			"subcategory": "roads",
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "roads_path_pathcorner",
@@ -13326,7 +13510,9 @@
 					}
 				}
 			],
-			"subcategory": "roads"
+			"subcategory": "roads",
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "roads_path_pathintersection",
@@ -13354,7 +13540,9 @@
 					}
 				}
 			],
-			"subcategory": "roads"
+			"subcategory": "roads",
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "roads_path_pathlong",
@@ -13382,7 +13570,9 @@
 					}
 				}
 			],
-			"subcategory": "roads"
+			"subcategory": "roads",
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "roads_path_pathmini",
@@ -13402,7 +13592,9 @@
 					}
 				}
 			],
-			"subcategory": "roads"
+			"subcategory": "roads",
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "roads_path_pathshort",
@@ -13430,7 +13622,9 @@
 					}
 				}
 			],
-			"subcategory": "roads"
+			"subcategory": "roads",
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "roads_path_pathstairs",
@@ -13450,7 +13644,9 @@
 					}
 				}
 			],
-			"subcategory": "roads"
+			"subcategory": "roads",
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "roads_path_pathstepup",
@@ -13470,7 +13666,9 @@
 					}
 				}
 			],
-			"subcategory": "roads"
+			"subcategory": "roads",
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "stairs_stairscobble",
@@ -13494,7 +13692,9 @@
 					}
 				}
 			],
-			"subcategory": "stairs"
+			"subcategory": "stairs",
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "stairs_stairspath",
@@ -13516,7 +13716,9 @@
 					}
 				}
 			],
-			"subcategory": "stairs"
+			"subcategory": "stairs",
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "stairs_stairswood",
@@ -13540,7 +13742,9 @@
 					}
 				}
 			],
-			"subcategory": "stairs"
+			"subcategory": "stairs",
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "military_archery",
@@ -13939,7 +14143,9 @@
 						"z": 2
 					}
 				]
-			}
+			},
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "military_barracks",
@@ -14221,7 +14427,9 @@
 						"z": 4
 					}
 				]
-			}
+			},
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "military_barrackstower",
@@ -14308,7 +14516,9 @@
 						"z": 1
 					}
 				]
-			}
+			},
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "military_combatacademy",
@@ -14627,7 +14837,9 @@
 						"z": 2
 					}
 				]
-			}
+			},
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "military_gatehouse",
@@ -14787,7 +14999,9 @@
 						"z": 4
 					}
 				]
-			}
+			},
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "military_guardtower",
@@ -15018,7 +15232,9 @@
 						"z": 2
 					}
 				]
-			}
+			},
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "military_guardtoweralt",
@@ -15225,7 +15441,9 @@
 						"z": 6
 					}
 				]
-			}
+			},
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "mystic_enchanter",
@@ -15532,7 +15750,9 @@
 						"z": 9
 					}
 				]
-			}
+			},
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "mystic_graveyard",
@@ -15702,7 +15922,9 @@
 						"z": 3
 					}
 				]
-			}
+			},
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "mystic_mysticalsite",
@@ -15950,7 +16172,9 @@
 						"z": 15
 					}
 				]
-			}
+			},
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "mystic_netherworker",
@@ -16204,7 +16428,9 @@
 						"z": 8
 					}
 				]
-			}
+			},
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "brick_brickgate",
@@ -16240,7 +16466,9 @@
 					}
 				}
 			],
-			"subcategory": "brick"
+			"subcategory": "brick",
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "brick_brickinnerwall",
@@ -16274,7 +16502,9 @@
 					}
 				}
 			],
-			"subcategory": "brick"
+			"subcategory": "brick",
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "brick_bricklongwall",
@@ -16308,7 +16538,9 @@
 					}
 				}
 			],
-			"subcategory": "brick"
+			"subcategory": "brick",
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "brick_brickouterwall",
@@ -16342,7 +16574,9 @@
 					}
 				}
 			],
-			"subcategory": "brick"
+			"subcategory": "brick",
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "brick_brickshortwall",
@@ -16378,7 +16612,9 @@
 					}
 				}
 			],
-			"subcategory": "brick"
+			"subcategory": "brick",
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "brick_brickwallincrease",
@@ -16414,7 +16650,9 @@
 					}
 				}
 			],
-			"subcategory": "brick"
+			"subcategory": "brick",
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "clay_claygate",
@@ -16446,7 +16684,9 @@
 					}
 				}
 			],
-			"subcategory": "clay"
+			"subcategory": "clay",
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "clay_clayinnerwall",
@@ -16476,7 +16716,9 @@
 					}
 				}
 			],
-			"subcategory": "clay"
+			"subcategory": "clay",
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "clay_claylongwall",
@@ -16506,7 +16748,9 @@
 					}
 				}
 			],
-			"subcategory": "clay"
+			"subcategory": "clay",
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "clay_clayouterwall",
@@ -16536,7 +16780,9 @@
 					}
 				}
 			],
-			"subcategory": "clay"
+			"subcategory": "clay",
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "clay_clayshortwall",
@@ -16568,7 +16814,9 @@
 					}
 				}
 			],
-			"subcategory": "clay"
+			"subcategory": "clay",
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "clay_claywallincrease",
@@ -16600,7 +16848,9 @@
 					}
 				}
 			],
-			"subcategory": "clay"
+			"subcategory": "clay",
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "cobble_cobblegate",
@@ -16636,7 +16886,9 @@
 					}
 				}
 			],
-			"subcategory": "cobble"
+			"subcategory": "cobble",
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "cobble_cobbleinnerwall",
@@ -16670,7 +16922,9 @@
 					}
 				}
 			],
-			"subcategory": "cobble"
+			"subcategory": "cobble",
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "cobble_cobblelongwall",
@@ -16704,7 +16958,9 @@
 					}
 				}
 			],
-			"subcategory": "cobble"
+			"subcategory": "cobble",
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "cobble_cobbleouterwall",
@@ -16738,7 +16994,9 @@
 					}
 				}
 			],
-			"subcategory": "cobble"
+			"subcategory": "cobble",
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "cobble_cobbleshortwall",
@@ -16774,7 +17032,9 @@
 					}
 				}
 			],
-			"subcategory": "cobble"
+			"subcategory": "cobble",
+			"render": true,
+			"rooftop": true
 		},
 		{
 			"id": "cobble_cobblewallincrease",
@@ -16810,7 +17070,9 @@
 					}
 				}
 			],
-			"subcategory": "cobble"
+			"subcategory": "cobble",
+			"render": true,
+			"rooftop": true
 		}
 	]
 }

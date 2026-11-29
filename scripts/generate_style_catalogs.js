@@ -3,8 +3,9 @@
 // packs' blueprints: one shape per building, its footprint, category, and
 // per-level materials and upgrade costs.
 //
-// Run before generate_rooftop_renders.js, which adds each shape's hut
-// positions to these files (a rerun keeps the ones already there):
+// Run before generate_rooftop_renders.js and generate_iso_renders.js, which
+// add each shape's hut positions and render flags to these files (a rerun
+// keeps the ones already there):
 //
 //   python3 scripts/extract_jars.py blueprints /tmp/bp <mods>/*.jar
 //   MINECOLONIES_BLUEPRINTS=/tmp/bp node scripts/generate_style_catalogs.js [style ids...]
@@ -23,11 +24,14 @@ for (const pack of PACKS) {
 	const started = Date.now();
 	const { catalog } = buildCatalog(pack, root);
 	const file = path.join(REPO_ROOT, "styles", `${pack.id}.json`);
-	// Hut positions come from generate_rooftop_renders.js, not the
-	// blueprints' catalog: keep the ones already written.
-	const previous = fs.existsSync(file) ? JSON.parse(fs.readFileSync(file, "utf8")).shapes : [];
-	const huts = new Map(previous.filter((shape) => shape.huts).map((shape) => [shape.id, shape.huts]));
-	for (const shape of catalog.shapes) if (huts.has(shape.id)) shape.huts = huts.get(shape.id);
+	// Hut positions and the render flags come from generate_rooftop_renders.js
+	// and generate_iso_renders.js, not the blueprints' catalog: keep the ones
+	// already written.
+	const previous = new Map((fs.existsSync(file) ? JSON.parse(fs.readFileSync(file, "utf8")).shapes : []).map((shape) => [shape.id, shape]));
+	for (const shape of catalog.shapes) {
+		const before = previous.get(shape.id);
+		for (const key of ["huts", "render", "rooftop"]) if (before?.[key] !== undefined) shape[key] = before[key];
+	}
 	fs.writeFileSync(file, JSON.stringify(catalog, null, "\t") + "\n");
 	const byCategory = {};
 	for (const shape of catalog.shapes) byCategory[shape.category] = (byCategory[shape.category] || 0) + 1;

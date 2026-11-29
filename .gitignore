@@ -13,6 +13,9 @@ notes/
 # Kept locally only - the site serves the much smaller woff2 versions.
 fonts/originals/
 
+# The assembled site (scripts/build_site.js) - the deploy job builds it.
+_site/
+
 # Test tooling (see package.json / tests/).
 node_modules/
 test-results/

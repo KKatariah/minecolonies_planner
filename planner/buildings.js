@@ -241,6 +241,8 @@ export function initBuildings() {
 	on("display-changed", (setting) => {
 		if (setting === "topDownRenders" || setting === "doorLabels") applyVisualModeToAll();
 	});
-	// Buildings restored before the manifest arrived had nothing to show.
-	on("rooftop-manifest-loaded", applyVisualModeToAll);
+	// Buildings placed before their style loaded had nothing to show.
+	on("style-loaded", (file) => {
+		for (const entry of placedSquares) if (entry.styleFile === file) applyBuildingVisualMode(entry);
+	});
 }
